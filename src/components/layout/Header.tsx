@@ -7,6 +7,8 @@ import {
   LayoutTemplate,
   QrCode,
   Palette,
+  FileText,
+  Blend,
   Mail,
   Monitor,
   Apple,
@@ -29,6 +31,8 @@ const toolLinks = [
   { to: '/templates', label: 'Signature Templates', desc: 'Browse ready-made signature designs', icon: LayoutTemplate },
   { to: '/qr', label: 'QR Code Generator', desc: 'Custom QR codes with logo & colors', icon: QrCode },
   { to: '/palette', label: 'Color Palette Generator', desc: 'Extract palettes from images', icon: Palette },
+  { to: '/invoice', label: 'Invoice Generator', desc: 'Create and download PDF invoices', icon: FileText },
+  { to: '/gradient', label: 'CSS Gradient Generator', desc: 'Linear, radial, conic, mesh & animated', icon: Blend },
 ];
 
 const guideLinks = [

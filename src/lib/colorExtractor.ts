@@ -108,7 +108,9 @@ function getPixelsFromImageData(
     }
 
     // Add pixel with weight (repeat to represent weight in quantization)
-    const repeats = Math.max(1, Math.round(weight * 3));
+    // Random jitter on repeats so regenerate produces varied results
+    const jitter = Math.random() * 0.6 + 0.7; // 0.7–1.3
+    const repeats = Math.max(1, Math.round(weight * 3 * jitter));
     for (let w = 0; w < repeats; w++) {
       pixels.push([r, g, b]);
     }

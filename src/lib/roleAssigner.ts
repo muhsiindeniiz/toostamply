@@ -49,8 +49,20 @@ function computeRoleScore(color: ExtractedColor, role: ColorRole): number {
   }
 }
 
-export function assignRoles(colors: ExtractedColor[]): ExtractedColor[] {
+export function assignRoles(colors: ExtractedColor[], shuffle = false): ExtractedColor[] {
   const working = colors.map(c => ({ ...c }));
+
+  if (shuffle) {
+    // Fisher-Yates shuffle for random role assignment
+    const roles: ColorRole[] = ROLE_PRIORITY.slice(0, working.length);
+    while (roles.length < working.length) roles.push('neutral');
+    for (let i = roles.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [roles[i], roles[j]] = [roles[j], roles[i]];
+    }
+    return working.map((c, i) => ({ ...c, role: roles[i] }));
+  }
+
   const assigned = new Set<string>();
   const roleMap = new Map<string, ColorRole>();
 

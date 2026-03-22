@@ -135,7 +135,7 @@ export default function PalettePage() {
 
   const handleShuffleRoles = useCallback(() => {
     const current = getState();
-    const reshuffled = assignRoles(current.colors);
+    const reshuffled = assignRoles(current.colors, true);
     setColors(reshuffled);
   }, [getState, setColors]);
 
@@ -242,14 +242,17 @@ export default function PalettePage() {
       </Helmet>
 
       {/* Desktop layout */}
-      <div className="hidden lg:flex max-w-[1600px] mx-auto">
-        <aside className="w-95 shrink-0 border-r sticky top-16 h-[calc(100vh-4rem)] overflow-y-auto p-4 space-y-6">
+      <div className="hidden lg:block">
+        {/* Left sidebar – fixed */}
+        <aside className="fixed top-16 left-0 w-80 h-[calc(100vh-4rem)] border-r overflow-y-auto p-4 space-y-6 bg-background z-10">
           {sidebar}
         </aside>
-        <div className="flex-1 min-w-0 p-4">{mainContent}</div>
-        <aside className="w-80 shrink-0 border-l sticky top-16 h-[calc(100vh-4rem)] overflow-y-auto p-4">
+        {/* Right sidebar – fixed */}
+        <aside className="fixed top-16 right-0 w-96 h-[calc(100vh-4rem)] border-l overflow-y-auto p-4 bg-background z-10">
           {exportSidebar}
         </aside>
+        {/* Center content – scrollable */}
+        <div className="ml-80 mr-96 p-4">{mainContent}</div>
       </div>
 
       {/* Mobile layout */}
@@ -260,7 +263,7 @@ export default function PalettePage() {
       </div>
 
       {/* SEO content section */}
-      <section className="mx-auto max-w-3xl px-4 py-12 space-y-8">
+      <section className="mx-auto max-w-3xl px-4 py-12 space-y-8 lg:ml-80 lg:mr-96">
         <h2 className="text-2xl font-bold">
           How to Extract a Color Palette from an Image
         </h2>

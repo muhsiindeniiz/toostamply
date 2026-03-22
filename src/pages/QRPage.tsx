@@ -13,7 +13,6 @@ import { QRTypeTabs } from '@/components/qr/QRTypeTabs';
 import { QRContentForm } from '@/components/qr/QRContentForm';
 import { ColorSection } from '@/components/qr/design/ColorSection';
 import { DotStylePicker } from '@/components/qr/design/DotStylePicker';
-import { CornerStylePicker } from '@/components/qr/design/CornerStylePicker';
 import { LogoSection } from '@/components/qr/design/LogoSection';
 import { QRPreviewCard } from '@/components/qr/preview/QRPreviewCard';
 import { TemplateGallery } from '@/components/qr/preview/TemplateGallery';
@@ -141,7 +140,7 @@ export default function QRPage() {
         <script type="application/ld+json">{JSON.stringify(faqJsonLd)}</script>
       </Helmet>
 
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6 overflow-hidden">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6">
         {/* Header */}
         <div className="mb-6">
           <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">
@@ -159,20 +158,18 @@ export default function QRPage() {
             <QRTypeTabs state={state} update={update} />
             <QRContentForm state={state} update={update} />
             <Separator />
+            <TemplateGallery state={state} update={update} />
             <ColorSection state={state} update={update} />
             <DotStylePicker state={state} update={update} />
-            <CornerStylePicker state={state} update={update} />
             <LogoSection state={state} update={update} />
-          </div>
-
-          {/* Right panel */}
-          <div className="flex-1 min-w-0 lg:sticky lg:top-20 lg:self-start space-y-4">
-            <TemplateGallery state={state} update={update} />
-            <QRPreviewCard state={state} previewRef={previewRef} />
-            <ScannabilityBar state={state} />
             <Separator />
             <FrameSection state={state} update={update} />
-            <Separator />
+          </div>
+
+          {/* Right panel — sticky preview */}
+          <div className="flex-1 min-w-0 lg:sticky lg:top-20 lg:self-start space-y-3">
+            <QRPreviewCard state={state} previewRef={previewRef} />
+            <ScannabilityBar state={state} />
             <SizeSelector state={state} update={update} />
             <ExportButtons state={state} previewRef={previewRef} />
           </div>

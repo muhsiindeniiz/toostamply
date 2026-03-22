@@ -26,7 +26,56 @@ export type CornerDotStyle = 'square' | 'extra-rounded' | 'dot';
 
 export type GradientDirection = 'horizontal' | 'vertical' | 'diagonal' | 'radial';
 
-export type FrameStyle = 'none' | 'border' | 'banner' | 'badge';
+export type FrameStyle =
+  | 'none'
+  | 'border'
+  | 'banner'
+  | 'badge'
+  | 'market-bag'
+  | 'ticket'
+  | 'stamp'
+  | 'ribbon'
+  | 'circle'
+  | 'chat-bubble'
+  | 'arrow'
+  | 'tag';
+
+/** A shape preset combines dot + cornerSquare + cornerDot into one click */
+export type ShapePreset =
+  | 'classic'
+  | 'modern'
+  | 'bubble'
+  | 'elegant'
+  | 'luxury'
+  | 'soft'
+  | 'retro'
+  | 'minimal'
+  | 'bold'
+  | 'tech';
+
+export type ShapeBorderStyle =
+  | 'solid'
+  | 'dashed'
+  | 'dotted'
+  | 'double'
+  | 'groove'
+  | 'ridge'
+  | 'shadow'
+  | 'glow'
+  | 'gradient-border'
+  | 'none';
+
+export type ShapeCenterStyle =
+  | 'default'
+  | 'circle'
+  | 'rounded-square'
+  | 'diamond'
+  | 'hexagon'
+  | 'star'
+  | 'heart'
+  | 'shield'
+  | 'cloud'
+  | 'cross';
 
 export type ExportSize = 512 | 1024 | 2048;
 
@@ -100,12 +149,19 @@ export interface QRState {
   gradientDirection: GradientDirection;
   transparentBg: boolean;
 
-  // Design - Dot Style
+  // Design - Shape (dot + corner combo)
   dotStyle: DotStyle;
-
-  // Design - Corner Style
   cornerSquareStyle: CornerSquareStyle;
   cornerDotStyle: CornerDotStyle;
+  activeShapePreset: ShapePreset | null;
+
+  // Design - Shape Border
+  shapeBorderStyle: ShapeBorderStyle;
+  shapeBorderColor: string;
+  shapeBorderWidth: number;
+
+  // Design - Shape Center
+  shapeCenterStyle: ShapeCenterStyle;
 
   // Design - Logo
   logoFile: File | null;
@@ -192,9 +248,15 @@ export const defaultQRState: QRState = {
   transparentBg: false,
 
   dotStyle: 'rounded',
-
   cornerSquareStyle: 'extra-rounded',
   cornerDotStyle: 'dot',
+  activeShapePreset: 'modern',
+
+  shapeBorderStyle: 'none',
+  shapeBorderColor: '#000000',
+  shapeBorderWidth: 2,
+
+  shapeCenterStyle: 'default',
 
   logoFile: null,
   logoDataUrl: null,

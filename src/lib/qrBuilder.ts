@@ -19,9 +19,9 @@ export function buildQROptions(
   const hasLogo = !!state.logoDataUrl;
   const ecl = hasLogo ? 'H' : 'M';
 
-  const dotsOptions: Options['dotsOptions'] = {
+  const dotsOptions = {
     type: state.dotStyle,
-  };
+  } as NonNullable<Options['dotsOptions']>;
 
   if (state.gradientEnabled) {
     dotsOptions.gradient = {

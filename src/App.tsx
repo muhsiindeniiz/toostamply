@@ -13,6 +13,18 @@ import PalettePage from '@/pages/PalettePage';
 import ColorFromImageGuidePage from '@/pages/ColorFromImageGuidePage';
 import TailwindPaletteGuidePage from '@/pages/TailwindPaletteGuidePage';
 import QRPage from '@/pages/QRPage';
+import InvoicePage from '@/pages/InvoicePage';
+import InvoiceGuideFreelancerPage from '@/pages/InvoiceGuideFreelancerPage';
+import InvoiceGuideSmallBusinessPage from '@/pages/InvoiceGuideSmallBusinessPage';
+import GradientPage from '@/pages/GradientPage';
+import GradientGuideOKLCHPage from '@/pages/GradientGuideOKLCHPage';
+import GradientGuideMeshPage from '@/pages/GradientGuideMeshPage';
+import GradientGuideAnimatedPage from '@/pages/GradientGuideAnimatedPage';
+import UIGradientsPage from '@/pages/UIGradientsPage';
+import GrabientPage from '@/pages/GrabientPage';
+import WebGradientsPage from '@/pages/WebGradientsPage';
+import CoolHuePage from '@/pages/CoolHuePage';
+import GradientButtonsPage from '@/pages/GradientButtonsPage';
 
 function App() {
   return (
@@ -32,6 +44,19 @@ function App() {
               <Route path="/color-palette-from-image" element={<ColorFromImageGuidePage />} />
               <Route path="/tailwind-color-palette-generator" element={<TailwindPaletteGuidePage />} />
               <Route path="/qr" element={<QRPage />} />
+              <Route path="/invoice" element={<InvoicePage />} />
+              <Route path="/invoice/guide-freelancer" element={<InvoiceGuideFreelancerPage />} />
+              <Route path="/invoice/guide-small-business" element={<InvoiceGuideSmallBusinessPage />} />
+              <Route path="/gradient" element={<GradientPage />} />
+              <Route path="/gradient/guide-oklch" element={<GradientGuideOKLCHPage />} />
+              <Route path="/gradient/guide-mesh" element={<GradientGuideMeshPage />} />
+              <Route path="/gradient/guide-animated" element={<GradientGuideAnimatedPage />} />
+              <Route path="/gradient/ui-gradients" element={<UIGradientsPage />} />
+              <Route path="/gradient/grabient" element={<GrabientPage />} />
+              <Route path="/gradient/web-gradients" element={<WebGradientsPage />} />
+              <Route path="/gradient/web-gradients/:slug" element={<WebGradientsPage />} />
+              <Route path="/gradient/coolhue" element={<CoolHuePage />} />
+              <Route path="/gradient/buttons" element={<GradientButtonsPage />} />
             </Routes>
           </main>
           <Footer />
