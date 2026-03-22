@@ -12,6 +12,16 @@ export default function CoolHuePage() {
         <title>CoolHue — 120 Cool Color Gradients | TooStamply</title>
         <meta name="description" content="120 beautiful cool-toned gradients. Copy CSS3 code with one click or download as PNG." />
         <link rel="canonical" href="https://www.toostamply.com/gradient/coolhue" />
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'WebApplication',
+          name: 'CoolHue — 120 Cool Color Gradients',
+          description: '120 beautiful cool-toned gradients. Copy CSS3 code with one click or download as PNG.',
+          url: 'https://www.toostamply.com/gradient/coolhue',
+          applicationCategory: 'DesignApplication',
+          operatingSystem: 'Any',
+          offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+        })}</script>
       </Helmet>
 
       <GradientSubNav />

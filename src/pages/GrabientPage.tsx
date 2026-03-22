@@ -35,6 +35,16 @@ export default function GrabientPage() {
         <title>Grabient — Gradient Palettes & Swatches | TooStamply</title>
         <meta name="description" content="Beautiful gradient palettes with customizable angles and types. Linear, angular, swatches views." />
         <link rel="canonical" href="https://www.toostamply.com/gradient/grabient" />
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'WebApplication',
+          name: 'Grabient — Gradient Palettes & Swatches',
+          description: 'Beautiful gradient palettes with customizable angles and types. Linear, angular, swatches views.',
+          url: 'https://www.toostamply.com/gradient/grabient',
+          applicationCategory: 'DesignApplication',
+          operatingSystem: 'Any',
+          offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+        })}</script>
       </Helmet>
 
       <GradientSubNav />

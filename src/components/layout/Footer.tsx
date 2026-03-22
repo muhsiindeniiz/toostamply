@@ -52,7 +52,7 @@ export function Footer() {
             </div>
           </div>
 
-          <p className="text-xs text-muted-foreground/60">
+          <p className="text-xs text-muted-foreground">
             Made with &hearts; &mdash; Free forever
           </p>
         </div>

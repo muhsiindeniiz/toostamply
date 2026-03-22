@@ -30,6 +30,16 @@ export default function UIGradientsPage() {
         <title>UI Gradients — Beautiful Color Gradients for Design | TooStamply</title>
         <meta name="description" content="Browse hundreds of beautiful UI gradients. Copy CSS code instantly. Free, no signup required." />
         <link rel="canonical" href="https://www.toostamply.com/gradient/ui-gradients" />
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'WebApplication',
+          name: 'UI Gradients — Beautiful Color Gradients for Design',
+          description: 'Browse hundreds of beautiful UI gradients. Copy CSS code instantly. Free, no signup required.',
+          url: 'https://www.toostamply.com/gradient/ui-gradients',
+          applicationCategory: 'DesignApplication',
+          operatingSystem: 'Any',
+          offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+        })}</script>
       </Helmet>
 
       <GradientSubNav />

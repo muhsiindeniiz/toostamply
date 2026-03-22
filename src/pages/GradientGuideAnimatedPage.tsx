@@ -10,6 +10,15 @@ export default function GradientGuideAnimatedPage() {
         <title>CSS Animated Gradient Background — Complete Guide with Generator | TooStamply</title>
         <meta name="description" content="Learn how to create smooth animated gradient backgrounds using CSS keyframes. Includes a free animated gradient generator and code examples." />
         <link rel="canonical" href="https://www.toostamply.com/gradient/guide-animated" />
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: 'CSS Animated Gradient Background — Complete Guide with Generator',
+          description: 'Learn how to create smooth animated gradient backgrounds using CSS keyframes. Includes a free animated gradient generator and code examples.',
+          author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/gradient/guide-animated' },
+        })}</script>
       </Helmet>
 
       <article className="max-w-3xl mx-auto px-4 py-12 sm:py-16">

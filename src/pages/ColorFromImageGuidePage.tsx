@@ -15,6 +15,15 @@ export default function ColorFromImageGuidePage() {
         <meta property="og:description" content={seo.description} />
         <meta property="og:url" content={seo.canonical} />
         <meta property="og:type" content="article" />
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: 'How to Extract a Color Palette from Any Image — Free Tool & Guide',
+          description: 'Extract colors from photos, logos, and artwork. Get HEX, RGB, HSL values. Export to Tailwind CSS, SCSS, Bootstrap. Free color palette extractor tool included.',
+          author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/color-palette-from-image' },
+        })}</script>
       </Helmet>
 
       <article className="mx-auto max-w-3xl px-4 py-12 space-y-8">

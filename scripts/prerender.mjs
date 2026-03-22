@@ -1,7 +1,8 @@
 /**
  * Post-build prerender script.
  * Creates route-specific index.html files with correct <title>, <meta>,
- * and <link rel="canonical"> so crawlers get proper SEO signals on first load.
+ * <link rel="canonical">, Open Graph, Twitter Card, and JSON-LD structured data
+ * so crawlers get proper SEO signals on first load.
  *
  * Blog post meta is auto-generated from blogPosts data.
  *
@@ -16,75 +17,128 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.resolve(__dirname, '../dist');
 const indexHtml = fs.readFileSync(path.join(distDir, 'index.html'), 'utf-8');
 
+const BASE = 'https://www.toostamply.com';
+
 // ── Static route meta ──
 const routeMeta = {
   '/signatures': {
     title: 'Free Email Signature Generator — Gmail, Outlook & Apple Mail (2025) | TooStamply',
     description: 'Create professional email signatures for free. 6 templates, custom colors, social icons. Works with Gmail, Outlook, Apple Mail. No signup, no watermark.',
+    ogTitle: 'Free Email Signature Generator for Gmail & Outlook | TooStamply',
+    ogDescription: 'Professional email signatures in 60 seconds. 6 templates, free forever.',
+    type: 'WebApplication',
   },
   '/qr': {
     title: 'Free QR Code Generator with Logo — Custom Colors, Shapes & SVG Export | TooStamply',
     description: 'Create custom QR codes with your logo, brand colors, 10 shape presets, and 12 frame styles. Download as PNG or SVG. Free forever, no signup, no watermark.',
+    ogTitle: 'Free QR Code Generator with Logo & Custom Design | TooStamply',
+    ogDescription: 'Custom QR codes with logo, colors, shapes, frames. PNG & SVG. Free forever.',
+    type: 'WebApplication',
   },
   '/palette': {
     title: 'Color Palette Generator from Image — Free, Export to Tailwind CSS & SCSS | TooStamply',
     description: 'Extract beautiful color palettes from any image. Export to Tailwind CSS, SCSS, CSS Variables, Bootstrap. WCAG contrast checker included. Free, no signup.',
+    ogTitle: 'Color Palette Generator from Image — Free & Developer-Ready',
+    ogDescription: 'Upload an image, extract colors, export to Tailwind CSS and SCSS instantly.',
+    type: 'WebApplication',
   },
   '/invoice': {
     title: 'Free Invoice Generator — No Signup, Instant PDF Download (2025) | TooStamply',
     description: 'Create professional invoices for free. 12 templates, multi-currency, tax calculator. Download PDF instantly. No account needed, no watermarks.',
+    ogTitle: 'Free Invoice Generator — No Signup, Instant PDF | TooStamply',
+    ogDescription: 'Create professional invoices for free. 12 templates, instant PDF download.',
+    type: 'WebApplication',
   },
   '/gradient': {
     title: 'CSS Gradient Generator — Free Visual Editor with 150+ Presets | TooStamply',
     description: 'Create CSS gradients visually. Linear, radial, conic, mesh, animated. Copy CSS code instantly. 150+ curated presets. Free, no signup.',
+    ogTitle: 'CSS Gradient Generator — Free Visual Editor | TooStamply',
+    ogDescription: 'Create CSS gradients visually. 150+ curated presets. Free, no signup.',
+    type: 'WebApplication',
   },
   '/how-to-add-to-gmail': {
     title: 'How to Add an Email Signature in Gmail — Step-by-Step Guide (2025) | TooStamply',
     description: 'Add a professional HTML email signature to Gmail in 3 steps. Free signature generator included.',
+    type: 'Article',
   },
   '/how-to-add-to-outlook': {
     title: 'How to Create & Add Email Signature in Outlook (2025 Guide) | TooStamply',
     description: 'Step-by-step guide to creating and adding a professional email signature in Outlook.',
+    type: 'Article',
   },
   '/how-to-add-to-apple-mail': {
     title: 'How to Add an Email Signature in Apple Mail — macOS Guide (2025) | TooStamply',
     description: 'Add a custom HTML email signature to Apple Mail on Mac. Step-by-step guide.',
+    type: 'Article',
   },
   '/color-palette-from-image': {
     title: 'How to Extract a Color Palette from Any Image — Free Tool & Guide | TooStamply',
     description: 'Extract colors from photos, logos, and artwork. Export to Tailwind CSS, SCSS, Bootstrap. Free tool included.',
+    type: 'Article',
   },
   '/tailwind-color-palette-generator': {
     title: 'Tailwind CSS Color Palette Generator — Custom Colors from Image (Free) | TooStamply',
     description: 'Generate custom Tailwind CSS color palettes from images. Free Tailwind color generator.',
+    type: 'Article',
   },
   '/invoice/guide-freelancer': {
     title: 'Best Invoice Generator for Freelancers — Free Templates & PDF | TooStamply',
     description: 'Create freelance invoices in 60 seconds. Professional templates, automatic calculations, instant PDF.',
+    type: 'Article',
   },
   '/invoice/guide-small-business': {
     title: 'Invoice Template Generator for Small Business — Free PDF | TooStamply',
     description: 'Professional invoice templates for small businesses. Free generator with tax calculator.',
+    type: 'Article',
   },
   '/gradient/guide-oklch': {
     title: 'OKLCH Color Space for CSS Gradients — Guide & Generator | TooStamply',
     description: 'Learn how OKLCH produces smoother CSS gradients. Free generator with OKLCH support.',
+    type: 'Article',
   },
   '/gradient/guide-mesh': {
     title: 'CSS Mesh Gradient Generator — Free Tool & Guide | TooStamply',
     description: 'Create beautiful mesh gradients with CSS. Multi-point color blends for modern UI design.',
+    type: 'Article',
   },
   '/gradient/guide-animated': {
     title: 'Animated CSS Gradient Background — Generator & Code Examples | TooStamply',
     description: 'Create animated CSS gradient backgrounds. Moving gradients with pure CSS keyframes.',
+    type: 'Article',
+  },
+  '/gradient/ui-gradients': {
+    title: 'UI Gradients — Beautiful Color Gradients for Design | TooStamply',
+    description: 'Browse hundreds of beautiful UI gradients. Copy CSS code instantly. Free, no signup required.',
+    type: 'WebApplication',
+  },
+  '/gradient/grabient': {
+    title: 'Grabient — Free CSS Gradient Generator & Collection | TooStamply',
+    description: 'Browse and customize beautiful CSS gradients. Copy code instantly.',
+    type: 'WebApplication',
+  },
+  '/gradient/web-gradients': {
+    title: 'Web Gradients — 180 Free Linear Gradients for Web Design | TooStamply',
+    description: '180 curated linear gradients for web design. Copy CSS code in one click.',
+    type: 'WebApplication',
+  },
+  '/gradient/coolhue': {
+    title: 'CoolHue — Curated Gradient Color Palettes | TooStamply',
+    description: 'Browse curated gradient color palettes. Copy CSS code instantly.',
+    type: 'WebApplication',
+  },
+  '/gradient/buttons': {
+    title: 'CSS Gradient Buttons — Ready-to-Use Button Styles | TooStamply',
+    description: 'Beautiful CSS gradient buttons with hover effects. Copy code instantly.',
+    type: 'WebApplication',
   },
   '/blog': {
     title: 'Blog — Free Tool Guides & Tutorials | TooStamply',
     description: 'Guides, tutorials, and best practices for QR codes, email signatures, color palettes, invoices, and CSS gradients.',
+    type: 'Blog',
   },
 };
 
-// ── Blog post meta (read from built JS is not possible, so define slug→meta map here) ──
+// ── Blog post meta ──
 const blogMeta = {
   'free-qr-code-generator-with-logo': {
     title: 'Free QR Code Generator with Logo — No Signup, No Watermark (2025) | TooStamply',
@@ -191,6 +245,36 @@ const staticRoutes = [
 const blogRoutes = Object.keys(blogMeta).map((slug) => `/blog/${slug}`);
 const allRoutes = [...staticRoutes, ...blogRoutes];
 
+// ── JSON-LD generators ──
+function buildJsonLd(meta, route) {
+  const url = `${BASE}${route}`;
+  const headline = meta.title.replace(/ \| TooStamply$/, '');
+
+  if (meta.type === 'WebApplication') {
+    return {
+      '@context': 'https://schema.org',
+      '@type': 'WebApplication',
+      name: headline,
+      description: meta.description,
+      url,
+      applicationCategory: 'DesignApplication',
+      operatingSystem: 'Any',
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    };
+  }
+
+  // Article / BlogPosting
+  return {
+    '@context': 'https://schema.org',
+    '@type': route.startsWith('/blog/') ? 'BlogPosting' : 'Article',
+    headline,
+    description: meta.description,
+    author: { '@type': 'Organization', name: 'TooStamply', url: BASE },
+    publisher: { '@type': 'Organization', name: 'TooStamply', url: BASE },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+  };
+}
+
 // ── Generate ──
 function injectMeta(html, meta, route) {
   let out = html;
@@ -200,11 +284,41 @@ function injectMeta(html, meta, route) {
       /<meta name="description" content="[^"]*"/,
       `<meta name="description" content="${meta.description}"`
     );
+    // Update OG tags
+    const ogTitle = meta.ogTitle || meta.title;
+    const ogDesc = meta.ogDescription || meta.description;
+    out = out.replace(
+      /<meta property="og:title" content="[^"]*"/,
+      `<meta property="og:title" content="${ogTitle}"`
+    );
+    out = out.replace(
+      /<meta property="og:description" content="[^"]*"/,
+      `<meta property="og:description" content="${ogDesc}"`
+    );
+    out = out.replace(
+      /<meta property="og:url" content="[^"]*"/,
+      `<meta property="og:url" content="${BASE}${route}"`
+    );
+    out = out.replace(
+      /<meta name="twitter:title" content="[^"]*"/,
+      `<meta name="twitter:title" content="${ogTitle}"`
+    );
+    out = out.replace(
+      /<meta name="twitter:description" content="[^"]*"/,
+      `<meta name="twitter:description" content="${ogDesc}"`
+    );
+
+    // Inject JSON-LD before </head>
+    const jsonLd = buildJsonLd(meta, route);
+    out = out.replace(
+      '</head>',
+      `    <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>\n  </head>`
+    );
   }
   // Always set correct canonical
   out = out.replace(
     /<link rel="canonical" href="[^"]*"/,
-    `<link rel="canonical" href="https://www.toostamply.com${route}"`
+    `<link rel="canonical" href="${BASE}${route}"`
   );
   return out;
 }
@@ -217,7 +331,7 @@ for (const route of allRoutes) {
 
   // Find meta from static routes or blog
   const slug = route.startsWith('/blog/') ? route.replace('/blog/', '') : null;
-  const meta = routeMeta[route] || (slug && blogMeta[slug]) || null;
+  const meta = routeMeta[route] || (slug && { ...blogMeta[slug], type: 'BlogPosting' }) || null;
 
   const html = injectMeta(indexHtml, meta, route);
   fs.writeFileSync(path.join(dir, 'index.html'), html);
@@ -228,6 +342,7 @@ for (const route of allRoutes) {
 const notFoundHtml = injectMeta(indexHtml, {
   title: 'Page Not Found | TooStamply',
   description: 'The page you are looking for does not exist. Browse our free tools for developers and designers.',
+  type: 'WebPage',
 }, '/404');
 fs.writeFileSync(path.join(distDir, '404.html'), notFoundHtml);
 

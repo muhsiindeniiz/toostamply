@@ -15,6 +15,15 @@ export default function TailwindPaletteGuidePage() {
         <meta property="og:description" content={seo.description} />
         <meta property="og:url" content={seo.canonical} />
         <meta property="og:type" content="article" />
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: 'Tailwind CSS Color Palette Generator — Custom Colors from Image (Free)',
+          description: 'Generate custom Tailwind CSS color palettes from images. Get tailwind.config.js and Tailwind v4 @theme output with full shade scales. Free Tailwind color generator.',
+          author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/tailwind-color-palette-generator' },
+        })}</script>
       </Helmet>
 
       <article className="mx-auto max-w-3xl px-4 py-12 space-y-8">

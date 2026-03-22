@@ -12,6 +12,15 @@ export default function InvoiceGuideFreelancerPage() {
         <link rel="canonical" href="https://www.toostamply.com/invoice/guide-freelancer" />
         <meta property="og:title" content="How to Create a Professional Invoice as a Freelancer | TooStamply" />
         <meta property="og:description" content="Step-by-step guide for freelancers on creating invoices that get paid faster." />
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: 'How to Create a Professional Invoice as a Freelancer (Free Template)',
+          description: 'Step-by-step guide for freelancers on creating invoices that get paid faster. Includes what to include, how to set payment terms, and a free invoice generator.',
+          author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/invoice/guide-freelancer' },
+        })}</script>
       </Helmet>
 
       <article className="max-w-3xl mx-auto px-4 py-12 sm:py-16">

@@ -12,6 +12,15 @@ export default function InvoiceGuideSmallBusinessPage() {
         <link rel="canonical" href="https://www.toostamply.com/invoice/guide-small-business" />
         <meta property="og:title" content="Free Invoice Generator for Small Businesses | TooStamply" />
         <meta property="og:description" content="Create unlimited professional invoices with multi-currency, tax support, and custom branding. Free forever." />
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: 'Free Invoice Generator for Small Businesses — No Signup Required',
+          description: 'Create unlimited professional invoices for your small business. Multi-currency, tax support, custom branding. Free forever, no account needed.',
+          author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/invoice/guide-small-business' },
+        })}</script>
       </Helmet>
 
       <article className="max-w-3xl mx-auto px-4 py-12 sm:py-16">

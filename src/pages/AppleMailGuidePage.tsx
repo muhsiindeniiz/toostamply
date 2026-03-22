@@ -9,6 +9,15 @@ export default function AppleMailGuidePage() {
         <title>{seoData.appleMail.title}</title>
         <meta name="description" content={seoData.appleMail.description} />
         <link rel="canonical" href={seoData.appleMail.canonical} />
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: 'How to Add an Email Signature in Apple Mail — macOS Guide (2025)',
+          description: 'Add a custom HTML email signature to Apple Mail on Mac. Step-by-step guide with file path instructions. Free signature generator included.',
+          author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/how-to-add-to-apple-mail' },
+        })}</script>
       </Helmet>
 
       <article className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-12">

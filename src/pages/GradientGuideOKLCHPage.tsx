@@ -10,6 +10,15 @@ export default function GradientGuideOKLCHPage() {
         <title>What Is OKLCH and Why It Makes Better CSS Gradients | TooStamply</title>
         <meta name="description" content="Learn why OKLCH color interpolation produces smoother, more vibrant CSS gradients than sRGB. Includes live examples and a free gradient generator." />
         <link rel="canonical" href="https://www.toostamply.com/gradient/guide-oklch" />
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: 'What Is OKLCH and Why It Makes Better CSS Gradients',
+          description: 'Learn why OKLCH color interpolation produces smoother, more vibrant CSS gradients than sRGB. Includes live examples and a free gradient generator.',
+          author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/gradient/guide-oklch' },
+        })}</script>
       </Helmet>
 
       <article className="max-w-3xl mx-auto px-4 py-12 sm:py-16">

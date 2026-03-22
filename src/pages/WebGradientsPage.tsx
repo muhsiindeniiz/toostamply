@@ -110,6 +110,16 @@ export default function WebGradientsPage() {
         <title>Web Gradients — 200+ Free CSS Gradients | TooStamply</title>
         <meta name="description" content="Collection of 200+ beautiful web gradients. Copy CSS code with one click. Free for personal and commercial use." />
         <link rel="canonical" href="https://www.toostamply.com/gradient/web-gradients" />
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'WebApplication',
+          name: 'Web Gradients — 200+ Free CSS Gradients',
+          description: 'Collection of 200+ beautiful web gradients. Copy CSS code with one click. Free for personal and commercial use.',
+          url: 'https://www.toostamply.com/gradient/web-gradients',
+          applicationCategory: 'DesignApplication',
+          operatingSystem: 'Any',
+          offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+        })}</script>
       </Helmet>
 
       <GradientSubNav />

@@ -7,6 +7,7 @@ export async function generateAndDownloadPDF(state: InvoiceState): Promise<void>
   const [{ pdf }, { InvoicePDFDocument }] = await Promise.all([
     import('@react-pdf/renderer'),
     import('@/components/invoice/pdf/InvoicePDFDocument'),
+    import('@/lib/pdfFonts'),
   ]);
 
   const labels = getLabels(state.language);

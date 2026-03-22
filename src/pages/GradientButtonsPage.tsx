@@ -47,6 +47,16 @@ export default function GradientButtonsPage() {
         <title>Gradient Buttons — 200+ CSS Gradient Button Styles | TooStamply</title>
         <meta name="description" content="Browse 200+ beautiful CSS gradient buttons. Copy code with one click. Hover effects included." />
         <link rel="canonical" href="https://www.toostamply.com/gradient/buttons" />
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'WebApplication',
+          name: 'Gradient Buttons — 200+ CSS Gradient Button Styles',
+          description: 'Browse 200+ beautiful CSS gradient buttons. Copy code with one click. Hover effects included.',
+          url: 'https://www.toostamply.com/gradient/buttons',
+          applicationCategory: 'DesignApplication',
+          operatingSystem: 'Any',
+          offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+        })}</script>
       </Helmet>
 
       <GradientSubNav />

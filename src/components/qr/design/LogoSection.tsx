@@ -65,7 +65,7 @@ export function LogoSection({ state, update }: Props) {
             >
               <Upload className="h-5 w-5 text-muted-foreground mb-1" />
               <span className="text-sm text-muted-foreground">Upload your logo</span>
-              <span className="text-xs text-muted-foreground/70">PNG, SVG, JPG up to 2MB</span>
+              <span className="text-xs text-muted-foreground">PNG, SVG, JPG up to 2MB</span>
               <input
                 type="file"
                 className="hidden"

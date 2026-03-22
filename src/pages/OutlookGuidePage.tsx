@@ -9,6 +9,15 @@ export default function OutlookGuidePage() {
         <title>{seoData.outlook.title}</title>
         <meta name="description" content={seoData.outlook.description} />
         <link rel="canonical" href={seoData.outlook.canonical} />
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: 'How to Create & Add Email Signature in Outlook (2025 Guide)',
+          description: 'Step-by-step guide to creating and adding a professional email signature in Outlook. Desktop, web, and mobile instructions. Free signature generator included.',
+          author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/how-to-add-to-outlook' },
+        })}</script>
       </Helmet>
 
       <article className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-12">

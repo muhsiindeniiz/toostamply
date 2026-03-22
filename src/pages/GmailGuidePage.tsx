@@ -9,6 +9,15 @@ export default function GmailGuidePage() {
         <title>{seoData.gmail.title}</title>
         <meta name="description" content={seoData.gmail.description} />
         <link rel="canonical" href={seoData.gmail.canonical} />
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: 'How to Add an Email Signature in Gmail — Step-by-Step Guide (2025)',
+          description: 'Add a professional HTML email signature to Gmail in 3 steps. Free signature generator included. Works with Gmail web and mobile. Screenshots and step-by-step instructions.',
+          author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+          mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/how-to-add-to-gmail' },
+        })}</script>
       </Helmet>
 
       <article className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-12">
