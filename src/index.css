@@ -135,7 +135,6 @@
     @apply bg-background text-foreground;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    text-rendering: optimizeLegibility;
     }
   html {
     @apply font-sans;
@@ -143,12 +142,8 @@
     -webkit-tap-highlight-color: transparent;
     }
 
-  /* Ensure minimum touch target size for interactive elements on mobile */
+  /* Prevent 300ms tap delay on mobile */
   @media (pointer: coarse) {
-    button, a, input, select, textarea, [role="button"] {
-      min-height: 44px;
-    }
-    /* Prevent 300ms tap delay on mobile */
     button, a, [role="button"] {
       touch-action: manipulation;
     }
