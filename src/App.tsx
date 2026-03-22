@@ -12,6 +12,7 @@ import AppleMailGuidePage from '@/pages/AppleMailGuidePage';
 import PalettePage from '@/pages/PalettePage';
 import ColorFromImageGuidePage from '@/pages/ColorFromImageGuidePage';
 import TailwindPaletteGuidePage from '@/pages/TailwindPaletteGuidePage';
+import QRPage from '@/pages/QRPage';
 
 function App() {
   return (
@@ -30,6 +31,7 @@ function App() {
               <Route path="/palette" element={<PalettePage />} />
               <Route path="/color-palette-from-image" element={<ColorFromImageGuidePage />} />
               <Route path="/tailwind-color-palette-generator" element={<TailwindPaletteGuidePage />} />
+              <Route path="/qr" element={<QRPage />} />
             </Routes>
           </main>
           <Footer />

@@ -17,11 +17,14 @@ export function Footer() {
                 <Link to="/signatures" className="text-muted-foreground hover:text-foreground transition-colors">
                   Email Signatures
                 </Link>
+                <Link to="/templates" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Signature Templates
+                </Link>
+                <Link to="/qr" className="text-muted-foreground hover:text-foreground transition-colors">
+                  QR Code Generator
+                </Link>
                 <Link to="/palette" className="text-muted-foreground hover:text-foreground transition-colors">
                   Color Palette
-                </Link>
-                <Link to="/templates" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Templates
                 </Link>
               </nav>
             </div>
@@ -31,13 +34,13 @@ export function Footer() {
               <span className="font-medium text-foreground text-xs uppercase tracking-wider">Guides</span>
               <nav className="flex flex-wrap justify-center gap-x-4 gap-y-1">
                 <Link to="/how-to-add-to-gmail" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Gmail Guide
+                  Gmail
                 </Link>
                 <Link to="/how-to-add-to-outlook" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Outlook Guide
+                  Outlook
                 </Link>
                 <Link to="/how-to-add-to-apple-mail" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Apple Mail Guide
+                  Apple Mail
                 </Link>
                 <Link to="/color-palette-from-image" className="text-muted-foreground hover:text-foreground transition-colors">
                   Color from Image

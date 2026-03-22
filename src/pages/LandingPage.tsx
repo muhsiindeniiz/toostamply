@@ -1,34 +1,55 @@
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
-import { Mail, Palette, Zap, UserX, ShieldCheck } from 'lucide-react';
+import {
+  Pen,
+  QrCode,
+  Palette,
+  Zap,
+  UserX,
+  ShieldCheck,
+  ArrowRight,
+} from 'lucide-react';
 import { seoData } from '@/lib/seoData';
 
 const tools = [
   {
-    icon: Mail,
+    icon: Pen,
     name: 'Email Signature Generator',
-    description: 'Create professional email signatures in 60 seconds',
+    description: 'Professional HTML email signatures in 60 seconds',
     features: [
       '6 stunning templates',
       'Works with Gmail, Outlook & Apple Mail',
-      'Live preview',
-      'One-click copy',
+      'Live preview & one-click copy',
     ],
     link: '/signatures',
-    badge: 'Free',
+    cta: 'Create Signature',
+    badge: 'Popular',
+  },
+  {
+    icon: QrCode,
+    name: 'QR Code Generator',
+    description: 'Custom QR codes with your logo, brand colors & frames',
+    features: [
+      '12 QR types — URL, WiFi, vCard, WhatsApp & more',
+      'Logo upload, dot styles, gradient colors',
+      'PNG & SVG export, batch generation',
+    ],
+    link: '/qr',
+    cta: 'Create QR Code',
+    badge: 'New',
   },
   {
     icon: Palette,
     name: 'Color Palette Generator',
-    description: 'Extract color palettes from any image',
+    description: 'Extract beautiful color palettes from any image',
     features: [
       'Export to Tailwind, SCSS, Bootstrap & more',
       'WCAG contrast checker',
-      '9 export formats',
       'Live UI mockup preview',
     ],
     link: '/palette',
-    badge: 'No Signup',
+    cta: 'Extract Colors',
+    badge: 'Free',
   },
 ] as const;
 
@@ -36,17 +57,20 @@ const whyItems = [
   {
     icon: Zap,
     title: '100% Free',
-    description: 'No hidden paywalls, no premium tier. Every feature is free forever.',
+    description:
+      'No hidden paywalls, no premium tier, no watermarks. Every feature is free forever.',
   },
   {
     icon: UserX,
     title: 'No Signup',
-    description: 'No account needed. Just open the tool and start creating.',
+    description:
+      'No account needed, no email required. Just open the tool and start creating.',
   },
   {
     icon: ShieldCheck,
     title: 'Privacy First',
-    description: 'Everything runs in your browser. We never upload or store your data.',
+    description:
+      'Everything runs in your browser. We never upload or store your data.',
   },
 ] as const;
 
@@ -71,6 +95,12 @@ const jsonLd = {
         {
           '@type': 'ListItem',
           position: 2,
+          name: 'QR Code Generator',
+          url: 'https://toostamply.com/qr',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
           name: 'Color Palette Generator',
           url: 'https://toostamply.com/palette',
         },
@@ -92,67 +122,120 @@ export default function LandingPage() {
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Helmet>
 
-      {/* Hero Section */}
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 sm:py-28 text-center">
-        <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-          Free Developer &amp; Design Tools
-        </h1>
-        <p className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-          Beautiful, fast, no-signup tools for developers and designers. Create
-          email signatures, extract color palettes, and more &mdash; all free,
-          forever.
-        </p>
-        <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-          <Link
-            to="/signatures"
-            className="inline-flex items-center justify-center rounded-lg bg-primary px-6 py-3 text-sm font-medium text-primary-foreground shadow hover:bg-primary/90 transition-colors"
-          >
-            Email Signatures &rarr;
-          </Link>
-          <Link
-            to="/palette"
-            className="inline-flex items-center justify-center rounded-lg border border-input bg-background px-6 py-3 text-sm font-medium shadow-sm hover:bg-accent hover:text-accent-foreground transition-colors"
-          >
-            Color Palette &rarr;
-          </Link>
+      {/* Hero */}
+      <section className="relative overflow-hidden">
+        {/* Subtle background grid */}
+        <div className="absolute inset-0 -z-10 bg-[linear-gradient(to_right,hsl(var(--muted))_1px,transparent_1px),linear-gradient(to_bottom,hsl(var(--muted))_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,black_70%,transparent_100%)]" />
+
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-24 sm:py-32 text-center">
+          <div className="inline-flex items-center gap-2 rounded-full border bg-muted/60 px-4 py-1.5 text-xs font-medium text-muted-foreground mb-8">
+            <span className="relative flex h-2 w-2">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-75" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-green-500" />
+            </span>
+            3 free tools — no signup, no limits
+          </div>
+
+          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
+            Free Tools for Developers
+            <br />
+            <span className="text-muted-foreground">&amp; Designers</span>
+          </h1>
+
+          <p className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+            Email signatures, QR codes, color palettes — all running in your
+            browser. No accounts, no paywalls, no data uploaded.
+          </p>
+
+          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
+            <Link
+              to="/signatures"
+              className="inline-flex items-center justify-center rounded-full bg-primary px-8 py-3 text-sm font-medium text-primary-foreground shadow hover:bg-primary/90 transition-colors"
+            >
+              Email Signatures
+              <ArrowRight className="ml-2 h-4 w-4" />
+            </Link>
+            <Link
+              to="/qr"
+              className="inline-flex items-center justify-center rounded-full border bg-secondary px-8 py-3 text-sm font-medium text-secondary-foreground shadow-sm hover:bg-secondary/80 transition-colors"
+            >
+              QR Code Generator
+              <ArrowRight className="ml-2 h-4 w-4" />
+            </Link>
+            <Link
+              to="/palette"
+              className="inline-flex items-center justify-center rounded-full px-8 py-3 text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
+            >
+              Color Palette
+              <ArrowRight className="ml-2 h-4 w-4" />
+            </Link>
+          </div>
+
+          {/* Stats */}
+          <div className="mt-16 flex flex-wrap items-center justify-center gap-x-12 gap-y-4 text-sm text-muted-foreground">
+            <div className="flex items-center gap-2">
+              <span className="text-2xl font-bold text-foreground">3</span>
+              Free Tools
+            </div>
+            <div className="flex items-center gap-2">
+              <span className="text-2xl font-bold text-foreground">0</span>
+              Signups Required
+            </div>
+            <div className="flex items-center gap-2">
+              <span className="text-2xl font-bold text-foreground">100%</span>
+              Client-Side
+            </div>
+          </div>
         </div>
       </section>
 
       {/* Tools Grid */}
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pb-20">
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pb-24">
         <h2 className="text-3xl font-bold tracking-tight text-center sm:text-4xl">
-          Our Tools
+          Everything You Need
         </h2>
-        <div className="mt-12 grid gap-8 sm:grid-cols-2">
+        <p className="mt-3 text-center text-muted-foreground max-w-xl mx-auto">
+          Professional-grade tools that other sites charge $10–60/month for —
+          completely free, forever.
+        </p>
+
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {tools.map((tool) => (
-            <div
+            <Link
               key={tool.name}
-              className="relative rounded-xl border bg-card p-8 transition-shadow hover:shadow-lg"
+              to={tool.link}
+              className="group relative rounded-xl border bg-card p-6 transition-all hover:shadow-lg hover:border-primary/30"
             >
-              <span className="absolute top-4 right-4 inline-flex items-center rounded-full bg-primary/10 px-3 py-0.5 text-xs font-medium text-primary">
+              <span className="absolute top-4 right-4 inline-flex items-center rounded-full bg-primary/10 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-primary">
                 {tool.badge}
               </span>
-              <tool.icon className="h-10 w-10 text-primary mb-4" />
-              <h3 className="text-xl font-semibold">{tool.name}</h3>
-              <p className="mt-2 text-muted-foreground">{tool.description}</p>
-              <ul className="mt-4 space-y-2">
+
+              <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-primary/10 mb-4">
+                <tool.icon className="h-5 w-5 text-primary" />
+              </div>
+
+              <h3 className="text-lg font-semibold">{tool.name}</h3>
+              <p className="mt-1.5 text-sm text-muted-foreground">
+                {tool.description}
+              </p>
+
+              <ul className="mt-4 space-y-1.5">
                 {tool.features.map((feat) => (
                   <li
                     key={feat}
                     className="flex items-start gap-2 text-sm text-muted-foreground"
                   >
-                    <span className="mt-1 block h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
+                    <span className="mt-1.5 block h-1 w-1 shrink-0 rounded-full bg-primary" />
                     {feat}
                   </li>
                 ))}
               </ul>
-              <Link
-                to={tool.link}
-                className="mt-6 inline-flex items-center text-sm font-medium text-primary hover:underline"
-              >
-                Try it free &rarr;
-              </Link>
-            </div>
+
+              <div className="mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-primary group-hover:gap-2.5 transition-all">
+                {tool.cta}
+                <ArrowRight className="h-3.5 w-3.5" />
+              </div>
+            </Link>
           ))}
         </div>
       </section>
@@ -198,20 +281,39 @@ export default function LandingPage() {
             </Link>{' '}
             lets you create professional HTML signatures in 60 seconds. Choose
             from 6 beautiful templates, customize colors and fonts, and copy your
-            signature directly into Gmail, Outlook, or Apple Mail. Need help? Read
-            our step-by-step guides for{' '}
-            <Link to="/how-to-add-to-gmail" className="text-primary hover:underline">
+            signature directly into Gmail, Outlook, or Apple Mail. Need help?
+            Read our step-by-step guides for{' '}
+            <Link
+              to="/how-to-add-to-gmail"
+              className="text-primary hover:underline"
+            >
               Gmail
             </Link>
             ,{' '}
-            <Link to="/how-to-add-to-outlook" className="text-primary hover:underline">
+            <Link
+              to="/how-to-add-to-outlook"
+              className="text-primary hover:underline"
+            >
               Outlook
             </Link>
             , and{' '}
-            <Link to="/how-to-add-to-apple-mail" className="text-primary hover:underline">
+            <Link
+              to="/how-to-add-to-apple-mail"
+              className="text-primary hover:underline"
+            >
               Apple Mail
             </Link>
             .
+          </p>
+          <p>
+            The{' '}
+            <Link to="/qr" className="text-primary hover:underline">
+              QR code generator
+            </Link>{' '}
+            creates fully customized QR codes with your logo, brand colors, dot
+            styles, and frames. It supports 12 data types including URL, WiFi,
+            vCard, WhatsApp, Email, and SMS. Download as high-resolution PNG or
+            scalable SVG &mdash; no watermarks, no scan limits, no expiry.
           </p>
           <p>
             The{' '}
@@ -222,11 +324,17 @@ export default function LandingPage() {
             your palette instantly to Tailwind CSS, SCSS variables, CSS custom
             properties, Bootstrap, and more. It also includes a built-in WCAG
             contrast checker and live UI mockup preview. Learn more about{' '}
-            <Link to="/color-palette-from-image" className="text-primary hover:underline">
+            <Link
+              to="/color-palette-from-image"
+              className="text-primary hover:underline"
+            >
               extracting colors from images
             </Link>{' '}
             or generating a{' '}
-            <Link to="/tailwind-color-palette-generator" className="text-primary hover:underline">
+            <Link
+              to="/tailwind-color-palette-generator"
+              className="text-primary hover:underline"
+            >
               custom Tailwind color palette
             </Link>
             .

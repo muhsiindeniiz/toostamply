@@ -50,4 +50,11 @@ export const seoData = {
     description: 'Generate custom Tailwind color palettes from images. Get tailwind.config.js and Tailwind v4 @theme output instantly. Free, no signup.',
     canonical: 'https://toostamply.com/tailwind-color-palette-generator',
   },
+  qr: {
+    title: 'Free QR Code Generator with Logo — Custom Colors, SVG Export | TooStamply',
+    description: 'Create custom QR codes with your logo, brand colors, dot styles, and frames. Download as PNG or SVG. Free forever, no signup, no watermark, no expiry.',
+    canonical: 'https://toostamply.com/qr',
+    ogTitle: 'Free QR Code Generator with Logo | TooStamply',
+    ogDescription: 'Create custom QR codes with your logo and brand colors. Free forever.',
+  },
 } as const;
