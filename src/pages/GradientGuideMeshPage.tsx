@@ -9,7 +9,7 @@ export default function GradientGuideMeshPage() {
       <Helmet>
         <title>CSS Mesh Gradient Generator — How to Create Blurry Figma-Style Backgrounds | TooStamply</title>
         <meta name="description" content="Step-by-step guide to creating mesh gradients for web. Includes a free mesh gradient generator and explains the SVG and CSS techniques used." />
-        <link rel="canonical" href="https://toostamply.com/gradient/guide-mesh" />
+        <link rel="canonical" href="https://www.toostamply.com/gradient/guide-mesh" />
       </Helmet>
 
       <article className="max-w-3xl mx-auto px-4 py-12 sm:py-16">

@@ -109,7 +109,7 @@ export default function WebGradientsPage() {
       <Helmet>
         <title>Web Gradients — 200+ Free CSS Gradients | TooStamply</title>
         <meta name="description" content="Collection of 200+ beautiful web gradients. Copy CSS code with one click. Free for personal and commercial use." />
-        <link rel="canonical" href="https://toostamply.com/gradient/web-gradients" />
+        <link rel="canonical" href="https://www.toostamply.com/gradient/web-gradients" />
       </Helmet>
 
       <GradientSubNav />

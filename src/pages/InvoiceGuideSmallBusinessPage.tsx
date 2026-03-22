@@ -9,7 +9,7 @@ export default function InvoiceGuideSmallBusinessPage() {
       <Helmet>
         <title>Free Invoice Generator for Small Businesses — No Signup Required | TooStamply</title>
         <meta name="description" content="Create unlimited professional invoices for your small business. Multi-currency, tax support, custom branding. Free forever, no account needed." />
-        <link rel="canonical" href="https://toostamply.com/invoice/guide-small-business" />
+        <link rel="canonical" href="https://www.toostamply.com/invoice/guide-small-business" />
         <meta property="og:title" content="Free Invoice Generator for Small Businesses | TooStamply" />
         <meta property="og:description" content="Create unlimited professional invoices with multi-currency, tax support, and custom branding. Free forever." />
       </Helmet>

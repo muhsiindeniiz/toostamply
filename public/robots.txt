@@ -4,6 +4,6 @@ Allow: /
 Disallow: /assets/
 Disallow: /templates
 
-Sitemap: https://toostamply.com/sitemap.xml
+Sitemap: https://www.toostamply.com/sitemap.xml
 
-Host: https://toostamply.com
+Host: https://www.toostamply.com

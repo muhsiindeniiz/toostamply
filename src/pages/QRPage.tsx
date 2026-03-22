@@ -108,7 +108,7 @@ export default function QRPage() {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
     name: 'TooStamply QR Code Generator',
-    url: 'https://toostamply.com/qr',
+    url: 'https://www.toostamply.com/qr',
     applicationCategory: 'UtilityApplication',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   };
@@ -131,10 +131,10 @@ export default function QRPage() {
           name="description"
           content="Create custom QR codes with your logo, brand colors, dot styles, and frames. Download as PNG or SVG. Free forever, no signup, no watermark, no expiry. URL, WiFi, vCard, WhatsApp, Email, SMS and more."
         />
-        <link rel="canonical" href="https://toostamply.com/qr" />
+        <link rel="canonical" href="https://www.toostamply.com/qr" />
         <meta property="og:title" content="Free QR Code Generator with Logo | TooStamply" />
         <meta property="og:description" content="Create custom QR codes with your logo and brand colors. Free forever." />
-        <meta property="og:url" content="https://toostamply.com/qr" />
+        <meta property="og:url" content="https://www.toostamply.com/qr" />
         <meta property="og:type" content="website" />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
         <script type="application/ld+json">{JSON.stringify(faqJsonLd)}</script>

@@ -29,17 +29,17 @@ export default function BlogPostPage() {
     headline: post.title,
     description: post.description,
     datePublished: post.date,
-    url: `https://toostamply.com/blog/${post.slug}`,
+    url: `https://www.toostamply.com/blog/${post.slug}`,
     keywords: post.keywords.join(', '),
     author: {
       '@type': 'Organization',
       name: 'TooStamply',
-      url: 'https://toostamply.com',
+      url: 'https://www.toostamply.com',
     },
     publisher: {
       '@type': 'Organization',
       name: 'TooStamply',
-      url: 'https://toostamply.com',
+      url: 'https://www.toostamply.com',
     },
   };
 
@@ -49,10 +49,10 @@ export default function BlogPostPage() {
         <title>{post.title} | TooStamply</title>
         <meta name="description" content={post.description} />
         <meta name="keywords" content={post.keywords.join(', ')} />
-        <link rel="canonical" href={`https://toostamply.com/blog/${post.slug}`} />
+        <link rel="canonical" href={`https://www.toostamply.com/blog/${post.slug}`} />
         <meta property="og:title" content={post.title} />
         <meta property="og:description" content={post.description} />
-        <meta property="og:url" content={`https://toostamply.com/blog/${post.slug}`} />
+        <meta property="og:url" content={`https://www.toostamply.com/blog/${post.slug}`} />
         <meta property="og:type" content="article" />
         <meta property="article:published_time" content={post.date} />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>

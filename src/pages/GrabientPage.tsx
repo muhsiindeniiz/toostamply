@@ -34,7 +34,7 @@ export default function GrabientPage() {
       <Helmet>
         <title>Grabient — Gradient Palettes & Swatches | TooStamply</title>
         <meta name="description" content="Beautiful gradient palettes with customizable angles and types. Linear, angular, swatches views." />
-        <link rel="canonical" href="https://toostamply.com/gradient/grabient" />
+        <link rel="canonical" href="https://www.toostamply.com/gradient/grabient" />
       </Helmet>
 
       <GradientSubNav />

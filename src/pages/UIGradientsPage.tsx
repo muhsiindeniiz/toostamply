@@ -29,7 +29,7 @@ export default function UIGradientsPage() {
       <Helmet>
         <title>UI Gradients — Beautiful Color Gradients for Design | TooStamply</title>
         <meta name="description" content="Browse hundreds of beautiful UI gradients. Copy CSS code instantly. Free, no signup required." />
-        <link rel="canonical" href="https://toostamply.com/gradient/ui-gradients" />
+        <link rel="canonical" href="https://www.toostamply.com/gradient/ui-gradients" />
       </Helmet>
 
       <GradientSubNav />

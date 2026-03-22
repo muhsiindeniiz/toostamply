@@ -9,7 +9,7 @@ export default function InvoiceGuideFreelancerPage() {
       <Helmet>
         <title>How to Create a Professional Invoice as a Freelancer (Free Template) | TooStamply</title>
         <meta name="description" content="Step-by-step guide for freelancers on creating invoices that get paid faster. Includes what to include, how to set payment terms, and a free invoice generator." />
-        <link rel="canonical" href="https://toostamply.com/invoice/guide-freelancer" />
+        <link rel="canonical" href="https://www.toostamply.com/invoice/guide-freelancer" />
         <meta property="og:title" content="How to Create a Professional Invoice as a Freelancer | TooStamply" />
         <meta property="og:description" content="Step-by-step guide for freelancers on creating invoices that get paid faster." />
       </Helmet>

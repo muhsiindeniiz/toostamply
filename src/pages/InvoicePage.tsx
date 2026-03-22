@@ -12,7 +12,7 @@ const jsonLdApp = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: 'TooStamply Invoice Generator',
-  url: 'https://toostamply.com/invoice',
+  url: 'https://www.toostamply.com/invoice',
   applicationCategory: 'BusinessApplication',
   operatingSystem: 'Any',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
@@ -133,10 +133,10 @@ export default function InvoicePage() {
       <Helmet>
         <title>Free Invoice Generator — Create & Download PDF Invoices Online | TooStamply</title>
         <meta name="description" content="Create professional invoices in minutes. Download as PDF, customize templates, add your logo, multi-currency support. Free forever, no signup, no watermark, no invoice limits." />
-        <link rel="canonical" href="https://toostamply.com/invoice" />
+        <link rel="canonical" href="https://www.toostamply.com/invoice" />
         <meta property="og:title" content="Free Invoice Generator | TooStamply — No Signup, No Limits" />
         <meta property="og:description" content="Professional PDF invoices in minutes. Free forever, no signup required, no watermark." />
-        <meta property="og:url" content="https://toostamply.com/invoice" />
+        <meta property="og:url" content="https://www.toostamply.com/invoice" />
         <script type="application/ld+json">{JSON.stringify(jsonLdApp)}</script>
         <script type="application/ld+json">{JSON.stringify(jsonLdFaq)}</script>
       </Helmet>

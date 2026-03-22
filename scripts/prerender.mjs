@@ -204,7 +204,7 @@ function injectMeta(html, meta, route) {
   // Always set correct canonical
   out = out.replace(
     /<link rel="canonical" href="[^"]*"/,
-    `<link rel="canonical" href="https://toostamply.com${route}"`
+    `<link rel="canonical" href="https://www.toostamply.com${route}"`
   );
   return out;
 }

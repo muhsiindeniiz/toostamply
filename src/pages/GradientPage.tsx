@@ -32,7 +32,7 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: 'TooStamply CSS Gradient Generator',
-  url: 'https://toostamply.com/gradient',
+  url: 'https://www.toostamply.com/gradient',
   applicationCategory: 'DeveloperApplication',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
 };
@@ -126,10 +126,10 @@ export default function GradientPage() {
       <Helmet>
         <title>Free CSS Gradient Generator — Linear, Radial, Conic, Mesh & Animated | TooStamply</title>
         <meta name="description" content="The most powerful free CSS gradient generator. Create linear, radial, conic, and mesh gradients with OKLCH color interpolation, easing curves, and export to CSS, Tailwind, SCSS, SVG, and PNG." />
-        <link rel="canonical" href="https://toostamply.com/gradient" />
+        <link rel="canonical" href="https://www.toostamply.com/gradient" />
         <meta property="og:title" content="Free CSS Gradient Generator — All Types, All Exports | TooStamply" />
         <meta property="og:description" content="Linear, radial, conic, and mesh gradients with OKLCH interpolation. Export to CSS, Tailwind v4, SCSS, SVG, PNG. Free, no signup." />
-        <meta property="og:url" content="https://toostamply.com/gradient" />
+        <meta property="og:url" content="https://www.toostamply.com/gradient" />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Helmet>
 

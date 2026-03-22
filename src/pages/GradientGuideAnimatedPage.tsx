@@ -9,7 +9,7 @@ export default function GradientGuideAnimatedPage() {
       <Helmet>
         <title>CSS Animated Gradient Background — Complete Guide with Generator | TooStamply</title>
         <meta name="description" content="Learn how to create smooth animated gradient backgrounds using CSS keyframes. Includes a free animated gradient generator and code examples." />
-        <link rel="canonical" href="https://toostamply.com/gradient/guide-animated" />
+        <link rel="canonical" href="https://www.toostamply.com/gradient/guide-animated" />
       </Helmet>
 
       <article className="max-w-3xl mx-auto px-4 py-12 sm:py-16">

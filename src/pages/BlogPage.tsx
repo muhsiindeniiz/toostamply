@@ -15,12 +15,12 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Blog',
   name: 'TooStamply Blog',
-  url: 'https://toostamply.com/blog',
+  url: 'https://www.toostamply.com/blog',
   description: 'Guides, tutorials, and tips for QR codes, email signatures, color palettes, invoices, and CSS gradients.',
   publisher: {
     '@type': 'Organization',
     name: 'TooStamply',
-    url: 'https://toostamply.com',
+    url: 'https://www.toostamply.com',
   },
 };
 
@@ -33,9 +33,9 @@ export default function BlogPage() {
           name="description"
           content="Guides, tutorials, and best practices for QR codes, email signatures, color palettes, invoices, and CSS gradients. Free tools and tips for developers and designers."
         />
-        <link rel="canonical" href="https://toostamply.com/blog" />
+        <link rel="canonical" href="https://www.toostamply.com/blog" />
         <meta property="og:title" content="TooStamply Blog — Free Tool Guides" />
-        <meta property="og:url" content="https://toostamply.com/blog" />
+        <meta property="og:url" content="https://www.toostamply.com/blog" />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Helmet>
 

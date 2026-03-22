@@ -46,7 +46,7 @@ export default function GradientButtonsPage() {
       <Helmet>
         <title>Gradient Buttons — 200+ CSS Gradient Button Styles | TooStamply</title>
         <meta name="description" content="Browse 200+ beautiful CSS gradient buttons. Copy code with one click. Hover effects included." />
-        <link rel="canonical" href="https://toostamply.com/gradient/buttons" />
+        <link rel="canonical" href="https://www.toostamply.com/gradient/buttons" />
       </Helmet>
 
       <GradientSubNav />
