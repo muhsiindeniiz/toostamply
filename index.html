@@ -31,6 +31,11 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="TooStamply — 5 Free Tools for Developers & Designers" />
     <meta name="twitter:description" content="QR codes, email signatures, color palettes, invoices, CSS gradients — free forever, no signup." />
+    <!-- Inline critical styles to avoid FOUC while CSS loads -->
+    <style>
+      body{margin:0;font-family:'Geist Variable',Arial,Helvetica,sans-serif;background:#fff;color:#1a1a1a}
+      #root{min-height:100vh;display:flex;flex-direction:column}
+    </style>
   </head>
   <body>
     <div id="root"></div>
