@@ -4,7 +4,6 @@ import {
   Menu,
   ChevronDown,
   Pen,
-  LayoutTemplate,
   QrCode,
   Palette,
   FileText,
@@ -28,7 +27,6 @@ import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover
 
 const toolLinks = [
   { to: '/signatures', label: 'Email Signature Generator', desc: 'Create professional email signatures', icon: Pen },
-  { to: '/templates', label: 'Signature Templates', desc: 'Browse ready-made signature designs', icon: LayoutTemplate },
   { to: '/qr', label: 'QR Code Generator', desc: 'Custom QR codes with logo & colors', icon: QrCode },
   { to: '/palette', label: 'Color Palette Generator', desc: 'Extract palettes from images', icon: Palette },
   { to: '/invoice', label: 'Invoice Generator', desc: 'Create and download PDF invoices', icon: FileText },
@@ -146,6 +144,13 @@ export function Header() {
               );
             })}
           </DesktopDropdown>
+
+          <Link
+            to="/blog"
+            className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+          >
+            Blog
+          </Link>
         </nav>
 
         {/* Mobile hamburger */}
@@ -212,6 +217,21 @@ export function Header() {
                     />
                   );
                 })}
+
+                <p className="px-3 pt-4 pb-1 text-xs font-medium text-muted-foreground uppercase tracking-wider">
+                  Blog
+                </p>
+                <SheetClose
+                  render={
+                    <Link
+                      to="/blog"
+                      className="flex items-center gap-3 rounded-md px-3 py-2.5 hover:bg-muted transition-colors"
+                      onClick={() => setOpen(false)}
+                    >
+                      <span className="text-sm">All Articles</span>
+                    </Link>
+                  }
+                />
               </nav>
             </SheetContent>
           </Sheet>

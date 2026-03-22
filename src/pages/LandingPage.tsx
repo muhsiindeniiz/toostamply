@@ -4,6 +4,8 @@ import {
   Pen,
   QrCode,
   Palette,
+  FileText,
+  Blend,
   Zap,
   UserX,
   ShieldCheck,
@@ -31,7 +33,7 @@ const tools = [
     description: 'Custom QR codes with your logo, brand colors & frames',
     features: [
       '12 QR types — URL, WiFi, vCard, WhatsApp & more',
-      'Logo upload, dot styles, gradient colors',
+      '10 shape presets, 12 frame styles',
       'PNG & SVG export, batch generation',
     ],
     link: '/qr',
@@ -50,6 +52,32 @@ const tools = [
     link: '/palette',
     cta: 'Extract Colors',
     badge: 'Free',
+  },
+  {
+    icon: FileText,
+    name: 'Invoice Generator',
+    description: 'Create professional PDF invoices in seconds',
+    features: [
+      '12 beautiful templates',
+      'Multi-currency & tax support',
+      'Instant PDF download',
+    ],
+    link: '/invoice',
+    cta: 'Create Invoice',
+    badge: 'New',
+  },
+  {
+    icon: Blend,
+    name: 'CSS Gradient Generator',
+    description: 'Linear, radial, conic, mesh & animated gradients',
+    features: [
+      'Visual editor with live preview',
+      'Copy CSS with one click',
+      '150+ curated gradient presets',
+    ],
+    link: '/gradient',
+    cta: 'Create Gradient',
+    badge: 'New',
   },
 ] as const;
 
@@ -104,6 +132,18 @@ const jsonLd = {
           name: 'Color Palette Generator',
           url: 'https://toostamply.com/palette',
         },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Invoice Generator',
+          url: 'https://toostamply.com/invoice',
+        },
+        {
+          '@type': 'ListItem',
+          position: 5,
+          name: 'CSS Gradient Generator',
+          url: 'https://toostamply.com/gradient',
+        },
       ],
     },
   ],
@@ -124,7 +164,6 @@ export default function LandingPage() {
 
       {/* Hero */}
       <section className="relative overflow-hidden">
-        {/* Subtle background grid */}
         <div className="absolute inset-0 -z-10 bg-[linear-gradient(to_right,hsl(var(--muted))_1px,transparent_1px),linear-gradient(to_bottom,hsl(var(--muted))_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,black_70%,transparent_100%)]" />
 
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-24 sm:py-32 text-center">
@@ -133,7 +172,7 @@ export default function LandingPage() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-green-500" />
             </span>
-            3 free tools — no signup, no limits
+            5 free tools — no signup, no limits
           </div>
 
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
@@ -143,11 +182,12 @@ export default function LandingPage() {
           </h1>
 
           <p className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Email signatures, QR codes, color palettes — all running in your
-            browser. No accounts, no paywalls, no data uploaded.
+            Email signatures, QR codes, color palettes, invoices, CSS gradients
+            — all running in your browser. No accounts, no paywalls, no data
+            uploaded.
           </p>
 
-          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
             <Link
               to="/signatures"
               className="inline-flex items-center justify-center rounded-full bg-primary px-8 py-3 text-sm font-medium text-primary-foreground shadow hover:bg-primary/90 transition-colors"
@@ -159,14 +199,28 @@ export default function LandingPage() {
               to="/qr"
               className="inline-flex items-center justify-center rounded-full border bg-secondary px-8 py-3 text-sm font-medium text-secondary-foreground shadow-sm hover:bg-secondary/80 transition-colors"
             >
-              QR Code Generator
+              QR Codes
               <ArrowRight className="ml-2 h-4 w-4" />
             </Link>
             <Link
               to="/palette"
-              className="inline-flex items-center justify-center rounded-full px-8 py-3 text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
+              className="inline-flex items-center justify-center rounded-full border bg-secondary px-8 py-3 text-sm font-medium text-secondary-foreground shadow-sm hover:bg-secondary/80 transition-colors"
             >
               Color Palette
+              <ArrowRight className="ml-2 h-4 w-4" />
+            </Link>
+            <Link
+              to="/invoice"
+              className="inline-flex items-center justify-center rounded-full px-8 py-3 text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
+            >
+              Invoices
+              <ArrowRight className="ml-2 h-4 w-4" />
+            </Link>
+            <Link
+              to="/gradient"
+              className="inline-flex items-center justify-center rounded-full px-8 py-3 text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
+            >
+              Gradients
               <ArrowRight className="ml-2 h-4 w-4" />
             </Link>
           </div>
@@ -174,7 +228,7 @@ export default function LandingPage() {
           {/* Stats */}
           <div className="mt-16 flex flex-wrap items-center justify-center gap-x-12 gap-y-4 text-sm text-muted-foreground">
             <div className="flex items-center gap-2">
-              <span className="text-2xl font-bold text-foreground">3</span>
+              <span className="text-2xl font-bold text-foreground">5</span>
               Free Tools
             </div>
             <div className="flex items-center gap-2">
@@ -310,8 +364,9 @@ export default function LandingPage() {
             <Link to="/qr" className="text-primary hover:underline">
               QR code generator
             </Link>{' '}
-            creates fully customized QR codes with your logo, brand colors, dot
-            styles, and frames. It supports 12 data types including URL, WiFi,
+            creates fully customized QR codes with your logo, brand colors, 10
+            shape presets, and 12 frame styles including market bag, ticket,
+            stamp, and ribbon. It supports 12 data types including URL, WiFi,
             vCard, WhatsApp, Email, and SMS. Download as high-resolution PNG or
             scalable SVG &mdash; no watermarks, no scan limits, no expiry.
           </p>
@@ -323,21 +378,25 @@ export default function LandingPage() {
             extracts harmonious color palettes from any image you upload. Export
             your palette instantly to Tailwind CSS, SCSS variables, CSS custom
             properties, Bootstrap, and more. It also includes a built-in WCAG
-            contrast checker and live UI mockup preview. Learn more about{' '}
-            <Link
-              to="/color-palette-from-image"
-              className="text-primary hover:underline"
-            >
-              extracting colors from images
+            contrast checker and live UI mockup preview.
+          </p>
+          <p>
+            The{' '}
+            <Link to="/invoice" className="text-primary hover:underline">
+              invoice generator
             </Link>{' '}
-            or generating a{' '}
-            <Link
-              to="/tailwind-color-palette-generator"
-              className="text-primary hover:underline"
-            >
-              custom Tailwind color palette
-            </Link>
-            .
+            lets you create professional PDF invoices with 12 templates,
+            multi-currency support, and automatic tax calculations. Perfect for
+            freelancers and small businesses.
+          </p>
+          <p>
+            The{' '}
+            <Link to="/gradient" className="text-primary hover:underline">
+              CSS gradient generator
+            </Link>{' '}
+            provides a visual editor for linear, radial, conic, mesh, and
+            animated gradients. Browse 150+ curated presets or build your own.
+            Copy production-ready CSS with one click.
           </p>
         </div>
       </section>

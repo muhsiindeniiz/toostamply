@@ -1,3 +1,9 @@
 User-agent: *
 Allow: /
+
+Disallow: /assets/
+Disallow: /templates
+
 Sitemap: https://toostamply.com/sitemap.xml
+
+Host: https://toostamply.com
