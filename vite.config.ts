@@ -20,15 +20,6 @@ export default defineConfig({
           if (id.includes('node_modules/lucide-react') || id.includes('node_modules/class-variance-authority') || id.includes('node_modules/clsx') || id.includes('node_modules/tailwind-merge')) {
             return 'ui-vendor'
           }
-          if (id.includes('node_modules/chroma-js') || id.includes('node_modules/culori')) {
-            return 'color-libs'
-          }
-          if (id.includes('node_modules/qr-code-styling')) {
-            return 'qr-lib'
-          }
-          if (id.includes('node_modules/@react-pdf')) {
-            return 'pdf-lib'
-          }
         },
       },
     },

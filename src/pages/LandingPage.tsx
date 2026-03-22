@@ -330,7 +330,7 @@ export default function LandingPage() {
           </p>
           <p>
             Our{' '}
-            <Link to="/signatures" className="text-primary hover:underline">
+            <Link to="/signatures" className="text-primary underline underline-offset-2 hover:text-primary/80">
               email signature generator
             </Link>{' '}
             lets you create professional HTML signatures in 60 seconds. Choose
@@ -339,21 +339,21 @@ export default function LandingPage() {
             Read our step-by-step guides for{' '}
             <Link
               to="/how-to-add-to-gmail"
-              className="text-primary hover:underline"
+              className="text-primary underline underline-offset-2 hover:text-primary/80"
             >
               Gmail
             </Link>
             ,{' '}
             <Link
               to="/how-to-add-to-outlook"
-              className="text-primary hover:underline"
+              className="text-primary underline underline-offset-2 hover:text-primary/80"
             >
               Outlook
             </Link>
             , and{' '}
             <Link
               to="/how-to-add-to-apple-mail"
-              className="text-primary hover:underline"
+              className="text-primary underline underline-offset-2 hover:text-primary/80"
             >
               Apple Mail
             </Link>
@@ -361,7 +361,7 @@ export default function LandingPage() {
           </p>
           <p>
             The{' '}
-            <Link to="/qr" className="text-primary hover:underline">
+            <Link to="/qr" className="text-primary underline underline-offset-2 hover:text-primary/80">
               QR code generator
             </Link>{' '}
             creates fully customized QR codes with your logo, brand colors, 10
@@ -372,7 +372,7 @@ export default function LandingPage() {
           </p>
           <p>
             The{' '}
-            <Link to="/palette" className="text-primary hover:underline">
+            <Link to="/palette" className="text-primary underline underline-offset-2 hover:text-primary/80">
               color palette generator
             </Link>{' '}
             extracts harmonious color palettes from any image you upload. Export
@@ -382,7 +382,7 @@ export default function LandingPage() {
           </p>
           <p>
             The{' '}
-            <Link to="/invoice" className="text-primary hover:underline">
+            <Link to="/invoice" className="text-primary underline underline-offset-2 hover:text-primary/80">
               invoice generator
             </Link>{' '}
             lets you create professional PDF invoices with 12 templates,
@@ -391,7 +391,7 @@ export default function LandingPage() {
           </p>
           <p>
             The{' '}
-            <Link to="/gradient" className="text-primary hover:underline">
+            <Link to="/gradient" className="text-primary underline underline-offset-2 hover:text-primary/80">
               CSS gradient generator
             </Link>{' '}
             provides a visual editor for linear, radial, conic, mesh, and

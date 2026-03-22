@@ -15,7 +15,17 @@ import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.resolve(__dirname, '../dist');
-const indexHtml = fs.readFileSync(path.join(distDir, 'index.html'), 'utf-8');
+let indexHtml = fs.readFileSync(path.join(distDir, 'index.html'), 'utf-8');
+
+// Inject font preload for the latin Geist woff2 to eliminate CLS
+const assetsDir = path.join(distDir, 'assets');
+const geistLatinFont = fs.readdirSync(assetsDir).find(f => f.startsWith('geist-latin-wght-normal') && f.endsWith('.woff2'));
+if (geistLatinFont) {
+  indexHtml = indexHtml.replace(
+    '</head>',
+    `    <link rel="preload" href="/assets/${geistLatinFont}" as="font" type="font/woff2" crossorigin />\n  </head>`
+  );
+}
 
 const BASE = 'https://www.toostamply.com';
 
@@ -345,5 +355,8 @@ const notFoundHtml = injectMeta(indexHtml, {
   type: 'WebPage',
 }, '/404');
 fs.writeFileSync(path.join(distDir, '404.html'), notFoundHtml);
+
+// Also update the root index.html with the font preload (for / route served by Vercel)
+fs.writeFileSync(path.join(distDir, 'index.html'), indexHtml);
 
 console.log(`✓ Prerendered ${created} routes + 404.html into dist/`);
