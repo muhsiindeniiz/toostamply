@@ -27,6 +27,7 @@ if (geistLatinFont) {
   );
 }
 
+
 const BASE = 'https://www.toostamply.com';
 
 // ── Static route meta ──
