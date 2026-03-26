@@ -6,8 +6,11 @@ import { Toaster } from '@/components/ui/sonner';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 
-// Lazy load all pages for code splitting
-const LandingPage = lazy(() => import('@/pages/LandingPage'));
+// Eagerly load landing page — it's the entry point and its LCP element
+// must render without waiting for an extra chunk download.
+import LandingPage from '@/pages/LandingPage';
+
+// Lazy load all other pages for code splitting
 const HomePage = lazy(() => import('@/pages/HomePage'));
 const GmailGuidePage = lazy(() => import('@/pages/GmailGuidePage'));
 const OutlookGuidePage = lazy(() => import('@/pages/OutlookGuidePage'));
@@ -75,6 +78,7 @@ function App() {
               <Routes>
                 <Route path="/" element={<LandingPage />} />
                 <Route path="/signatures" element={<HomePage />} />
+
                 <Route path="/templates" element={<Navigate to="/signatures" replace />} />
                 <Route path="/how-to-add-to-gmail" element={<GmailGuidePage />} />
                 <Route path="/how-to-add-to-outlook" element={<OutlookGuidePage />} />
