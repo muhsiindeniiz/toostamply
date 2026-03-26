@@ -29,6 +29,8 @@ export default function BlogPostPage() {
     headline: post.title,
     description: post.description,
     datePublished: post.date,
+    dateModified: post.date,
+    image: 'https://www.toostamply.com/toostamply-og.png',
     url: `https://www.toostamply.com/blog/${post.slug}`,
     keywords: post.keywords.join(', '),
     author: {
@@ -41,6 +43,16 @@ export default function BlogPostPage() {
       name: 'TooStamply',
       url: 'https://www.toostamply.com',
     },
+  };
+
+  const breadcrumbJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.toostamply.com' },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://www.toostamply.com/blog' },
+      { '@type': 'ListItem', position: 3, name: post.title, item: `https://www.toostamply.com/blog/${post.slug}` },
+    ],
   };
 
   const faqJsonLd = post.faq && post.faq.length > 0 ? {
@@ -66,6 +78,7 @@ export default function BlogPostPage() {
         <meta property="og:type" content="article" />
         <meta property="article:published_time" content={post.date} />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
+        <script type="application/ld+json">{JSON.stringify(breadcrumbJsonLd)}</script>
         {faqJsonLd && (
           <script type="application/ld+json">{JSON.stringify(faqJsonLd)}</script>
         )}
