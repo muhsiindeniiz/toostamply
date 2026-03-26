@@ -113,7 +113,7 @@ export default function QRScannerPage() {
   const [mode, setMode] = useState<'idle' | 'camera' | 'uploading'>('idle');
   const [result, setResult] = useState<ScanResult | null>(null);
   const [cameraError, setCameraError] = useState<string | null>(null);
-  const [scanning, setScanning] = useState(false);
+  const [, setScanning] = useState(false);
   const [copied, setCopied] = useState(false);
   const [dragOver, setDragOver] = useState(false);
 
