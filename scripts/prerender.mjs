@@ -285,7 +285,16 @@ const staticRoutes = [
 ];
 
 const blogRoutes = Object.keys(blogMeta).map((slug) => `/blog/${slug}`);
-const allRoutes = [...staticRoutes, ...blogRoutes];
+
+// Paginated blog pages (9 posts per page)
+const POSTS_PER_PAGE = 9;
+const totalBlogPages = Math.ceil(Object.keys(blogMeta).length / POSTS_PER_PAGE);
+const blogPageRoutes = [];
+for (let p = 2; p <= totalBlogPages; p++) {
+  blogPageRoutes.push(`/blog?page=${p}`);
+}
+
+const allRoutes = [...staticRoutes, ...blogRoutes, ...blogPageRoutes];
 
 // ── JSON-LD generators ──
 function buildJsonLd(meta, route) {
@@ -368,14 +377,35 @@ function injectMeta(html, meta, route) {
 let created = 0;
 
 for (const route of allRoutes) {
-  const dir = path.join(distDir, route);
+  // Handle paginated routes like /blog?page=2
+  const [pathname, query] = route.split('?');
+  const pageNum = query ? new URLSearchParams(query).get('page') : null;
+
+  let dir;
+  if (pageNum) {
+    // /blog?page=2 → dist/blog/page/2/index.html
+    dir = path.join(distDir, pathname, 'page', pageNum);
+  } else {
+    dir = path.join(distDir, pathname);
+  }
   fs.mkdirSync(dir, { recursive: true });
 
   // Find meta from static routes or blog
-  const slug = route.startsWith('/blog/') ? route.replace('/blog/', '') : null;
-  const meta = routeMeta[route] || (slug && { ...blogMeta[slug], type: 'BlogPosting' }) || null;
+  const slug = pathname.startsWith('/blog/') ? pathname.replace('/blog/', '') : null;
+  let meta;
+  if (pageNum) {
+    meta = {
+      title: `Blog — Page ${pageNum} | TooStamply`,
+      description: 'Guides, tutorials, and best practices for QR codes, email signatures, color palettes, invoices, and CSS gradients.',
+      type: 'Blog',
+    };
+  } else {
+    meta = routeMeta[pathname] || (slug && { ...blogMeta[slug], type: 'BlogPosting' }) || null;
+  }
 
-  const html = injectMeta(indexHtml, meta, route);
+  // Use full route (with query) for canonical
+  const canonical = pageNum ? `${pathname}?page=${pageNum}` : pathname;
+  const html = injectMeta(indexHtml, meta, canonical);
   fs.writeFileSync(path.join(dir, 'index.html'), html);
   created++;
 }

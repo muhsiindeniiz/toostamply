@@ -2110,10 +2110,28 @@ TooStamply's CSS gradient generator creates all these effects visually. Pick you
   },
 ];
 
+/** All posts sorted newest-first */
+export const sortedBlogPosts = [...blogPosts].sort(
+  (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime(),
+);
+
+export const POSTS_PER_PAGE = 9;
+
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {
   return blogPosts.find((p) => p.slug === slug);
 }
 
 export function getBlogPostsByCategory(category: BlogPost['category']): BlogPost[] {
-  return blogPosts.filter((p) => p.category === category);
+  return sortedBlogPosts.filter((p) => p.category === category);
+}
+
+export function getPaginatedPosts(page: number) {
+  const start = (page - 1) * POSTS_PER_PAGE;
+  const posts = sortedBlogPosts.slice(start, start + POSTS_PER_PAGE);
+  const totalPages = Math.ceil(sortedBlogPosts.length / POSTS_PER_PAGE);
+  return { posts, totalPages, currentPage: page };
+}
+
+export function getTotalBlogPages(): number {
+  return Math.ceil(sortedBlogPosts.length / POSTS_PER_PAGE);
 }

@@ -1,7 +1,7 @@
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
-import { Calendar, Clock, QrCode, Pen, Palette, FileText, Blend } from 'lucide-react';
-import { blogPosts, type BlogPost } from '@/lib/blogPosts';
+import { Calendar, Clock, QrCode, Pen, Palette, FileText, Blend, ChevronLeft, ChevronRight } from 'lucide-react';
+import { getPaginatedPosts, getTotalBlogPages, type BlogPost } from '@/lib/blogPosts';
 
 const categoryInfo: Record<BlogPost['category'], { label: string; icon: typeof QrCode; color: string }> = {
   qr: { label: 'QR Code', icon: QrCode, color: 'text-blue-600 bg-blue-50' },
@@ -11,31 +11,49 @@ const categoryInfo: Record<BlogPost['category'], { label: string; icon: typeof Q
   gradient: { label: 'CSS Gradient', icon: Blend, color: 'text-pink-600 bg-pink-50' },
 };
 
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'Blog',
-  name: 'TooStamply Blog',
-  url: 'https://www.toostamply.com/blog',
-  description: 'Guides, tutorials, and tips for QR codes, email signatures, color palettes, invoices, and CSS gradients.',
-  publisher: {
-    '@type': 'Organization',
-    name: 'TooStamply',
-    url: 'https://www.toostamply.com',
-  },
-};
+const BASE = 'https://www.toostamply.com';
 
 export default function BlogPage() {
+  const [searchParams] = useSearchParams();
+  const page = Math.max(1, Number(searchParams.get('page')) || 1);
+  const totalPages = getTotalBlogPages();
+  const safePage = Math.min(page, totalPages);
+  const { posts } = getPaginatedPosts(safePage);
+
+  const canonical = safePage === 1
+    ? `${BASE}/blog`
+    : `${BASE}/blog?page=${safePage}`;
+
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Blog',
+    name: 'TooStamply Blog',
+    url: `${BASE}/blog`,
+    description: 'Guides, tutorials, and tips for QR codes, email signatures, color palettes, invoices, and CSS gradients.',
+    publisher: {
+      '@type': 'Organization',
+      name: 'TooStamply',
+      url: BASE,
+    },
+  };
+
   return (
     <>
       <Helmet>
-        <title>Blog — Free Tool Guides & Tutorials | TooStamply</title>
+        <title>{safePage === 1 ? 'Blog — Free Tool Guides & Tutorials | TooStamply' : `Blog — Page ${safePage} | TooStamply`}</title>
         <meta
           name="description"
           content="Guides, tutorials, and best practices for QR codes, email signatures, color palettes, invoices, and CSS gradients. Free tools and tips for developers and designers."
         />
-        <link rel="canonical" href="https://www.toostamply.com/blog" />
+        <link rel="canonical" href={canonical} />
+        {safePage > 1 && (
+          <link rel="prev" href={safePage === 2 ? `${BASE}/blog` : `${BASE}/blog?page=${safePage - 1}`} />
+        )}
+        {safePage < totalPages && (
+          <link rel="next" href={`${BASE}/blog?page=${safePage + 1}`} />
+        )}
         <meta property="og:title" content="TooStamply Blog — Free Tool Guides" />
-        <meta property="og:url" content="https://www.toostamply.com/blog" />
+        <meta property="og:url" content={canonical} />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Helmet>
 
@@ -51,7 +69,7 @@ export default function BlogPage() {
         </div>
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {blogPosts.map((post) => {
+          {posts.map((post) => {
             const cat = categoryInfo[post.category];
             const Icon = cat.icon;
             return (
@@ -89,6 +107,59 @@ export default function BlogPage() {
             );
           })}
         </div>
+
+        {/* Pagination */}
+        {totalPages > 1 && (
+          <nav aria-label="Blog pagination" className="mt-12 flex items-center justify-center gap-2">
+            {safePage > 1 ? (
+              <Link
+                to={safePage === 2 ? '/blog' : `/blog?page=${safePage - 1}`}
+                className="inline-flex items-center gap-1 rounded-lg border px-3 py-2 text-sm font-medium hover:bg-accent transition-colors"
+                aria-label="Previous page"
+              >
+                <ChevronLeft className="h-4 w-4" />
+                Previous
+              </Link>
+            ) : (
+              <span className="inline-flex items-center gap-1 rounded-lg border px-3 py-2 text-sm font-medium text-muted-foreground opacity-50 cursor-not-allowed">
+                <ChevronLeft className="h-4 w-4" />
+                Previous
+              </span>
+            )}
+
+            {Array.from({ length: totalPages }, (_, i) => i + 1).map((p) => (
+              <Link
+                key={p}
+                to={p === 1 ? '/blog' : `/blog?page=${p}`}
+                className={`inline-flex items-center justify-center rounded-lg border px-3 py-2 text-sm font-medium transition-colors min-w-10 ${
+                  p === safePage
+                    ? 'bg-primary text-primary-foreground border-primary'
+                    : 'hover:bg-accent'
+                }`}
+                aria-label={`Page ${p}`}
+                aria-current={p === safePage ? 'page' : undefined}
+              >
+                {p}
+              </Link>
+            ))}
+
+            {safePage < totalPages ? (
+              <Link
+                to={`/blog?page=${safePage + 1}`}
+                className="inline-flex items-center gap-1 rounded-lg border px-3 py-2 text-sm font-medium hover:bg-accent transition-colors"
+                aria-label="Next page"
+              >
+                Next
+                <ChevronRight className="h-4 w-4" />
+              </Link>
+            ) : (
+              <span className="inline-flex items-center gap-1 rounded-lg border px-3 py-2 text-sm font-medium text-muted-foreground opacity-50 cursor-not-allowed">
+                Next
+                <ChevronRight className="h-4 w-4" />
+              </span>
+            )}
+          </nav>
+        )}
       </div>
     </>
   );
