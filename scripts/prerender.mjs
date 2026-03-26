@@ -39,10 +39,10 @@ const routeMeta = {
     type: 'WebApplication',
   },
   '/qr': {
-    title: 'Free QR Code Generator with Logo — Custom Colors, Shapes & SVG Export | TooStamply',
-    description: 'Create custom QR codes with your logo, brand colors, 10 shape presets, and 12 frame styles. Download as PNG or SVG. Free forever, no signup, no watermark.',
-    ogTitle: 'Free QR Code Generator with Logo & Custom Design | TooStamply',
-    ogDescription: 'Custom QR codes with logo, colors, shapes, frames. PNG & SVG. Free forever.',
+    title: 'Free QR Code Generator — Create Custom QR Codes with Logo | QR Code Maker | TooStamply',
+    description: 'Free QR code generator with logo, custom colors, 10 shape presets, and 12 frame styles. QR code creator for URL, WiFi, vCard, business cards, menus & more. Download PNG or SVG. No signup, no watermark.',
+    ogTitle: 'Free QR Code Generator & Creator — Custom Logo, Colors & Shapes | TooStamply',
+    ogDescription: 'Create free custom QR codes with logo, colors, shapes & frames. QR maker for URL, WiFi, vCard. PNG & SVG export. No signup.',
     type: 'WebApplication',
   },
   '/palette': {
@@ -169,6 +169,38 @@ const blogMeta = {
   'bulk-qr-code-generator-free': {
     title: 'Bulk QR Code Generator — Create Multiple QR Codes at Once (Free) | TooStamply',
     description: 'Generate hundreds of QR codes at once with the free bulk QR code generator.',
+  },
+  'link-to-qr-code-free-generator': {
+    title: 'Link to QR Code — Convert Any URL to QR Code Instantly (Free) | TooStamply',
+    description: 'Turn any link into a scannable QR code in seconds. Free URL to QR code converter with custom colors, logo, and frames.',
+  },
+  'wifi-qr-code-generator-free': {
+    title: 'WiFi QR Code Generator — Share Your WiFi Password Instantly (Free) | TooStamply',
+    description: 'Create a WiFi QR code that connects devices to your network automatically. Free generator for restaurants, offices, Airbnbs.',
+  },
+  'qr-code-for-restaurant-menu-free': {
+    title: 'QR Code for Restaurant Menu — Free Generator (No Monthly Fee) | TooStamply',
+    description: 'Create a QR code for your restaurant menu. Link to your online menu, PDF, or ordering page. Free forever.',
+  },
+  'dynamic-vs-static-qr-code-explained': {
+    title: "Dynamic vs Static QR Code — What's the Difference? (2026 Guide) | TooStamply",
+    description: 'Understand the difference between dynamic and static QR codes. Learn when you need each type and free alternatives.',
+  },
+  'pdf-to-qr-code-free-generator': {
+    title: 'PDF to QR Code — Free Generator (Share PDFs via QR Code) | TooStamply',
+    description: 'Convert any PDF to a QR code for free. Share menus, brochures, resumes, and documents by scanning.',
+  },
+  'qr-code-for-google-form': {
+    title: 'QR Code for Google Form — Free Generator (No Signup Needed) | TooStamply',
+    description: 'Create a QR code for your Google Form. Let people scan to fill surveys, registration forms, feedback forms.',
+  },
+  'qr-code-design-ideas-shapes-colors': {
+    title: 'QR Code Design Ideas — Shapes, Colors, Logos & Frames (2026) | TooStamply',
+    description: 'Explore creative QR code designs: circle QR codes, rounded shapes, gradient colors, transparent backgrounds, and custom frames.',
+  },
+  'vcard-qr-code-generator-free': {
+    title: 'vCard QR Code Generator — Free Digital Business Card (2026) | TooStamply',
+    description: 'Create a free vCard QR code that saves your contact info directly to any phone. Custom design with logo support.',
   },
   'free-email-signature-generator-gmail-outlook': {
     title: 'Free Email Signature Generator for Gmail & Outlook — No Signup (2025) | TooStamply',

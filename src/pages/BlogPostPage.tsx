@@ -134,12 +134,7 @@ export default function BlogPostPage() {
               return null; // handled in group
             }
 
-            // Bold text with **
-            const formatted = trimmed
-              .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
-              .replace(/`(.+?)`/g, '<code>$1</code>');
-
-            return <p key={i} dangerouslySetInnerHTML={{ __html: formatted }} />;
+            return <p key={i} dangerouslySetInnerHTML={{ __html: inlineMd(trimmed) }} />;
           })}
 
           {/* Render grouped content */}
@@ -185,6 +180,14 @@ export default function BlogPostPage() {
   );
 }
 
+/** Convert inline markdown (bold, code, links) to HTML */
+function inlineMd(text: string): string {
+  return text
+    .replace(/\[(.+?)\]\((.+?)\)/g, '<a href="$2">$1</a>')
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/`(.+?)`/g, '<code>$1</code>');
+}
+
 /** Simple markdown renderer for grouped elements (lists, tables, code) */
 function renderMarkdown(content: string) {
   const lines = content.split('\n');
@@ -224,7 +227,7 @@ function renderMarkdown(content: string) {
       elements.push(
         <ul key={`ul-${i}`}>
           {items.map((item, j) => (
-            <li key={j} dangerouslySetInnerHTML={{ __html: item.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`(.+?)`/g, '<code>$1</code>') }} />
+            <li key={j} dangerouslySetInnerHTML={{ __html: inlineMd(item) }} />
           ))}
         </ul>
       );
@@ -241,7 +244,7 @@ function renderMarkdown(content: string) {
       elements.push(
         <ol key={`ol-${i}`}>
           {items.map((item, j) => (
-            <li key={j} dangerouslySetInnerHTML={{ __html: item.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/`(.+?)`/g, '<code>$1</code>') }} />
+            <li key={j} dangerouslySetInnerHTML={{ __html: inlineMd(item) }} />
           ))}
         </ol>
       );
@@ -267,7 +270,7 @@ function renderMarkdown(content: string) {
             </thead>
             <tbody>
               {body.map((row, j) => (
-                <tr key={j}>{row.map((c, k) => <td key={k} dangerouslySetInnerHTML={{ __html: c.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>') }} />)}</tr>
+                <tr key={j}>{row.map((c, k) => <td key={k} dangerouslySetInnerHTML={{ __html: inlineMd(c) }} />)}</tr>
               ))}
             </tbody>
           </table>

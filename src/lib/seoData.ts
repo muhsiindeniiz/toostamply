@@ -51,10 +51,10 @@ export const seoData = {
     canonical: 'https://www.toostamply.com/tailwind-color-palette-generator',
   },
   qr: {
-    title: 'Free QR Code Generator with Logo — Custom Colors, Shapes & SVG Export | TooStamply',
-    description: 'Create custom QR codes with your logo, brand colors, 10 shape presets, and 12 frame styles. Download as PNG or SVG. Free forever, no signup, no watermark, no expiry. URL, WiFi, vCard, WhatsApp & more.',
+    title: 'Free QR Code Generator — Create Custom QR Codes with Logo | QR Code Maker | TooStamply',
+    description: 'Free QR code generator with logo, custom colors, 10 shape presets, and 12 frame styles. QR code creator for URL, WiFi, vCard, business cards, menus & more. Download PNG or SVG. No signup, no watermark.',
     canonical: 'https://www.toostamply.com/qr',
-    ogTitle: 'Free QR Code Generator with Logo & Custom Design | TooStamply',
-    ogDescription: 'Custom QR codes with logo, colors, shapes, frames. PNG & SVG. Free forever.',
+    ogTitle: 'Free QR Code Generator & Creator — Custom Logo, Colors & Shapes | TooStamply',
+    ogDescription: 'Create free custom QR codes with logo, colors, shapes & frames. QR maker for URL, WiFi, vCard. PNG & SVG export. No signup.',
   },
 } as const;

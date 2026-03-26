@@ -50,6 +50,46 @@ const faqItems = [
     q: 'Can I change the QR code after printing?',
     a: 'No. Static QR codes cannot be changed once printed because the data is baked into the pattern. Dynamic QR codes, which route through a redirect server, support editing after print but are not covered by this tool.',
   },
+  {
+    q: 'How do I convert a link to a QR code?',
+    a: 'Select the Website tab, paste your URL, customize the design with colors and your logo, then download as PNG or SVG. The QR code will open the link when scanned with any smartphone camera.',
+  },
+  {
+    q: 'How do I create a WiFi QR code?',
+    a: 'Select the WiFi tab, enter your network name (SSID), password, and encryption type (usually WPA/WPA2). When scanned, the phone automatically connects to your WiFi network without typing the password.',
+  },
+  {
+    q: 'Can I create a QR code for a PDF?',
+    a: 'Yes. Upload your PDF to Google Drive, Dropbox, or your website, get the public share link, then create a QR code for that URL. When scanned, the PDF opens in the browser.',
+  },
+  {
+    q: 'How do I make a QR code for a Google Form?',
+    a: 'Open your Google Form, click Send, copy the form URL, then paste it in the Website tab here. The QR code will open the form directly when scanned. Editing the form later does not change the URL.',
+  },
+  {
+    q: 'What is the difference between static and dynamic QR codes?',
+    a: 'Static QR codes encode data directly in the pattern — they are free, permanent, and work forever with unlimited scans. Dynamic QR codes route through a redirect server, allowing you to change the destination after printing, but they require a paid subscription and depend on the platform staying online.',
+  },
+  {
+    q: 'Can I add my logo to the QR code for free?',
+    a: 'Yes. Logo upload is completely free with no watermarks or premium tier. Upload any PNG, SVG, or JPG up to 2MB. The QR code automatically uses high error correction to compensate for the logo area.',
+  },
+  {
+    q: 'How do I create a vCard QR code for my business card?',
+    a: 'Select the vCard tab and fill in your contact details — name, phone, email, company, title, and website. When scanned, the phone offers to save all your details directly to contacts. No internet connection is needed.',
+  },
+  {
+    q: 'Can I create a QR code for a restaurant menu?',
+    a: 'Yes. Link your QR code to your online menu, PDF menu, or ordering page. Use the Website tab to paste the URL, add your restaurant logo, and choose a frame with text like "VIEW MENU". Print it on table tents or at the entrance.',
+  },
+  {
+    q: 'Do I need an app to scan QR codes?',
+    a: 'No. Every modern iPhone (iOS 11+) and Android phone (Android 9+) can scan QR codes using the built-in camera app. Just point your camera at the QR code and tap the notification.',
+  },
+  {
+    q: 'Is this QR code generator really free?',
+    a: 'Yes, 100% free with no premium tier, no signup, no email required, and no artificial limits. All features including logo upload, custom colors, shapes, frames, batch generation, and SVG export are free forever.',
+  },
 ];
 
 const typeCards = [
@@ -126,14 +166,14 @@ export default function QRPage() {
   return (
     <>
       <Helmet>
-        <title>Free QR Code Generator with Logo — Custom Colors, SVG Export | TooStamply</title>
+        <title>Free QR Code Generator — Create Custom QR Codes with Logo | QR Code Maker | TooStamply</title>
         <meta
           name="description"
-          content="Create custom QR codes with your logo, brand colors, dot styles, and frames. Download as PNG or SVG. Free forever, no signup, no watermark, no expiry. URL, WiFi, vCard, WhatsApp, Email, SMS and more."
+          content="Free QR code generator with logo, custom colors, 10 shape presets, and 12 frame styles. QR code creator for URL, WiFi, vCard, business cards, menus & more. Download PNG or SVG. No signup, no watermark."
         />
         <link rel="canonical" href="https://www.toostamply.com/qr" />
-        <meta property="og:title" content="Free QR Code Generator with Logo | TooStamply" />
-        <meta property="og:description" content="Create custom QR codes with your logo and brand colors. Free forever." />
+        <meta property="og:title" content="Free QR Code Generator & Creator — Custom Logo, Colors & Shapes | TooStamply" />
+        <meta property="og:description" content="Create free custom QR codes with logo, colors, shapes & frames. QR maker for URL, WiFi, vCard. PNG & SVG export. No signup." />
         <meta property="og:url" content="https://www.toostamply.com/qr" />
         <meta property="og:type" content="website" />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
@@ -144,10 +184,10 @@ export default function QRPage() {
         {/* Header */}
         <div className="mb-6">
           <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">
-            QR Code Generator
+            Free QR Code Generator
           </h1>
           <p className="text-muted-foreground mt-1">
-            Create custom QR codes with logos, colors, and frames. Free forever.
+            Create custom QR codes with your logo, brand colors, and frames. Free QR code maker — no signup, no watermark.
           </p>
         </div>
 
