@@ -19,6 +19,7 @@ const PalettePage = lazy(() => import('@/pages/PalettePage'));
 const ColorFromImageGuidePage = lazy(() => import('@/pages/ColorFromImageGuidePage'));
 const TailwindPaletteGuidePage = lazy(() => import('@/pages/TailwindPaletteGuidePage'));
 const QRPage = lazy(() => import('@/pages/QRPage'));
+const QRScannerPage = lazy(() => import('@/pages/QRScannerPage'));
 const InvoicePage = lazy(() => import('@/pages/InvoicePage'));
 const InvoiceGuideFreelancerPage = lazy(() => import('@/pages/InvoiceGuideFreelancerPage'));
 const InvoiceGuideSmallBusinessPage = lazy(() => import('@/pages/InvoiceGuideSmallBusinessPage'));
@@ -87,6 +88,7 @@ function App() {
                 <Route path="/color-palette-from-image" element={<ColorFromImageGuidePage />} />
                 <Route path="/tailwind-color-palette-generator" element={<TailwindPaletteGuidePage />} />
                 <Route path="/qr" element={<QRPage />} />
+                <Route path="/qr-scanner" element={<QRScannerPage />} />
                 <Route path="/invoice" element={<InvoicePage />} />
                 <Route path="/invoice/guide-freelancer" element={<InvoiceGuideFreelancerPage />} />
                 <Route path="/invoice/guide-small-business" element={<InvoiceGuideSmallBusinessPage />} />

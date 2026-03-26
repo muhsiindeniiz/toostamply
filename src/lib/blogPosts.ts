@@ -7,18 +7,26 @@ export interface BlogPost {
   readTime: string;
   keywords: string[];
   content: string;
+  faq?: { q: string; a: string }[];
 }
 
 export const blogPosts: BlogPost[] = [
   // ── QR Code Posts ──
   {
     slug: 'free-qr-code-generator-with-logo',
-    title: 'Free QR Code Generator with Logo — No Signup, No Watermark (2025)',
-    description: 'Create custom QR codes with your logo for free. No signup, no watermark, no expiry. Download as PNG or SVG. Works for business cards, flyers, packaging and more.',
+    title: 'Free QR Code Generator with Logo — Custom Design, No Signup, No Watermark (2025)',
+    description: 'Create custom QR codes with your logo completely free. No signup, no watermark, never expires. 10 shape presets, 12 frame styles. Download as PNG or SVG. Works for business cards, flyers, packaging and more.',
     category: 'qr',
     date: '2025-03-15',
     readTime: '6 min',
-    keywords: ['free qr code generator', 'qr code generator with logo', 'qr code generator free', 'custom qr code generator', 'qr code generator no signup', 'qr code generator no watermark'],
+    keywords: ['free qr code generator with logo', 'qr code generator with logo', 'qr code with logo', 'qr generator with logo', 'qr code maker with logo', 'free qr code generator', 'custom qr code generator', 'qr code generator no signup', 'qr code generator no watermark', 'qr code creator free'],
+    faq: [
+      { q: 'Is the QR code generator with logo really free?', a: 'Yes. TooStamply is 100% free with no premium tier, no watermarks, and no signup required. Logo upload, custom colors, shapes, frames, and SVG export are all free.' },
+      { q: 'Does adding a logo make the QR code harder to scan?', a: 'No — TooStamply automatically switches to H-level error correction when you upload a logo. This allows up to 30% of the QR code to be covered while still scanning perfectly.' },
+      { q: 'What logo formats are supported?', a: 'PNG, SVG, and JPG files up to 2MB are supported. SVG logos produce the sharpest result at any print size.' },
+      { q: 'Do QR codes with logos expire?', a: 'No. Static QR codes never expire. The data is encoded directly in the pattern — there is no server involved and nothing to shut down.' },
+      { q: 'Can I use the QR code commercially?', a: 'Yes. All downloads are yours to use for any purpose including products, packaging, and marketing materials.' },
+    ],
     content: `## Why Most QR Code Generators Charge for Logo Upload
 
 Most QR code generators lock the logo feature behind a $10–60/month paywall. The irony? QR code generation is entirely client-side — your browser does all the work. No server processing is needed.
@@ -73,6 +81,7 @@ TooStamply automatically switches to H-level error correction when you add a log
 
 ## Related Guides
 
+- [Free Online QR Code Scanner](/qr-scanner) — read any QR code from camera or image
 - [Convert any link to QR code](/blog/link-to-qr-code-free-generator) — paste a URL and get a QR code instantly
 - [WiFi QR code generator](/blog/wifi-qr-code-generator-free) — share WiFi passwords with a scan
 - [vCard QR code for business cards](/blog/vcard-qr-code-generator-free) — save contacts directly to phones
@@ -82,12 +91,19 @@ TooStamply automatically switches to H-level error correction when you add a log
   },
   {
     slug: 'best-qr-code-generator-no-signup',
-    title: 'Best Free QR Code Generator Without Signup in 2025 — Actually Free',
-    description: 'Looking for a QR code generator that is actually free? No account, no email, no limits. Compare features and find the best free QR code tool for 2025.',
+    title: 'Best Free QR Code Generator Without Signup (2025) — Actually 100% Free',
+    description: 'Looking for a QR code generator that is actually free? No account, no email, no limits, no watermarks. Generate QR codes for URL, WiFi, vCard, WhatsApp & more. Compare features and find the best free QR code tool.',
     category: 'qr',
     date: '2025-03-12',
     readTime: '5 min',
-    keywords: ['best free qr code generator', 'qr code generator no signup', 'qr code generator actually free', 'best qr code generator', 'free qr code generator google', 'ad free qr code generator', 'completely free qr code generator'],
+    keywords: ['best free qr code generator', 'qr code generator no signup', 'best qr code generator', 'free qr code generator', 'qr code generator free online', 'free qr code', 'qr code maker free', 'qr creator free', 'qr maker free', 'free qr code generator google', 'completely free qr code generator'],
+    faq: [
+      { q: 'What is the best free QR code generator in 2025?', a: 'TooStamply is one of the best free QR code generators because it requires no signup, adds no watermarks, and includes all features — logo upload, custom colors, 10 shape presets, 12 frame styles, batch generation, and SVG export — completely free.' },
+      { q: 'Can I generate a QR code without creating an account?', a: 'Yes. TooStamply requires no account, no email, and no signup. Open the tool and start generating immediately.' },
+      { q: 'How many QR codes can I create for free?', a: 'Unlimited. There are no daily or monthly caps on how many QR codes you can create or download.' },
+      { q: 'Is there a free QR code generator without watermarks?', a: 'Yes. TooStamply generates completely clean QR codes with no watermarks, no branding, and no promotional overlays on any download.' },
+      { q: 'Does Google have a free QR code generator?', a: 'Google Chrome and Google Search offer basic QR generation, but they lack customization. For custom colors, logos, shapes, and frames, TooStamply is a more complete free alternative.' },
+    ],
     content: `## What "Free" Really Means in QR Code Generators
 
 Most QR code generators advertise as free, then hit you with limits: watermarks on downloads, scan tracking behind paywalls, logo upload locked to premium, or mandatory account creation just to download.
@@ -137,6 +153,7 @@ We don't need your email because we don't process your data. Everything happens 
 
 ## Related Guides
 
+- [Free Online QR Code Scanner](/qr-scanner) — scan any QR code from camera or image, no app needed
 - [Convert a link to QR code](/blog/link-to-qr-code-free-generator) — the most common QR code use case
 - [QR code for restaurant menus](/blog/qr-code-for-restaurant-menu-free) — free alternative to paid services
 - [Dynamic vs static QR codes](/blog/dynamic-vs-static-qr-code-explained) — know the difference before choosing
@@ -147,12 +164,19 @@ We don't need your email because we don't process your data. Everything happens 
   },
   {
     slug: 'how-to-create-custom-qr-code',
-    title: 'How to Create a Custom QR Code — Colors, Logo, Shapes & Frames (Free)',
-    description: 'Step-by-step guide to creating custom QR codes with branded colors, your logo, dot shapes, and decorative frames. Free tool, no signup needed.',
+    title: 'How to Create a Custom QR Code — Colors, Logo, Shapes & Frames (Free, 2025)',
+    description: 'Step-by-step guide to creating custom QR codes with branded colors, your logo, dot shapes, and decorative frames. Free QR code maker with no signup. Learn how to create a QR code that stands out.',
     category: 'qr',
     date: '2025-03-10',
     readTime: '7 min',
-    keywords: ['custom qr code generator', 'qr code generator design', 'creative qr code generator', 'qr code generator circle', 'qr code generator business card', 'qr code generator with color'],
+    keywords: ['how to create a qr code', 'how to create custom qr code', 'custom qr code', 'custom qr code generator', 'qr code design', 'qr code generator with color', 'qr code maker', 'create qr code free', 'qr code creator', 'qr code generator circle', 'qr code generator business card'],
+    faq: [
+      { q: 'How do I create a QR code for free?', a: 'Open TooStamply QR Code Generator, select your QR type (URL, WiFi, vCard, etc.), enter your data, customize the design, and click download. No account needed.' },
+      { q: 'How do I create a custom QR code with my own colors?', a: 'In TooStamply, use the Color section to set dot color, background color, and optionally enable a gradient in 4 directions. Changes apply live in the preview.' },
+      { q: 'Can I create a circular QR code?', a: 'Yes. Select the "Bubble" or "Modern" shape preset, enable the Circle frame, and choose circular corner dots. The result looks circular while remaining fully scannable.' },
+      { q: 'How do I add a frame to my QR code?', a: 'In the Frame section, choose from 12 frame styles including Border, Stamp, Ticket, Market Bag, and Chat Bubble. Add your own CTA text and customize the frame color.' },
+      { q: 'What image format should I download for printing?', a: 'SVG is best for print — it scales infinitely without blur. If SVG is not supported, use PNG at 2048px.' },
+    ],
     content: `## Why Customize Your QR Code?
 
 A plain black-and-white QR code works, but a branded QR code gets **50% more scans** according to multiple marketing studies. Custom colors, your logo, and a frame with a call-to-action all increase engagement.
@@ -209,6 +233,7 @@ Choose your format and size:
 
 ## Related Guides
 
+- [Free Online QR Code Scanner](/qr-scanner) — scan and read any QR code from camera or image
 - [QR code design ideas](/blog/qr-code-design-ideas-shapes-colors) — explore circle, round, and transparent QR designs
 - [Free QR code generator with logo](/blog/free-qr-code-generator-with-logo) — detailed logo integration guide
 - [vCard QR code generator](/blog/vcard-qr-code-generator-free) — create digital business cards
@@ -218,12 +243,18 @@ Choose your format and size:
   },
   {
     slug: 'qr-code-for-business-card-free',
-    title: 'QR Code for Business Card — Free Generator with vCard Support',
-    description: 'Create a QR code for your business card that saves your contact info directly to the phone. Free vCard QR generator with logo and custom design.',
+    title: 'QR Code for Business Card — Free Generator, No Signup, vCard Support (2025)',
+    description: 'Add a QR code to your business card that saves contact info directly to any phone. Free vCard QR generator with logo, custom colors & shapes. No signup, no watermark.',
     category: 'qr',
     date: '2025-03-08',
     readTime: '5 min',
-    keywords: ['qr code generator business card', 'qr code generator business card free', 'vcard qr code generator', 'contact qr code generator', 'qr code generator app'],
+    keywords: ['qr code for business card', 'qr code on business card', 'qr code business card free', 'vcard qr code generator', 'contact qr code', 'qr code business card generator', 'qr code for business card free'],
+    faq: [
+      { q: 'How do I add a QR code to my business card?', a: 'Create a vCard QR code with your contact details on TooStamply, download as SVG, and place it on the back of your business card in your design software. Minimum size: 2 × 2 cm.' },
+      { q: 'What is a vCard QR code?', a: 'A vCard QR code encodes your contact information (name, phone, email, company, website) in a standard format. When scanned, the phone automatically offers to save all your details to the contacts app.' },
+      { q: 'Is a QR code on a business card free?', a: 'Yes. TooStamply generates business card QR codes for free with no watermarks, no signup, and no limits.' },
+      { q: 'What size should a QR code be on a business card?', a: 'The minimum is 2 × 2 cm (0.8 × 0.8 inches). For a standard 85 × 55mm business card, 2.5 × 2.5 cm is recommended. Always download as SVG for crisp print quality.' },
+    ],
     content: `## Why Add a QR Code to Your Business Card?
 
 A QR code on your business card eliminates manual typing. When someone scans it, your full contact details — name, phone, email, company, website — save directly to their phone contacts.
@@ -267,6 +298,7 @@ Always scan your QR code before sending to print:
 
 ## Related Guides
 
+- [Free Online QR Code Scanner](/qr-scanner) — test your business card QR code before printing
 - [vCard QR code generator](/blog/vcard-qr-code-generator-free) — in-depth guide to digital business cards
 - [QR code design ideas](/blog/qr-code-design-ideas-shapes-colors) — find the perfect style for your business card
 - [How to create a custom QR code](/blog/how-to-create-custom-qr-code) — colors, logo, shapes & frames tutorial
@@ -276,12 +308,18 @@ Always scan your QR code before sending to print:
   },
   {
     slug: 'bulk-qr-code-generator-free',
-    title: 'Bulk QR Code Generator — Create Multiple QR Codes at Once (Free)',
-    description: 'Generate hundreds of QR codes at once with the free bulk QR code generator. Paste a list, download as ZIP. No signup, no limits.',
+    title: 'Bulk QR Code Generator — Create Multiple QR Codes at Once, Download as ZIP (Free)',
+    description: 'Generate hundreds of QR codes in one click. Paste a list of URLs or text, apply a custom design, and download all as a ZIP file. Free bulk QR code generator, no signup, no limits.',
     category: 'qr',
     date: '2025-03-05',
     readTime: '4 min',
-    keywords: ['bulk qr code generator', 'bulk qr code generator free', 'batch qr code generator', 'qr code generator bulk', 'qr code generator batch', 'multiple qr codes at once'],
+    keywords: ['bulk qr code generator', 'bulk qr code generator free', 'batch qr code generator', 'multiple qr code generator', 'qr code generator bulk', 'qr code generator batch', 'multiple qr codes at once', 'generate multiple qr codes'],
+    faq: [
+      { q: 'How do I generate multiple QR codes at once?', a: 'Open TooStamply QR Code Generator, scroll to the Batch Generator section, paste your list (one URL or text per line), set your design, and click Generate All. All QR codes download as a ZIP file.' },
+      { q: 'Is there a limit to how many QR codes I can batch generate?', a: 'There is no hard limit. The generation happens in your browser. Typically 100–500 QR codes work smoothly depending on your device.' },
+      { q: 'Can I apply the same logo to all bulk QR codes?', a: 'Yes. All current design settings (colors, shape preset, logo, frame) apply to every QR code in the batch for consistent branding.' },
+      { q: 'What format does the bulk download use?', a: 'All QR codes download as individual PNG files inside a ZIP archive, with an index.txt file mapping each filename to its source data.' },
+    ],
     content: `## When You Need Bulk QR Codes
 
 - **Product packaging** — Unique QR per SKU linking to product pages
@@ -320,6 +358,7 @@ Your current design settings (colors, shape preset, logo, frame) apply to every 
 
 ## Related Guides
 
+- [Free Online QR Code Scanner](/qr-scanner) — verify your batch QR codes scan correctly
 - [Convert any link to QR code](/blog/link-to-qr-code-free-generator) — create individual QR codes for any URL
 - [QR code design ideas](/blog/qr-code-design-ideas-shapes-colors) — design once, apply to the whole batch
 - [QR code for business cards](/blog/vcard-qr-code-generator-free) — batch-create vCard QR codes for events
@@ -330,12 +369,19 @@ Your current design settings (colors, shape preset, logo, frame) apply to every 
 
   {
     slug: 'link-to-qr-code-free-generator',
-    title: 'Link to QR Code — Convert Any URL to QR Code Instantly (Free)',
-    description: 'Turn any link into a scannable QR code in seconds. Free URL to QR code converter with custom colors, logo, and frames. No signup, no watermark.',
+    title: 'Link to QR Code — Convert Any URL to QR Code Free (Instant, No Signup)',
+    description: 'Turn any link into a QR code in seconds. Free URL to QR code converter — paste a link, customize colors & logo, download PNG or SVG. No signup, no watermark, works forever.',
     category: 'qr',
     date: '2026-03-26',
     readTime: '6 min',
-    keywords: ['link to qr code', 'url to qr code', 'turn link into qr code', 'link to qr', 'url to qr', 'generate qr code for url', 'turn url into qr code', 'link to qr code free', 'turn link to qr code', 'link to qr code converter'],
+    keywords: ['link to qr code', 'url to qr code', 'turn link into qr code', 'link to qr', 'url to qr', 'generate qr code for url', 'turn url into qr code', 'link to qr code free', 'link to qr code generator', 'qr code for website', 'url code generator', 'link to barcode'],
+    faq: [
+      { q: 'How do I turn a link into a QR code?', a: 'Go to TooStamply QR Code Generator, select the Website tab, paste your URL, customize the design, and download. The QR code will open your link when scanned.' },
+      { q: 'Does the QR code for a link expire?', a: 'No. Static QR codes encode the URL directly in the pattern — they work forever with unlimited scans and no server dependency.' },
+      { q: 'Can I change the link after creating the QR code?', a: 'No — the URL is baked into the pattern. If you need to update the destination without reprinting, use a URL shortener like Bitly and create the QR code for that short URL.' },
+      { q: 'What is the shortest URL that works in a QR code?', a: 'Any valid URL works. Shorter URLs produce simpler QR codes that scan faster and work at smaller print sizes. Long URLs with many parameters create denser, more complex QR patterns.' },
+      { q: 'Do I need a special app to scan a URL QR code?', a: 'No. Every modern iPhone (iOS 11+) and Android phone (Android 9+) can scan QR codes with the built-in camera app.' },
+    ],
     content: `## Turn Any Link into a QR Code in 3 Steps
 
 Converting a URL to a QR code is the most common use case — and TooStamply makes it effortless:
@@ -419,6 +465,7 @@ Plain black-and-white QR codes work, but branded ones get **50% more scans**:
 
 ## Related Guides
 
+- [Free Online QR Code Scanner](/qr-scanner) — scan any QR code from image or camera, no app needed
 - [Create a WiFi QR code](/blog/wifi-qr-code-generator-free) for your restaurant, office, or home
 - [Convert a PDF to QR code](/blog/pdf-to-qr-code-free-generator) to share documents by scanning
 - [Create a QR code for Google Forms](/blog/qr-code-for-google-form) for surveys and registration
@@ -429,12 +476,19 @@ Plain black-and-white QR codes work, but branded ones get **50% more scans**:
   },
   {
     slug: 'wifi-qr-code-generator-free',
-    title: 'WiFi QR Code Generator — Share Your WiFi Password Instantly (Free)',
-    description: 'Create a WiFi QR code that connects devices to your network automatically. Free generator for restaurants, offices, Airbnbs, and home use. No app needed to scan.',
+    title: 'WiFi QR Code Generator — Share WiFi Password Instantly, No App Needed (Free)',
+    description: 'Create a WiFi QR code that auto-connects phones to your network. Free generator for restaurants, offices, Airbnbs, and homes. Guests scan to join — no password typing.',
     category: 'qr',
     date: '2026-03-25',
     readTime: '6 min',
-    keywords: ['qr code wifi', 'wifi qr code generator', 'qr wifi', 'wifi qr code', 'share wifi password qr code', 'wifi password qr code generator free'],
+    keywords: ['wifi qr code generator', 'wifi qr code', 'qr wifi', 'qr code wifi', 'wifi password qr code', 'share wifi password qr code', 'wifi qr code generator free', 'qr code for wifi'],
+    faq: [
+      { q: 'How do I create a WiFi QR code?', a: 'Open TooStamply, select the WiFi tab, enter your network name (SSID), password, and encryption type (usually WPA/WPA2), then download. When scanned, phones connect automatically without typing the password.' },
+      { q: 'Does a WiFi QR code show my password?', a: 'The password is encoded in the QR code pattern. Anyone who scans it can read the password. Only display it where you want guests to have access.' },
+      { q: 'What encryption type should I choose for my WiFi QR code?', a: 'WPA/WPA2 is correct for most modern routers. Check your router settings if unsure. Legacy networks may use WEP. Open networks without a password use None.' },
+      { q: 'Does a WiFi QR code expire?', a: 'No — as long as your WiFi network name and password stay the same. If you change your password, generate a new QR code and replace the printed one.' },
+      { q: 'Can I add my logo to a WiFi QR code?', a: 'Yes. Upload your restaurant or business logo in the Logo section. TooStamply automatically adjusts error correction to keep the QR code scannable with the logo in the center.' },
+    ],
     content: `## Stop Spelling Out Your WiFi Password
 
 We've all been there: guests arrive and ask for the WiFi password. You dig through settings, spell out "xK9#mPz2vL" three times, and someone still can't connect.
@@ -521,6 +575,7 @@ If you're unsure, check your router settings. Most networks use WPA2.
 
 ## Related Guides
 
+- [Free Online QR Code Scanner](/qr-scanner) — scan your WiFi QR code to test it before printing
 - [QR code for restaurant menus](/blog/qr-code-for-restaurant-menu-free) — display your menu and WiFi side by side
 - [Convert any link to QR code](/blog/link-to-qr-code-free-generator) — URL, social media, Google Maps
 - [Custom QR code design ideas](/blog/qr-code-design-ideas-shapes-colors) — match your brand with colors and shapes
@@ -530,12 +585,19 @@ If you're unsure, check your router settings. Most networks use WPA2.
   },
   {
     slug: 'qr-code-for-restaurant-menu-free',
-    title: 'QR Code for Restaurant Menu — Free Generator (No Monthly Fee)',
-    description: 'Create a QR code for your restaurant menu. Link to your online menu, PDF, or ordering page. Free forever — no monthly subscription, no per-scan charges.',
+    title: 'QR Code for Restaurant Menu — Free Generator, No Monthly Fee, No App Needed',
+    description: 'Create a QR code for your restaurant menu in minutes. Link to any menu URL, PDF, or ordering page. Free forever — no monthly subscription, no per-scan charges, no watermark.',
     category: 'qr',
     date: '2026-03-24',
     readTime: '7 min',
-    keywords: ['qr code menu', 'menu qr code', 'qr menu', 'qr code restaurant', 'qr code for restaurant menu', 'qr code restaurant menu', 'qr code menu free', 'qr code for menu'],
+    keywords: ['qr code for restaurant menu', 'qr code menu', 'qr menu', 'menu qr code', 'qr code restaurant', 'qr code restaurant menu', 'qr code menu free', 'qr code for menu', 'restaurant qr code generator', 'free menu qr code'],
+    faq: [
+      { q: 'How do I create a free QR code for my restaurant menu?', a: 'Host your menu online (website, Google Drive, or PDF link), then paste the URL into TooStamply QR Code Generator. Add your restaurant logo, choose brand colors, and add a frame with "VIEW MENU" text. Download and print.' },
+      { q: 'Do I need to pay monthly for a restaurant menu QR code?', a: 'No. TooStamply generates permanent static QR codes for free. There is no subscription, no per-scan fee, and no expiry date.' },
+      { q: 'Can I update my menu without reprinting the QR code?', a: 'Yes — if you point the QR code to a URL you control (your website or Google Drive). Update the page or file behind the URL without changing the QR code itself.' },
+      { q: 'What frame should I use for a restaurant menu QR code?', a: '"Market Bag" or "Banner" frame works well for restaurants. Add CTA text like "VIEW MENU" or "ORDER HERE" and match the frame color to your branding.' },
+      { q: 'Do customers need an app to scan a menu QR code?', a: 'No. Every modern iPhone and Android phone can scan QR codes with the built-in camera app, no additional app required.' },
+    ],
     content: `## Why Restaurants Need QR Code Menus
 
 The pandemic normalized QR code menus, and customers now expect them. A QR code menu:
@@ -618,6 +680,7 @@ While you're at it, create a WiFi QR code too. Display it alongside your menu QR
 
 ## Related Guides
 
+- [Free Online QR Code Scanner](/qr-scanner) — test that your menu QR works before printing
 - [Create a WiFi QR code](/blog/wifi-qr-code-generator-free) — let guests connect without asking for the password
 - [Convert a PDF to QR code](/blog/pdf-to-qr-code-free-generator) — share your PDF menu via QR
 - [Dynamic vs static QR codes](/blog/dynamic-vs-static-qr-code-explained) — do you need a dynamic QR code?
@@ -628,12 +691,19 @@ While you're at it, create a WiFi QR code too. Display it alongside your menu QR
   },
   {
     slug: 'dynamic-vs-static-qr-code-explained',
-    title: 'Dynamic vs Static QR Code — What\'s the Difference? (2026 Guide)',
-    description: 'Understand the difference between dynamic and static QR codes. Learn when you need each type, the real cost of dynamic QR codes, and free alternatives.',
+    title: 'Dynamic vs Static QR Code — What\'s the Difference & Which Do You Need? (2026)',
+    description: 'The complete guide to dynamic vs static QR codes. Understand costs, scan tracking, expiry risks, and free alternatives. Find out which type is right for your use case.',
     category: 'qr',
     date: '2026-03-23',
     readTime: '7 min',
-    keywords: ['dynamic qr code', 'static qr code', 'dynamic qr code generator', 'static qr code generator', 'dynamic vs static qr code', 'dynamic qr code generator free', 'permanent qr code', 'permanent qr code generator', 'trackable qr code', 'qr code tracking'],
+    keywords: ['dynamic qr code', 'static qr code', 'dynamic vs static qr code', 'dynamic qr code generator', 'static qr code generator', 'dynamic qr code generator free', 'free dynamic qr code', 'permanent qr code', 'permanent qr code generator', 'trackable qr code', 'qr code tracking'],
+    faq: [
+      { q: 'What is the difference between a dynamic and static QR code?', a: 'A static QR code encodes your data directly in the pattern — it works forever for free but cannot be edited after printing. A dynamic QR code routes through a redirect server, allowing you to change the destination but requiring a monthly subscription.' },
+      { q: 'Do static QR codes expire?', a: 'No. Static QR codes are permanent. The data is baked into the pattern with no server dependency, so they work forever with unlimited scans.' },
+      { q: 'Is there a free dynamic QR code generator?', a: 'Most dynamic QR code platforms charge $10–50/month. A free alternative is to create a static QR code pointing to a URL shortener (like Bitly) — you can change the destination link without reprinting the QR code.' },
+      { q: 'How do I track QR code scans for free?', a: 'Add UTM parameters to your URL (e.g., ?utm_source=qr&utm_medium=print) and track the traffic in Google Analytics. This gives you scan data without a paid dynamic QR platform.' },
+      { q: 'What happens if a dynamic QR code platform shuts down?', a: 'Every QR code you printed breaks permanently — because they route through the platform\'s servers. Static QR codes have no such risk since they contain the data directly.' },
+    ],
     content: `## Static QR Code — Data Encoded Directly
 
 A static QR code encodes your data (URL, text, WiFi credentials, vCard) directly into the QR pattern itself. Once generated, the content is permanent and cannot be changed.
@@ -717,6 +787,7 @@ TooStamply generates high-quality static QR codes with full customization — co
 
 ## Related Guides
 
+- [Free Online QR Code Scanner](/qr-scanner) — scan and verify any QR code instantly
 - [Convert any link to QR code](/blog/link-to-qr-code-free-generator) — the most common static QR code use case
 - [QR code for business cards](/blog/vcard-qr-code-generator-free) — static vCard QR codes that work offline
 - [QR code for restaurant menus](/blog/qr-code-for-restaurant-menu-free) — free alternative to paid menu QR services
@@ -726,12 +797,18 @@ TooStamply generates high-quality static QR codes with full customization — co
   },
   {
     slug: 'pdf-to-qr-code-free-generator',
-    title: 'PDF to QR Code — Free Generator (Share PDFs via QR Code)',
-    description: 'Convert any PDF to a QR code for free. Share menus, brochures, resumes, and documents by scanning. Upload to Google Drive or your website and generate a QR code.',
+    title: 'PDF to QR Code — Free Generator to Share PDFs Instantly by Scanning',
+    description: 'Convert any PDF to a QR code for free. Share menus, brochures, resumes, and documents with a single scan. Upload to Google Drive and generate a QR code — no signup, no watermark.',
     category: 'qr',
     date: '2026-03-22',
     readTime: '5 min',
-    keywords: ['pdf to qr code', 'qr code generator pdf', 'pdf to qr code free', 'generate qr code for pdf', 'qr pdf', 'free qr code generator for pdf', 'qr code for pdf free'],
+    keywords: ['pdf to qr code', 'pdf to qr code free', 'qr code generator pdf', 'generate qr code for pdf', 'qr pdf', 'free qr code generator for pdf', 'qr code for pdf free', 'pdf to qr'],
+    faq: [
+      { q: 'How do I convert a PDF to a QR code?', a: 'Upload your PDF to Google Drive or Dropbox, get the public share link, paste it into TooStamply QR Code Generator (Website tab), and download. When scanned, the QR code opens the PDF in the browser.' },
+      { q: 'Can a QR code contain a PDF file directly?', a: 'No. QR codes hold up to ~4KB of data, while PDFs are typically megabytes. The QR code contains a link to where the PDF is hosted online.' },
+      { q: 'How do I share a PDF menu using a QR code?', a: 'Upload your menu PDF to Google Drive, set sharing to "Anyone with the link," copy the URL, and create a QR code for it. Print the QR code and display it on tables.' },
+      { q: 'Can I update the PDF without changing the QR code?', a: 'Yes. If you replace the PDF file at the same URL (same Google Drive file ID or same website path), the QR code still works and shows the updated version.' },
+    ],
     content: `## Share Any PDF with a QR Code
 
 Need to share a menu, brochure, resume, or document? Turn it into a QR code that anyone can scan to view the PDF on their phone.
@@ -811,6 +888,7 @@ When scanned, the QR code opens the PDF in the user's browser.
 
 ## Related Guides
 
+- [Free Online QR Code Scanner](/qr-scanner) — scan your PDF QR code to verify it opens correctly
 - [Convert any link to QR code](/blog/link-to-qr-code-free-generator) — works for any URL including PDF links
 - [QR code for restaurant menus](/blog/qr-code-for-restaurant-menu-free) — share your PDF menu at tables
 - [QR code for Google Forms](/blog/qr-code-for-google-form) — collect feedback alongside PDF distribution
@@ -820,12 +898,18 @@ When scanned, the QR code opens the PDF in the user's browser.
   },
   {
     slug: 'qr-code-for-google-form',
-    title: 'QR Code for Google Form — Free Generator (No Signup Needed)',
-    description: 'Create a QR code for your Google Form. Let people scan to fill surveys, registration forms, feedback forms. Free generator with custom design options.',
+    title: 'QR Code for Google Form — Free Generator (Scan to Fill Survey, No Signup)',
+    description: 'Create a QR code for any Google Form in seconds. Let people scan to fill surveys, registrations, or feedback forms. Free generator with custom design, logo & colors.',
     category: 'qr',
     date: '2026-03-21',
     readTime: '5 min',
-    keywords: ['google form qr code', 'google form qr code generator', 'qr code for google form', 'qr code generator for google forms', 'generate qr code for google form', 'qr code generator google form', 'google form to qr code', 'qr code google form'],
+    keywords: ['qr code for google form', 'google form qr code generator', 'google form qr code', 'generate qr code for google form', 'qr code generator for google forms', 'google form to qr code', 'qr code google form', 'google form qr code generator free'],
+    faq: [
+      { q: 'How do I create a QR code for a Google Form?', a: 'Open your Google Form, click Send → copy the link, then paste it into TooStamply QR Code Generator (Website tab). Customize and download. When scanned, the form opens directly.' },
+      { q: 'Does the QR code for a Google Form expire?', a: 'No — as long as your Google Form is accepting responses. If you close the form, scanners see a "form closed" message. Reopen the form anytime to resume.' },
+      { q: 'Can I edit my Google Form after creating the QR code?', a: 'Yes. Editing the form content (questions, options) does not change the URL. Your QR code will show the updated form.' },
+      { q: 'How do I make a QR code for a Google Form survey?', a: 'Copy the form URL from the Send dialog, paste it into TooStamply, add your organization logo and brand colors, then download and print or display the QR code.' },
+    ],
     content: `## Turn Your Google Form into a Scannable QR Code
 
 Google Forms are the simplest way to collect responses — surveys, registrations, feedback, orders. Adding a QR code lets people fill out your form by simply scanning with their phone camera.
@@ -899,6 +983,7 @@ You don't need QR code tracking when using Google Forms — the form itself trac
 
 ## Related Guides
 
+- [Free Online QR Code Scanner](/qr-scanner) — test your Google Form QR code before printing
 - [Convert any link to QR code](/blog/link-to-qr-code-free-generator) — works with Google Form URLs and any other link
 - [PDF to QR code](/blog/pdf-to-qr-code-free-generator) — share supplementary documents alongside your form
 - [Custom QR code design](/blog/qr-code-design-ideas-shapes-colors) — brand your form QR code with colors and logo
@@ -908,12 +993,19 @@ You don't need QR code tracking when using Google Forms — the form itself trac
   },
   {
     slug: 'qr-code-design-ideas-shapes-colors',
-    title: 'QR Code Design Ideas — Shapes, Colors, Logos & Frames (2026)',
-    description: 'Explore creative QR code designs: circle QR codes, rounded shapes, gradient colors, transparent backgrounds, and custom frames. Free design tool included.',
+    title: 'QR Code Design Ideas — Circle, Rounded, Custom Colors, Logo & Frames (2026)',
+    description: 'Creative QR code design guide: circle QR codes, rounded shapes, gradient colors, transparent backgrounds, branded frames, and logo integration. Free QR design tool with 10 shape presets.',
     category: 'qr',
     date: '2026-03-20',
     readTime: '7 min',
-    keywords: ['qr code design', 'circle qr code', 'round qr code', 'custom qr code', 'qr code with logo', 'qr with logo', 'transparent qr code', 'branded qr code', 'qr code with logo in center', 'circle qr code generator', 'round qr code generator', 'transparent qr code generator', 'qr code maker with logo', 'simple qr code'],
+    keywords: ['qr code design', 'custom qr code', 'circle qr code', 'round qr code generator', 'circle qr code generator', 'qr code with logo', 'branded qr code', 'transparent qr code generator', 'qr code maker with logo', 'qr code with logo in center', 'qr with logo', 'simple qr code'],
+    faq: [
+      { q: 'How do I make a custom QR code with my brand colors?', a: 'In TooStamply, use the Color section to set your dot color and background. Enable gradient for a two-tone effect. All changes are reflected live in the preview.' },
+      { q: 'Can I make a circular QR code?', a: 'Yes. Choose the "Bubble" or "Modern" shape preset, enable the Circle frame, and select dot corner styles. The result appears circular while remaining fully scannable.' },
+      { q: 'How do I create a transparent QR code?', a: 'Enable "Transparent background" in the Color section. Download as PNG to preserve the alpha channel. Place it over any colored surface in your design software.' },
+      { q: 'Do colored or gradient QR codes still scan reliably?', a: 'Yes, if you maintain sufficient contrast between dots and background. TooStamply\'s ScannabilityBar warns you when contrast is too low. Always test before printing.' },
+      { q: 'What is the best QR code shape for a luxury brand?', a: 'The "Luxury" or "Elegant" shape preset works well for premium brands. Both use classy dot styles with subtle curves. Pair with your brand colors for a premium look.' },
+    ],
     content: `## Beyond Black and White: Modern QR Code Design
 
 QR codes don't have to be boring black squares. With modern generators, you can create QR codes that are as much a design element as a functional tool. Custom-designed QR codes get **up to 80% more scans** than plain ones.
@@ -1044,6 +1136,7 @@ Always test at the intended print size from the expected scanning distance.
 
 ## Related Guides
 
+- [Free Online QR Code Scanner](/qr-scanner) — test your custom QR code design scans correctly
 - [Free QR code generator with logo](/blog/free-qr-code-generator-with-logo) — add your logo to any QR code design
 - [QR code for business cards](/blog/vcard-qr-code-generator-free) — design tips specifically for business cards
 - [How to create a custom QR code](/blog/how-to-create-custom-qr-code) — step-by-step customization guide
@@ -1053,12 +1146,19 @@ Always test at the intended print size from the expected scanning distance.
   },
   {
     slug: 'vcard-qr-code-generator-free',
-    title: 'vCard QR Code Generator — Free Digital Business Card (2026)',
-    description: 'Create a free vCard QR code that saves your contact info directly to any phone. Add name, phone, email, company, website. Custom design with logo support.',
+    title: 'vCard QR Code Generator — Free Digital Business Card, Saves to Contacts (2026)',
+    description: 'Create a vCard QR code that saves your contact info directly to any phone. Free generator with logo, custom colors & shapes. Perfect for business cards and networking.',
     category: 'qr',
     date: '2026-03-19',
     readTime: '6 min',
-    keywords: ['vcard qr code', 'vcard qr code generator', 'qr code contact card', 'contact qr code', 'qr vcard', 'qr code business card free', 'free vcard qr code generator', 'vcard qr code free', 'qr code on business card', 'qr code contact generator'],
+    keywords: ['vcard qr code generator', 'vcard qr code', 'qr vcard', 'qr code contact card', 'contact qr code', 'free vcard qr code generator', 'vcard qr code free', 'qr code business card free', 'qr code on business card', 'qr code contact generator'],
+    faq: [
+      { q: 'What is a vCard QR code?', a: 'A vCard QR code encodes your contact information (name, phone, email, company, website) in the vCard standard. When scanned, the phone automatically offers to save your details to its contacts app.' },
+      { q: 'Is a vCard QR code free to create?', a: 'Yes. TooStamply generates vCard QR codes for free with logo support, custom colors, no watermarks, and no signup.' },
+      { q: 'Does a vCard QR code work without internet?', a: 'Yes. The contact data is encoded directly in the QR pattern. No internet connection is needed to save the contact after scanning.' },
+      { q: 'How many contacts fields can I include in a vCard QR code?', a: 'TooStamply supports name, phone, email, company, job title, website, and address. The vCard format holds approximately 300 characters — enough for all standard fields.' },
+      { q: 'Can I update my vCard QR code after printing?', a: 'No — static QR codes are permanent. You would need to generate a new QR code with updated details and reprint.' },
+    ],
     content: `## What Is a vCard QR Code?
 
 A vCard QR code encodes your contact information in the vCard standard format (VCF). When someone scans it, their phone automatically offers to **save your details directly to their contacts** — no typing, no apps, no mistakes.
@@ -1155,6 +1255,7 @@ Physical business cards aren't dead — but smart professionals use QR codes to 
 
 ## Related Guides
 
+- [Free Online QR Code Scanner](/qr-scanner) — scan your vCard QR code to verify all fields are correct
 - [QR code for business cards](/blog/qr-code-for-business-card-free) — placement, sizing, and printing tips
 - [QR code design ideas](/blog/qr-code-design-ideas-shapes-colors) — choose the perfect shape and color for your card
 - [Convert any link to QR code](/blog/link-to-qr-code-free-generator) — if you prefer linking to a digital profile instead

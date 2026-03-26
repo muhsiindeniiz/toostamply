@@ -57,4 +57,11 @@ export const seoData = {
     ogTitle: 'Free QR Code Generator & Creator — Custom Logo, Colors & Shapes | TooStamply',
     ogDescription: 'Create free custom QR codes with logo, colors, shapes & frames. QR maker for URL, WiFi, vCard. PNG & SVG export. No signup.',
   },
+  qrScanner: {
+    title: 'Free QR Code Scanner Online — Scan from Camera or Image | TooStamply',
+    description: 'Free online QR code scanner. Read QR codes from your camera or upload an image. No app needed, no signup. Decodes URLs, WiFi passwords, contacts, email, phone numbers & more. Works on desktop and mobile.',
+    canonical: 'https://www.toostamply.com/qr-scanner',
+    ogTitle: 'Free QR Code Scanner Online — Camera & Image Upload | TooStamply',
+    ogDescription: 'Scan QR codes from your camera or any image. Free, instant, no app needed. Reads URLs, WiFi, contacts & more.',
+  },
 } as const;

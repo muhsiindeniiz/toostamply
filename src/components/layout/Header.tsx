@@ -13,6 +13,7 @@ import {
   Apple,
   Image,
   Paintbrush,
+  Scan,
 } from 'lucide-react';
 
 // Lazy load heavy UI components (Sheet, Popover) to keep them out of the critical path.
@@ -23,6 +24,7 @@ const MobileNav = lazy(() => import('./HeaderMobileNav'));
 export const toolLinks = [
   { to: '/signatures', label: 'Email Signature Generator', desc: 'Create professional email signatures', icon: Pen },
   { to: '/qr', label: 'QR Code Generator', desc: 'Custom QR codes with logo & colors', icon: QrCode },
+  { to: '/qr-scanner', label: 'QR Code Scanner', desc: 'Scan QR codes from camera or image', icon: Scan },
   { to: '/palette', label: 'Color Palette Generator', desc: 'Extract palettes from images', icon: Palette },
   { to: '/invoice', label: 'Invoice Generator', desc: 'Create and download PDF invoices', icon: FileText },
   { to: '/gradient', label: 'CSS Gradient Generator', desc: 'Linear, radial, conic, mesh & animated', icon: Blend },

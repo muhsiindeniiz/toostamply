@@ -23,6 +23,9 @@ export function Footer() {
                 <Link to="/qr" className="text-muted-foreground hover:text-foreground transition-colors">
                   QR Code Generator
                 </Link>
+                <Link to="/qr-scanner" className="text-muted-foreground hover:text-foreground transition-colors">
+                  QR Code Scanner
+                </Link>
                 <Link to="/palette" className="text-muted-foreground hover:text-foreground transition-colors">
                   Color Palette
                 </Link>
