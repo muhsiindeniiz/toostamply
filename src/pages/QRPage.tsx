@@ -1,6 +1,7 @@
 import { useRef, useEffect } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useSearchParams, Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
+import { HreflangTags } from '@/components/layout/HreflangTags';
 import QRCodeStyling from 'qr-code-styling';
 import {
   Globe, Wifi, Contact, Mail, MessageSquare, MessageCircle,
@@ -117,6 +118,12 @@ export default function QRPage() {
     const params: Partial<QRState> = {};
     let hasParams = false;
     searchParams.forEach((value, key) => {
+      // ?type=wifi|vcard|... → maps to activeType
+      if (key === 'type') {
+        hasParams = true;
+        (params as Record<string, unknown>)['activeType'] = value;
+        return;
+      }
       if (key in state) {
         hasParams = true;
         if (value === 'true') (params as Record<string, unknown>)[key] = true;
@@ -179,6 +186,7 @@ export default function QRPage() {
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
         <script type="application/ld+json">{JSON.stringify(faqJsonLd)}</script>
       </Helmet>
+      <HreflangTags path="/qr" />
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6">
         {/* Header */}
@@ -284,6 +292,27 @@ export default function QRPage() {
                   <h3 className="font-semibold mb-1">{item.q}</h3>
                   <p className="text-sm text-muted-foreground">{item.a}</p>
                 </div>
+              ))}
+            </div>
+          </section>
+
+          <section>
+            <h2 className="text-lg font-bold mb-4">Related QR Tools & Guides</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              {[
+                { to: '/qr-scanner', label: 'QR Code Scanner', desc: 'Scan QR codes from camera or image' },
+                { to: '/qr-code-reader', label: 'QR Code Reader Online', desc: 'Read QR code from any image on your PC' },
+                { to: '/wifi-qr-code-generator', label: 'WiFi QR Code Generator', desc: 'Dedicated WiFi QR generator with guide' },
+                { to: '/qr-code-business-card', label: 'QR Code Business Card', desc: 'vCard QR codes for business cards' },
+                { to: '/bulk-qr-code-generator', label: 'Bulk QR Code Generator', desc: 'Generate up to 50 QR codes at once' },
+                { to: '/blog/free-qr-code-generator-with-logo', label: 'QR Code with Logo — Guide', desc: 'How to add your logo to a QR code' },
+                { to: '/blog/dynamic-vs-static-qr-code-explained', label: 'Static vs Dynamic QR Codes', desc: 'Which type is right for your use case?' },
+                { to: '/blog/bulk-qr-code-generator-free', label: 'Bulk QR Code Guide', desc: 'Step-by-step batch QR generation' },
+              ].map((link) => (
+                <Link key={link.to} to={link.to} className="rounded-lg border p-4 hover:shadow-md transition-shadow group">
+                  <p className="text-sm font-medium group-hover:text-primary transition-colors">{link.label}</p>
+                  <p className="text-xs text-muted-foreground mt-0.5">{link.desc}</p>
+                </Link>
               ))}
             </div>
           </section>

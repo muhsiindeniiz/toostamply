@@ -1,6 +1,7 @@
 import { useRef, useState, useEffect, useCallback } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
+import { HreflangTags } from '@/components/layout/HreflangTags';
 import { Camera, Upload, X, Copy, ExternalLink, RefreshCw, CheckCircle, AlertTriangle, Scan, QrCode, Image as ImageIcon, Wifi, Contact, Mail, MessageSquare, Phone, MapPin } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { toast } from 'sonner';
@@ -331,6 +332,7 @@ export default function QRScannerPage() {
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
         <script type="application/ld+json">{JSON.stringify(faqJsonLd)}</script>
       </Helmet>
+      <HreflangTags path="/qr-scanner" />
 
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-12">
 
@@ -615,6 +617,10 @@ export default function QRScannerPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {[
               { to: '/qr', label: 'Free QR Code Generator', desc: 'Create custom QR codes with logo & colors' },
+              { to: '/qr-code-reader', label: 'QR Code Reader Online', desc: 'Read QR code from image — great for PC' },
+              { to: '/wifi-qr-code-generator', label: 'WiFi QR Code Generator', desc: 'Create a QR code for your WiFi network' },
+              { to: '/qr-code-business-card', label: 'QR Code Business Card', desc: 'vCard QR codes for business cards' },
+              { to: '/bulk-qr-code-generator', label: 'Bulk QR Code Generator', desc: 'Generate up to 50 QR codes at once' },
               { to: '/blog/how-to-create-custom-qr-code', label: 'How to Create a Custom QR Code', desc: 'Step-by-step guide' },
               { to: '/blog/free-qr-code-generator-with-logo', label: 'QR Code with Logo — Free', desc: 'Add your brand logo to any QR code' },
               { to: '/blog/dynamic-vs-static-qr-code-explained', label: 'Dynamic vs Static QR Codes', desc: 'Which type do you need?' },

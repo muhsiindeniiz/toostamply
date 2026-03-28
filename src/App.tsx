@@ -34,6 +34,10 @@ const CoolHuePage = lazy(() => import('@/pages/CoolHuePage'));
 const GradientButtonsPage = lazy(() => import('@/pages/GradientButtonsPage'));
 const BlogPage = lazy(() => import('@/pages/BlogPage'));
 const BlogPostPage = lazy(() => import('@/pages/BlogPostPage'));
+const QRCodeReaderPage = lazy(() => import('@/pages/QRCodeReaderPage'));
+const WiFiQRGeneratorPage = lazy(() => import('@/pages/WiFiQRGeneratorPage'));
+const QRBusinessCardPage = lazy(() => import('@/pages/QRBusinessCardPage'));
+const BulkQRGeneratorPage = lazy(() => import('@/pages/BulkQRGeneratorPage'));
 
 /** Scrolls to top on every route change */
 function ScrollToTop() {
@@ -89,6 +93,10 @@ function App() {
                 <Route path="/tailwind-color-palette-generator" element={<TailwindPaletteGuidePage />} />
                 <Route path="/qr" element={<QRPage />} />
                 <Route path="/qr-scanner" element={<QRScannerPage />} />
+                <Route path="/qr-code-reader" element={<QRCodeReaderPage />} />
+                <Route path="/wifi-qr-code-generator" element={<WiFiQRGeneratorPage />} />
+                <Route path="/qr-code-business-card" element={<QRBusinessCardPage />} />
+                <Route path="/bulk-qr-code-generator" element={<BulkQRGeneratorPage />} />
                 <Route path="/invoice" element={<InvoicePage />} />
                 <Route path="/invoice/guide-freelancer" element={<InvoiceGuideFreelancerPage />} />
                 <Route path="/invoice/guide-small-business" element={<InvoiceGuideSmallBusinessPage />} />

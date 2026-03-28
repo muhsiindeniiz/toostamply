@@ -140,6 +140,32 @@
     <priority>0.7</priority>
   </url>
 
+  <!-- Niche Landing Pages -->
+  <url>
+    <loc>https://www.toostamply.com/qr-code-reader</loc>
+    <lastmod>2026-03-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.toostamply.com/wifi-qr-code-generator</loc>
+    <lastmod>2026-03-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.toostamply.com/qr-code-business-card</loc>
+    <lastmod>2026-03-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.toostamply.com/bulk-qr-code-generator</loc>
+    <lastmod>2026-03-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
   <!-- Blog -->
   <url>
     <loc>https://www.toostamply.com/blog</loc>
