@@ -79,6 +79,7 @@ export default function HomePage() {
       <Helmet>
         <title>{seoData.signatures.title}</title>
         <meta name="description" content={seoData.signatures.description} />
+        <meta name="keywords" content={seoData.signatures.keywords} />
         <link rel="canonical" href={seoData.signatures.canonical} />
         <meta property="og:title" content={seoData.signatures.ogTitle} />
         <meta property="og:description" content={seoData.signatures.ogDescription} />

@@ -125,7 +125,8 @@ export default function GradientPage() {
     <>
       <Helmet>
         <title>Free CSS Gradient Generator — Linear, Radial, Conic, Mesh & Animated | TooStamply</title>
-        <meta name="description" content="The most powerful free CSS gradient generator. Create linear, radial, conic, and mesh gradients with OKLCH color interpolation, easing curves, and export to CSS, Tailwind, SCSS, SVG, and PNG." />
+        <meta name="description" content="Free CSS gradient generator. Create linear, radial, conic, and mesh gradients with OKLCH color interpolation. Export to CSS, Tailwind, SCSS, SVG and PNG. No signup." />
+        <meta name="keywords" content="css gradient generator, css gradient, gradient generator, linear gradient generator, radial gradient generator, tailwind gradient generator, background gradient generator, free gradient generator" />
         <link rel="canonical" href="https://www.toostamply.com/gradient" />
         <meta property="og:title" content="Free CSS Gradient Generator — All Types, All Exports | TooStamply" />
         <meta property="og:description" content="Linear, radial, conic, and mesh gradients with OKLCH interpolation. Export to CSS, Tailwind v4, SCSS, SVG, PNG. Free, no signup." />

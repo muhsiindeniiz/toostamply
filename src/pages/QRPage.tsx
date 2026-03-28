@@ -173,10 +173,14 @@ export default function QRPage() {
   return (
     <>
       <Helmet>
-        <title>Free QR Code Generator — Create Custom QR Codes with Logo | QR Code Maker | TooStamply</title>
+        <title>Free QR Code Generator — QR Code Maker with Logo | TooStamply</title>
         <meta
           name="description"
-          content="Free QR code generator with logo, custom colors, 10 shape presets, and 12 frame styles. QR code creator for URL, WiFi, vCard, business cards, menus & more. Download PNG or SVG. No signup, no watermark."
+          content="Free QR code generator with logo, custom colors, 10 shape presets, and 12 frame styles. QR code maker for URL, WiFi, vCard, business cards, menus & more. Download PNG or SVG. No signup, no watermark."
+        />
+        <meta
+          name="keywords"
+          content="qr code generator, free qr code generator, qr code maker, qr code generator with logo, qr code creator, qr code generator free, custom qr code generator, qr code generator no signup"
         />
         <link rel="canonical" href="https://www.toostamply.com/qr" />
         <meta property="og:title" content="Free QR Code Generator & Creator — Custom Logo, Colors & Shapes | TooStamply" />

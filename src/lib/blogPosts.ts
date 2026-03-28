@@ -2367,6 +2367,1803 @@ TooStamply's CSS gradient generator creates all these effects visually. Pick you
 
 [Open the free CSS Gradient Generator →](/gradient)`,
   },
+
+  // ── New SEO Posts — Hafta 3 & 4 ──
+
+  {
+    slug: 'how-to-scan-qr-code-on-iphone',
+    title: 'How to Scan a QR Code on iPhone (2026) — Camera, Photos & More',
+    description: 'Step-by-step guide to scanning QR codes on iPhone using the built-in camera, Photos app, and Control Center. Works on all iPhone models running iOS 11 and later.',
+    category: 'qr',
+    date: '2026-03-29',
+    readTime: '7 min',
+    keywords: ['how to scan qr code on iphone', 'iphone qr code scanner', 'scan qr code iphone', 'qr code iphone camera', 'ios qr code scanner', 'iphone scan qr code without app'],
+    faq: [
+      { q: 'Do I need an app to scan QR codes on iPhone?', a: 'No. Every iPhone running iOS 11 or later can scan QR codes using the built-in Camera app. Just open Camera, point it at the QR code, and tap the notification that appears.' },
+      { q: 'Why is my iPhone not scanning the QR code?', a: 'First check that QR code scanning is enabled: go to Settings → Camera and make sure "Scan QR Codes" is turned on. Also ensure good lighting and that the QR code is not damaged or blurry.' },
+      { q: 'Can I scan a QR code from a screenshot on iPhone?', a: 'Yes. Open the screenshot in the Photos app. On iOS 16+, tap and hold the QR code in the image — a menu will appear to open the link. Alternatively, use TooStamply\'s free QR code reader and upload the screenshot.' },
+      { q: 'How do I scan a QR code from an image already saved on my iPhone?', a: 'In iOS 16+, open the image in Photos, press and hold on the QR code, and select "Open in Safari" or the relevant action. On older iOS, use a free online QR reader like TooStamply and upload the image.' },
+      { q: 'Can I scan QR codes in the dark on iPhone?', a: 'The Camera app works in low light, but QR codes need adequate contrast to scan. Turn on the torch (flashlight) for very dark environments. Poor lighting is one of the most common reasons QR codes fail to scan.' },
+    ],
+    content: `## How to Scan a QR Code on iPhone — 4 Methods
+
+Every iPhone from iPhone 5s running iOS 11 or later has a built-in QR code scanner. No app download needed.
+
+---
+
+## Method 1: Built-in Camera App (Fastest — Works on All iPhones)
+
+This is the easiest and most common method.
+
+1. **Open the Camera app** — swipe left from the lock screen, or tap the Camera icon
+2. **Point the camera at the QR code** — hold it steady about 15–30 cm (6–12 inches) away
+3. **Wait for the yellow frame** — the Camera will recognise the QR code and show a border
+4. **Tap the notification** — a banner appears at the top of the screen (or a popup). Tap it to open the URL, WiFi, or contact
+
+**Tip:** You do not need to take a photo. Just hold the camera still for 1–2 seconds.
+
+### Enable QR Code Scanning in Camera Settings
+
+If the Camera app is not scanning, check this setting:
+
+1. Open **Settings**
+2. Tap **Camera**
+3. Make sure **Scan QR Codes** is toggled **on** (green)
+
+---
+
+## Method 2: Control Center (iOS 16+)
+
+Apple added a dedicated QR code scanner button to Control Center in iOS 16.
+
+1. **Open Control Center** — swipe down from the top-right corner of the screen
+2. **Tap the QR Code scanner icon** (it looks like a small QR code)
+3. **Point at the QR code** — the scanner opens in fullscreen
+4. **Tap the link** when it appears
+
+**Add the scanner to Control Center:**
+Settings → Control Center → tap the **+** next to "Code Scanner"
+
+---
+
+## Method 3: Scan QR Code from a Photo or Screenshot
+
+If you have a QR code saved as an image, you have two options:
+
+### iOS 16 and later (Live Text)
+1. Open the image in the **Photos app**
+2. **Press and hold** on the QR code in the image
+3. A context menu appears — tap **Open in Safari** (or the relevant action)
+
+### Any iPhone (TooStamply method)
+1. Go to [TooStamply QR Code Reader](/qr-code-reader) in Safari
+2. Tap **Upload Image**
+3. Select your screenshot from the Photos library
+4. The QR code is decoded instantly — no app, no signup
+
+---
+
+## Method 4: Safari and Third-Party Apps
+
+Some websites and apps have built-in QR scanners. In Safari, many forms support camera access for scanning. Most social apps (Instagram, WhatsApp, Snapchat) also have their own QR scanner in the app.
+
+---
+
+## Troubleshooting: iPhone Not Scanning QR Code
+
+### Problem 1: Camera shows the QR code but nothing happens
+- Go to **Settings → Camera → Scan QR Codes** and make sure it is enabled
+- Try cleaning the camera lens with a microfibre cloth
+- Move the camera slightly closer or further from the QR code
+
+### Problem 2: QR code looks fine but won't scan
+- Check the lighting — use natural light or move to a brighter area
+- Make sure the QR code is not damaged, folded, or printed with too little contrast
+- The QR code may be too small — try scanning from closer
+
+### Problem 3: Scanning from a screen (TV, monitor)
+- Reduce screen glare by changing your angle
+- Increase the QR code size on the source screen if possible
+- Try the TooStamply scanner on your phone's browser
+
+### Problem 4: QR code scans but opens wrong content
+- The QR code may have been updated or contain incorrect data
+- Use [TooStamply QR Reader](/qr-code-reader) to see the raw decoded content before following it
+
+---
+
+## Scan QR Codes from a Screenshot or Image on iPhone
+
+This is useful when you receive a QR code by email, messaging app, or screenshot:
+
+| Method | iOS Version | Steps |
+|---|---|---|
+| Live Text (Photos) | iOS 16+ | Press and hold QR in Photos |
+| TooStamply online reader | Any | Upload image at /qr-code-reader |
+| Control Center scanner | iOS 16+ | Screenshot → share to scanner |
+
+**The simplest option for any iPhone:**
+Go to **[TooStamply QR Code Reader](/qr-code-reader)** in Safari, tap Upload Image, and select your screenshot. Works on iOS 11 and later, no app required.
+
+---
+
+## iPhone Models and QR Code Support
+
+| iPhone Model | iOS Support | QR Scanning |
+|---|---|---|
+| iPhone 15 / 15 Pro | iOS 17 | ✅ Camera + Control Center |
+| iPhone 14 series | iOS 16–17 | ✅ Camera + Control Center |
+| iPhone 13 series | iOS 15–17 | ✅ Camera + Control Center |
+| iPhone 12 series | iOS 14–17 | ✅ Camera |
+| iPhone 11 / XS / XR | iOS 13–17 | ✅ Camera |
+| iPhone X / 8 / 7 / 6s | iOS 11–16 | ✅ Camera |
+| iPhone 6 and older | Max iOS 12 | ✅ Camera (iOS 11+) |
+
+---
+
+## Create a QR Code on iPhone
+
+Need to make a QR code from your iPhone? TooStamply's QR generator works fully in Safari — no app download needed.
+
+- Create QR codes for URLs, WiFi, contacts, email, and more
+- Add your logo, custom colours, and frames
+- Download as PNG directly to your Photos library
+
+[Open Free QR Code Generator →](/qr)
+
+## Related Guides
+
+- [How to scan a QR code on Android (2026)](/blog/how-to-scan-qr-code-on-android) — Samsung, Pixel, Xiaomi guide
+- [QR code not scanning? 15 fixes](/blog/qr-code-not-scanning-fixes) — troubleshooting guide
+- [QR code reader online — read from image](/qr-code-reader) — upload any screenshot
+- [Free QR code scanner](/qr-scanner) — use your camera or upload an image`,
+  },
+
+  {
+    slug: 'how-to-scan-qr-code-on-android',
+    title: 'How to Scan a QR Code on Android (2026) — Samsung, Pixel, Xiaomi & More',
+    description: 'Complete guide to scanning QR codes on Android phones. Step-by-step instructions for Samsung Galaxy, Google Pixel, Xiaomi, OnePlus, and all Android devices running Android 8 and later.',
+    category: 'qr',
+    date: '2026-03-29',
+    readTime: '8 min',
+    keywords: ['how to scan qr code on android', 'android qr code scanner', 'scan qr code android', 'samsung qr code scanner', 'pixel qr code scan', 'xiaomi qr scanner', 'android scan qr code without app'],
+    faq: [
+      { q: 'Do I need an app to scan QR codes on Android?', a: 'No. Android 9 and later can scan QR codes using the built-in Camera app. Samsung phones with One UI can scan from Android 8. If your phone is older, use TooStamply\'s free online scanner at /qr-scanner.' },
+      { q: 'How do I scan a QR code on a Samsung Galaxy phone?', a: 'Open the Camera app, point it at the QR code, and tap the popup that appears. On newer Samsung phones, you can also use Bixby Vision or access the QR scanner through the notification shade Quick Settings panel.' },
+      { q: 'How do I scan a QR code on Google Pixel?', a: 'Open the Camera app and point it at the QR code. On Pixel running Android 9+, Google Lens activates automatically. You can also long-press the QR code in Google Photos to decode it.' },
+      { q: 'How do I scan a QR code from an image on Android?', a: 'In Google Photos, press and hold the QR code in an image — Google Lens will decode it. Alternatively, upload the image to TooStamply\'s free QR reader at /qr-code-reader — works on all Android browsers.' },
+      { q: 'My Android camera does not scan QR codes. What do I do?', a: 'Go to your camera app settings and look for a "Scan QR codes" or "Barcodes" toggle and enable it. If your Android is version 8 or older, download Google Lens (free) or use TooStamply\'s online scanner.' },
+    ],
+    content: `## How to Scan a QR Code on Android — 5 Methods
+
+Android phones from different manufacturers have slightly different scanning methods. This guide covers Samsung Galaxy, Google Pixel, Xiaomi, OnePlus, Huawei, and stock Android.
+
+---
+
+## Method 1: Built-in Camera App (Works on Android 9+)
+
+Most Android phones running Android 9 (Pie) or later support QR scanning directly in the camera:
+
+1. **Open the Camera app**
+2. **Point the lens at the QR code** — hold 15–30 cm away
+3. **Wait for recognition** — a popup or banner appears
+4. **Tap to open** the URL, WiFi, or contact
+
+If this doesn't work, check your camera settings for a "Scan QR Codes" or "Smart Scan" toggle.
+
+---
+
+## Method 2: Samsung Galaxy (One UI)
+
+Samsung has had QR scanning since Android 8 (One UI 1.0).
+
+### Option A: Camera App
+1. Open **Camera** → make sure you're in **Photo** mode
+2. Point at the QR code — a popup appears automatically
+3. Tap the popup to open the content
+
+### Option B: Quick Settings
+1. Swipe down twice to expand Quick Settings
+2. Look for **QR Code Scanner** tile (tap the pencil icon to add it if not visible)
+3. Tap the tile → scanner opens in fullscreen
+
+### Option C: Bixby Vision
+1. Open Camera → tap the **Bixby Vision** icon (star-shaped eye icon)
+2. Point at QR code → content appears automatically
+
+---
+
+## Method 3: Google Pixel (Google Lens)
+
+Pixel phones use Google Lens for QR scanning.
+
+### Option A: Camera App
+1. Open the **Camera app**
+2. Point at the QR code — Google Lens activates automatically
+3. Tap the popup link
+
+### Option B: From a Screenshot (Google Photos)
+1. Open the screenshot in **Google Photos**
+2. Tap the **Lens icon** (bottom toolbar) or press and hold on the QR code
+3. Lens decodes the QR code and shows the content
+
+### Option C: Google Lens Standalone
+1. Long-press the home screen → tap **Lens**
+2. Or search for "Lens" in the Google app
+3. Point at the QR code
+
+---
+
+## Method 4: Xiaomi / MIUI
+
+Xiaomi phones running MIUI have a built-in scanner:
+
+### Option A: Camera App
+Open Camera → look for a **QR Code icon** in the top menu bar → tap to enter scanner mode → point at QR code.
+
+### Option B: Security App Scanner
+1. Open the **Security** app (pre-installed on MIUI)
+2. Tap **Scan** at the top
+3. Point at the QR code
+
+### Option C: MIUI Control Center
+Swipe down for Control Center → look for a **Scanner** shortcut.
+
+---
+
+## Method 5: Scan from an Image or Screenshot on Android
+
+This works when you receive a QR code by WhatsApp, email, or screenshot:
+
+### Google Lens (All Android Phones)
+1. Open **Google Photos** → find your image
+2. Tap the **Lens icon** at the bottom
+3. Lens detects and decodes the QR code automatically
+
+### TooStamply Online Reader (Any Android, Any Browser)
+1. Open **Chrome** (or any browser) on your Android phone
+2. Go to [TooStamply QR Code Reader](/qr-code-reader)
+3. Tap **Upload Image** → select your screenshot from Gallery
+4. QR code is decoded instantly — no app, no account
+
+---
+
+## Android QR Scanning by Version
+
+| Android Version | Built-in Camera QR | Notes |
+|---|---|---|
+| Android 14 | ✅ Yes | Camera + Google Lens |
+| Android 13 | ✅ Yes | Camera + Google Lens |
+| Android 12 | ✅ Yes | Camera + Quick Settings |
+| Android 11 | ✅ Yes | Camera app |
+| Android 10 | ✅ Yes | Camera app |
+| Android 9 | ✅ Yes | Camera app |
+| Android 8 | ⚠️ Partial | Samsung One UI only |
+| Android 7 and older | ❌ No | Use Google Lens or TooStamply |
+
+---
+
+## Troubleshooting: Android Not Scanning QR Codes
+
+### Fix 1: Enable QR scanning in camera settings
+Open Camera → tap the **Settings gear** → look for "Scan QR codes", "Smart scan", or "Barcode scanning" and enable it.
+
+### Fix 2: Clean the camera lens
+A smudged lens drastically reduces scanning accuracy. Wipe with a microfibre cloth.
+
+### Fix 3: Improve lighting
+QR codes need good contrast. Move to better light or turn on the torch using the flashlight icon in the camera app.
+
+### Fix 4: Adjust distance
+Try holding the phone 10–25 cm from the QR code. Too close or too far reduces detection.
+
+### Fix 5: Try an alternative method
+If your camera still won't scan:
+- Use **TooStamply's online QR scanner** at [/qr-scanner](/qr-scanner) — open in Chrome, allow camera access
+- Upload a screenshot to [TooStamply QR Reader](/qr-code-reader) — works on any Android browser
+
+---
+
+## OnePlus, Oppo, Realme, and Other Android Phones
+
+Most Android phones with custom launchers follow the same pattern:
+
+1. **Camera app** → look for a QR/barcode icon or smart scan setting
+2. **Quick Settings panel** → some add a QR scanner shortcut
+3. **Gallery/Photos app** → press and hold on a QR code image to decode
+
+If none of these work, **TooStamply's online scanner** is the universal fallback — it works on any Android phone with Chrome or Firefox.
+
+---
+
+## Create a QR Code on Android
+
+TooStamply's QR code generator works fully in Chrome for Android:
+
+- No app download needed
+- Create QR codes for URLs, WiFi, contacts, and 9 other types
+- Custom colours, logo, and frames
+- Download as PNG or SVG directly to your phone
+
+[Open Free QR Code Generator →](/qr)
+
+## Related Guides
+
+- [How to scan a QR code on iPhone (2026)](/blog/how-to-scan-qr-code-on-iphone) — complete iPhone guide
+- [QR code not scanning? 15 fixes](/blog/qr-code-not-scanning-fixes) — full troubleshooting guide
+- [QR code reader online — read from image](/qr-code-reader) — upload any screenshot, any device
+- [Free QR code scanner](/qr-scanner) — use your camera or upload`,
+  },
+
+  {
+    slug: 'qr-code-not-scanning-fixes',
+    title: 'QR Code Not Scanning? 15 Fixes That Actually Work (2026)',
+    description: 'QR code not scanning on iPhone, Android, or PC? Here are 15 proven fixes — from lighting and distance to damaged codes and browser issues. Includes a free online alternative scanner.',
+    category: 'qr',
+    date: '2026-03-29',
+    readTime: '9 min',
+    keywords: ['qr code not scanning', 'qr code won\'t scan', 'qr code not working', 'fix qr code not scanning', 'qr code scanner not working', 'why won\'t my qr code scan', 'qr code troubleshooting'],
+    faq: [
+      { q: 'Why won\'t my QR code scan?', a: 'The most common reasons are poor lighting, camera too close or far, a dirty lens, the QR code being too small or damaged, or QR code scanning disabled in camera settings. Work through the 15 fixes in this guide to identify your issue.' },
+      { q: 'Why does my QR code scan on one phone but not another?', a: 'Different phones have different camera quality and QR detection algorithms. If a code scans on one phone but not another, try uploading a photo of the QR code to TooStamply\'s online reader, which uses the Web BarcodeDetector API for reliable decoding.' },
+      { q: 'Can a QR code be permanently broken?', a: 'Static QR codes cannot be "broken" in a technical sense — the data is encoded in the pattern. However, if the pattern is physically damaged beyond the error correction limit (30% for high-correction codes), it becomes unreadable. Regenerate the QR code if this happens.' },
+      { q: 'Does QR code size affect scanning?', a: 'Yes. The minimum recommended size for reliable scanning is 2 × 2 cm (0.8 × 0.8 inches). Anything smaller may fail on some phones, especially older models with lower-resolution cameras.' },
+      { q: 'How do I scan a QR code that won\'t scan with my camera?', a: 'Take a screenshot or photo of the QR code and upload it to TooStamply\'s free QR reader at /qr-code-reader. This method often succeeds when live camera scanning fails, because the image can be processed at higher resolution.' },
+    ],
+    content: `## Why QR Codes Fail to Scan
+
+QR code scanning fails for a surprisingly small number of reasons. Most issues are fixable in under 60 seconds. Work through this list from the top — the most common fixes come first.
+
+---
+
+## Fix 1: Check Lighting
+
+**Problem:** Poor or uneven lighting is the #1 cause of scanning failure.
+
+**Solution:**
+- Move to a brighter environment or turn on the device torch
+- Avoid direct sunlight hitting the QR code at an angle (creates glare)
+- If scanning a screen, increase the screen brightness to maximum
+- Tilt the code or your phone to eliminate reflections
+
+---
+
+## Fix 2: Adjust Your Distance
+
+**Problem:** Too close or too far reduces detection accuracy.
+
+**Solution:**
+- Hold the phone **15–25 cm (6–10 inches)** from the QR code
+- For large printed codes (banners, posters), stand further back
+- For tiny codes (receipts, packaging), move slightly closer
+- Let autofocus lock before reading — tap the screen once
+
+---
+
+## Fix 3: Clean the Camera Lens
+
+**Problem:** A smudged or dirty lens blurs the QR code pattern.
+
+**Solution:** Wipe the camera lens with a clean microfibre cloth. Even a small smudge can prevent detection.
+
+---
+
+## Fix 4: Enable QR Code Scanning in Settings
+
+**Problem:** QR scanning may be disabled in camera settings.
+
+**iPhone:** Settings → Camera → toggle **Scan QR Codes** on
+
+**Samsung:** Open Camera → tap the Settings gear → enable **Scan QR codes**
+
+**Other Android:** Camera → Settings → look for "Smart scan", "Barcodes", or similar toggle
+
+---
+
+## Fix 5: Check QR Code Contrast
+
+**Problem:** Low contrast between dots and background makes scanning unreliable.
+
+**Solution:**
+- QR codes need high contrast — dark dots on a light background work best
+- Light dots on dark background can work but some scanners struggle
+- Avoid printing on coloured or textured surfaces without sufficient contrast
+- If you designed the QR code: regenerate with black dots on white background and retest
+
+---
+
+## Fix 6: The QR Code Is Too Small
+
+**Problem:** Minimum size for reliable scanning is approximately 2 × 2 cm.
+
+**Solution:**
+- Enlarge the QR code if possible
+- If on printed material, regenerate at a larger size using SVG export (vector, scales infinitely)
+- When scanning small codes, move the phone very close and tap the screen to help autofocus
+
+---
+
+## Fix 7: The QR Code Is Damaged or Distorted
+
+**Problem:** Physical damage, folds, water, or printing errors corrupt the QR pattern.
+
+**What to know:** QR codes have error correction. Standard codes (M-level) tolerate up to 15% damage. Logo QR codes use H-level correction (up to 30%). If damage exceeds this threshold, the code is unreadable.
+
+**Solution:**
+- Regenerate the QR code if you own it
+- For important codes, always use H-level error correction and test before printing
+
+---
+
+## Fix 8: The QR Code Has Too Much Data
+
+**Problem:** QR codes encoding very long strings (1000+ characters) produce dense patterns that are harder to scan.
+
+**Solution:**
+- Use a short URL or link shortener instead of encoding a long URL directly
+- Keep QR content to the minimum needed
+
+---
+
+## Fix 9: Glare from Screens or Lamination
+
+**Problem:** Scanning from a screen (TV, monitor, phone) or laminated print creates glare.
+
+**Solution:**
+- Tilt the QR code display at a different angle
+- Increase or decrease the screen brightness
+- Take a screenshot of the QR code and upload it to [TooStamply's QR reader](/qr-code-reader) instead of scanning live
+
+---
+
+## Fix 10: Update Your Camera App or Phone OS
+
+**Problem:** Older operating systems have less capable QR detection.
+
+**Solution:**
+- iPhone: Settings → General → Software Update
+- Android: Settings → System → System Update
+- QR detection improved significantly from iOS 14 and Android 10 onward
+
+---
+
+## Fix 11: Try a Different Scanning Method
+
+**Problem:** Your camera app's QR detection algorithm may struggle with a specific code.
+
+**Alternatives to try:**
+- **iPhone:** Control Center scanner (Settings → Control Center → add "Code Scanner")
+- **Android:** Google Lens (works on all Android phones with Google Photos)
+- **Any device:** [TooStamply's free online scanner](/qr-scanner) — use your camera or upload an image
+
+---
+
+## Fix 12: The QR Code Was Generated Incorrectly
+
+**Problem:** Some QR generators produce codes with errors, especially for complex data types like WiFi or vCard.
+
+**Solution:**
+- Regenerate the QR code using a reliable generator like [TooStamply](/qr)
+- Test the new code with multiple phones before distributing or printing
+
+---
+
+## Fix 13: Camera Focus Issues
+
+**Problem:** Phone camera cannot focus on the QR code.
+
+**Solution:**
+- Tap the QR code on your screen to force autofocus
+- Hold the phone steady for 1–2 seconds after tapping
+- If the camera is struggling to focus, try portrait mode off or switch to the main camera lens (not wide-angle or telephoto)
+
+---
+
+## Fix 14: Browser Permissions (for Online Scanners)
+
+**Problem:** Online QR scanners can't access the camera.
+
+**Solution:**
+- Look for a camera icon in the browser address bar and tap "Allow"
+- Safari (iPhone): Settings → Safari → Camera → Allow
+- Chrome (Android): Settings → Site Settings → Camera → Allow
+
+---
+
+## Fix 15: Use TooStamply's Online QR Reader
+
+If nothing else works, upload a photo of the QR code to [TooStamply's QR Code Reader](/qr-code-reader):
+
+1. Take a clear photo of the QR code with your phone
+2. Go to [toostamply.com/qr-code-reader](/qr-code-reader) in any browser
+3. Tap **Upload Image** → select the photo
+4. The code is decoded instantly — no app needed
+
+This method is more reliable than live camera scanning for damaged, small, or low-contrast QR codes because the image can be processed at full resolution.
+
+---
+
+## QR Code Not Scanning — Quick Diagnosis
+
+| Symptom | Most Likely Fix |
+|---|---|
+| Camera sees code but nothing happens | Fix 4 — Enable QR scanning in settings |
+| Code was scanning before, now doesn't | Fix 7 — Check for physical damage |
+| Scans some codes but not this one | Fix 12 — Code generated incorrectly |
+| Works on one phone, not another | Fix 11 — Try different scanning method |
+| Scans but opens wrong page | The QR content was encoded incorrectly |
+| Screen QR code won't scan | Fix 9 — Glare; try screenshot + upload |
+
+## Related Guides
+
+- [How to scan QR code on iPhone (2026)](/blog/how-to-scan-qr-code-on-iphone) — step-by-step iPhone guide
+- [How to scan QR code on Android (2026)](/blog/how-to-scan-qr-code-on-android) — Samsung, Pixel, Xiaomi
+- [Free QR code reader online — read from image](/qr-code-reader) — upload any screenshot
+- [Free QR code scanner](/qr-scanner) — camera + image upload
+
+[Try TooStamply's Free QR Scanner →](/qr-scanner)`,
+  },
+
+  {
+    slug: 'static-vs-dynamic-qr-code-complete-guide',
+    title: 'Static vs Dynamic QR Code: Complete Guide (2026) — Which Do You Need?',
+    description: 'Everything you need to know about static vs dynamic QR codes. Differences in cost, privacy, expiry, scan tracking, and when to use each. TooStamply generates free static QR codes that never expire.',
+    category: 'qr',
+    date: '2026-03-29',
+    readTime: '8 min',
+    keywords: ['static vs dynamic qr code', 'dynamic qr code vs static', 'static qr code', 'dynamic qr code', 'qr code types explained', 'do qr codes expire', 'qr code tracking'],
+    faq: [
+      { q: 'Do static QR codes expire?', a: 'No. Static QR codes never expire. The data is encoded directly in the pattern. There is no server, no redirect, and nothing to shut down. They work forever regardless of which tool was used to create them.' },
+      { q: 'Do dynamic QR codes expire?', a: 'Dynamic QR codes depend on a redirect server run by the QR code provider. If you cancel your subscription or the company shuts down, the QR code stops working. This is a significant risk for printed materials.' },
+      { q: 'Can I track scans with a static QR code?', a: 'Not directly. Static QR codes encode data without any tracking. If you need scan tracking, use UTM parameters in your URL (e.g., ?utm_source=qr_flyer) and track in Google Analytics — this is free and doesn\'t require a dynamic QR code subscription.' },
+      { q: 'Can I change the destination of a static QR code?', a: 'No. The destination is encoded in the pattern. To change it, you need to generate a new QR code. This is why static QR codes are not ideal for materials you plan to update frequently after printing.' },
+      { q: 'Are dynamic QR codes better?', a: 'Dynamic QR codes are better only if you specifically need to change the destination after printing, or if you need built-in scan analytics. For most uses — business cards, product packaging, signage — static QR codes are simpler, free, and more reliable long-term.' },
+    ],
+    content: `## Static vs Dynamic QR Code — The Core Difference
+
+The difference comes down to **where the data lives**.
+
+**Static QR code:** The destination URL or data is encoded directly into the QR pattern. When scanned, the phone reads the pattern and goes directly to the destination. No server involved.
+
+**Dynamic QR code:** The QR pattern encodes a short redirect URL (e.g., qr.example.com/abc123). When scanned, the phone follows the redirect URL, which then forwards to the actual destination. A server is always involved.
+
+---
+
+## Side-by-Side Comparison
+
+| Feature | Static QR Code | Dynamic QR Code |
+|---|---|---|
+| **Cost** | Free | $5–$30/month |
+| **Expiry** | Never expires | Expires if subscription cancelled |
+| **Edit after printing** | ❌ No | ✅ Yes |
+| **Scan tracking** | ❌ No (native) | ✅ Yes (built-in) |
+| **Privacy** | ✅ Full — no server | ⚠️ Scans logged on server |
+| **Reliability** | ✅ Works forever | ⚠️ Depends on provider staying online |
+| **Internet required to scan** | ❌ No (for offline content) | ✅ Yes (for the redirect) |
+| **Signup required** | ❌ No | ✅ Always |
+| **QR code size** | Slightly larger | Smaller (short URL) |
+
+---
+
+## When to Use a Static QR Code
+
+Static QR codes are the right choice for most situations:
+
+### Business cards
+The destination (your LinkedIn, portfolio, or vCard) rarely changes. Static QR codes work perfectly here. They never expire, so your business cards remain valid indefinitely.
+
+### Product packaging
+Packaging is printed in large runs and cannot be recalled. A static QR code will never stop working due to a cancelled subscription.
+
+### Restaurant menus and table tents
+If your menu URL is stable, a static QR code is ideal. If you frequently change the menu link, consider a dynamic code — but note the ongoing cost.
+
+### Event flyers
+A static QR code linking to your event page will work reliably without any ongoing subscription.
+
+### WiFi sharing
+WiFi QR codes are inherently static — the credentials are encoded in the pattern. No server is needed.
+
+### vCard / contact sharing
+Contact details are encoded directly. Works without internet.
+
+---
+
+## When a Dynamic QR Code Makes Sense
+
+Dynamic QR codes are worth the cost only in specific scenarios:
+
+### You need to change the URL after printing
+If you print 10,000 flyers and your event venue changes, a dynamic QR code lets you redirect to the new URL without reprinting.
+
+### You need built-in scan analytics
+Dynamic QR platforms show you scan counts by date, location, and device. If you need this data without setting up Google Analytics or UTM parameters, dynamic QR codes provide it natively.
+
+### A/B testing landing pages
+Some dynamic QR platforms support split-testing — different scans go to different pages.
+
+---
+
+## The Hidden Risks of Dynamic QR Codes
+
+### 1. Expiry on cancellation
+Every major QR code provider explicitly states that dynamic QR codes stop working if you cancel or don't renew. For printed materials with a long lifespan, this is a serious risk.
+
+> "QR Code Generator Pro" (Trustpilot 1.5/5) has hundreds of reviews from businesses whose QR codes stopped working when they cancelled — their printed materials became worthless.
+
+### 2. Privacy
+Every scan is logged on the provider's servers. The provider knows who scanned your QR code, from where, and when. For sensitive applications (medical, legal, HR), this is a data privacy concern.
+
+### 3. Dependency
+You are locked into the provider. Switching means generating new QR codes and reprinting all materials.
+
+---
+
+## Free Scan Tracking Without Dynamic QR Codes
+
+You can track static QR code performance for free using UTM parameters:
+
+Instead of encoding: \`https://yoursite.com/pricing\`
+
+Encode: \`https://yoursite.com/pricing?utm_source=qrcode&utm_medium=print&utm_campaign=flyer_march2026\`
+
+In Google Analytics 4, go to Reports → Acquisition → Traffic acquisition — you will see exactly how many people came from your QR code, on which dates.
+
+This approach is free, works with static QR codes, and doesn't require any subscription.
+
+---
+
+## TooStamply: Free Static QR Codes That Never Expire
+
+[TooStamply's QR Code Generator](/qr) creates static QR codes with:
+
+- No subscription, no signup, no watermarks
+- 12 QR types: URL, WiFi, vCard, email, SMS, WhatsApp, location, phone, app store, Bitcoin, calendar, text
+- Custom logo upload, 10 dot styles, 12 frame styles
+- PNG (up to 2048px) and SVG export
+- Built-in scannability checker
+- Batch generation (up to 50 codes)
+
+The QR codes work forever because the data is in the pattern — there is no TooStamply server that needs to be online for your QR code to function.
+
+---
+
+## Summary: Which Should You Choose?
+
+| Your situation | Use this |
+|---|---|
+| Business cards, packaging, signage | Static (free) |
+| WiFi, vCard, contact details | Static (free) |
+| Need to change destination after printing | Dynamic (paid) |
+| Need built-in scan analytics | Dynamic (paid) or static + UTM parameters |
+| Budget: zero | Static (free) |
+
+For 90% of use cases, a free static QR code is the right choice.
+
+## Related Guides
+
+- [Free QR code generator with logo](/blog/free-qr-code-generator-with-logo) — create static QR codes with custom design
+- [Bulk QR code generator](/blog/bulk-qr-code-generator-free) — generate up to 50 static QR codes at once
+- [QR code for business card](/blog/qr-code-for-business-card-free) — vCard QR codes for networking
+- [WiFi QR code generator](/blog/wifi-qr-code-generator-free) — static WiFi QR codes
+
+[Create a Free Static QR Code →](/qr)`,
+  },
+
+  {
+    slug: 'qr-code-generator-with-logo-free-guide',
+    title: 'QR Code Generator with Logo: Free Guide — Custom Design, No Watermark (2026)',
+    description: 'Complete guide to creating QR codes with your logo for free. How to add a logo, best practices, file formats, and common mistakes. TooStamply\'s logo QR generator — no signup, no watermark.',
+    category: 'qr',
+    date: '2026-03-29',
+    readTime: '7 min',
+    keywords: ['qr code generator with logo', 'qr code with logo free', 'qr code logo', 'add logo to qr code free', 'custom qr code with logo', 'branded qr code generator', 'qr code generator with logo free no signup'],
+    faq: [
+      { q: 'Is there a truly free QR code generator with logo?', a: 'Yes — TooStamply. Logo upload is completely free with no watermark, no premium tier, and no signup required. Most other tools lock logo upload behind a $10–60/month subscription.' },
+      { q: 'Does adding a logo break the QR code?', a: 'No, if done correctly. TooStamply automatically uses H-level error correction when you add a logo, which allows up to 30% of the code to be covered while still scanning perfectly. Keep the logo under 35% of the QR area.' },
+      { q: 'What logo file formats are supported?', a: 'PNG, SVG, and JPG are supported, up to 2MB. SVG produces the sharpest result at any size. PNG with a transparent background looks cleanest on non-white QR codes.' },
+      { q: 'Will the QR code with logo work on all phones?', a: 'Yes. QR codes use error correction specifically so that a portion of the pattern can be obscured (by a logo, damage, or dirt) and still scan reliably. Test on both iPhone and Android before printing.' },
+      { q: 'What size should the logo be relative to the QR code?', a: 'Keep the logo at 25–30% of the QR code area for best results. TooStamply handles this automatically when you upload — the logo is scaled to fit within the safe zone.' },
+    ],
+    content: `## Why Most QR Code Generators Charge for Logo Upload
+
+Logo upload is the most commonly paywalled QR feature. Providers charge $10–60/month for it, despite the fact that QR generation — including logo overlay — is entirely client-side JavaScript. No server processing is needed.
+
+TooStamply's QR code generator includes logo upload completely free because there is no technical reason to charge for it.
+
+---
+
+## How to Create a QR Code with Logo — Step by Step
+
+### Step 1: Open the QR Code Generator
+
+Go to [TooStamply's QR Generator](/qr). No account, no email, no download needed.
+
+### Step 2: Choose Your QR Type
+
+Select from 12 types: **Website**, **WiFi**, **vCard**, **Email**, **SMS**, **WhatsApp**, **Location**, **Phone**, **App Store**, **Bitcoin**, **Calendar**, **Text**.
+
+For business cards, use **vCard**. For websites and social profiles, use **Website**.
+
+### Step 3: Enter Your Content
+
+Fill in the data — URL, contact details, WiFi credentials, or whatever you need. The QR preview updates in real time.
+
+### Step 4: Upload Your Logo
+
+Click the **Logo** section → click **Upload Logo** → select your PNG, SVG, or JPG file (up to 2MB).
+
+The logo appears in the centre of the QR code. Error correction automatically switches to H-level.
+
+### Step 5: Customise the Design
+
+- **Dot style** — choose from 6 options (rounded, dots, classy, extra-rounded, etc.)
+- **Colour** — change dot colour, background colour, or enable gradient
+- **Frame** — add a frame with a call-to-action text (12 styles: stamp, ticket, ribbon, badge, etc.)
+- **Shape preset** — 10 presets that combine dot and corner styles for a cohesive look
+
+### Step 6: Check Scannability
+
+The **Scannability Bar** shows how reliably the QR code will scan based on contrast, complexity, and error correction level. Keep it in the green zone.
+
+### Step 7: Download
+
+- **PNG 512px** — social media, presentations, email
+- **PNG 1024px** — standard web use and small print
+- **PNG 2048px** — high-quality print (recommended for business cards)
+- **SVG** — vector format, scales to any size without quality loss (best for print)
+
+---
+
+## Best Practices for QR Codes with Logo
+
+### Logo Size
+Keep the logo at **25–30%** of the total QR code area. Larger logos reduce scanning reliability. TooStamply scales the logo automatically to stay within safe limits.
+
+### Contrast
+The QR dots must have high contrast against the background. Black dots on white are the most reliable. If you use a coloured background, ensure the dot colour has sufficient contrast.
+
+### Background
+A white or light background behind the logo helps the phone's camera focus. Avoid transparent or dark backgrounds on the logo itself.
+
+### Test Before Printing
+Always test your QR code with multiple phones (at least one iPhone and one Android) before sending to print. Scan from the expected viewing distance.
+
+### File Format
+Use **SVG** for print — it scales infinitely without pixelation. Use **PNG 2048px** if SVG is not an option.
+
+---
+
+## Which Brands Use QR Codes with Logo?
+
+Branded QR codes (with logo in the centre) are used by:
+
+- **Retail brands** — on product packaging, linking to product info or warranty registration
+- **Restaurants** — WiFi QR codes with the restaurant logo
+- **Event organisers** — ticket and venue QR codes
+- **Business professionals** — vCard QR codes on business cards
+- **Real estate agents** — property listing QR codes on signage
+
+A branded QR code with your logo builds trust — people are more likely to scan a QR code that shows a recognisable brand.
+
+---
+
+## Common Mistakes to Avoid
+
+### Mistake 1: Logo too large
+If the logo covers more than 30% of the QR code, some scanners will fail. Keep the logo at 25–30% maximum.
+
+### Mistake 2: Low contrast
+White dots on a pale yellow background look subtle but often fail to scan. Always test.
+
+### Mistake 3: No testing before print
+A QR code that scans on your phone may not scan on all phones. Always test on both iPhone and Android before committing to a print run.
+
+### Mistake 4: Downloading at too low a resolution
+For business cards: use 2048px PNG or SVG. For digital only: 1024px is fine.
+
+### Mistake 5: Using a paid tool unnecessarily
+Logo QR codes are free with TooStamply. You do not need to pay $10–60/month for this feature.
+
+---
+
+## Competitor Comparison: Logo QR Code Pricing
+
+| Tool | Logo QR | Price |
+|---|---|---|
+| **TooStamply** | ✅ Free | $0 |
+| QR Code Generator Pro | ❌ Paid | $9–$25/month |
+| QRCode Monkey | ✅ Free | $0 (but watermark on download) |
+| Beaconstac | ❌ Paid | $15/month |
+| Flowcode | ❌ Paid | $10/month |
+| Canva | ✅ Free | Free tier available |
+
+TooStamply: no watermark, no signup, no premium tier, no expiry.
+
+---
+
+## Related Guides
+
+- [Free QR code generator with logo — detailed tool guide](/blog/free-qr-code-generator-with-logo)
+- [QR code design ideas: shapes, colours, frames](/blog/qr-code-design-ideas-shapes-colors)
+- [vCard QR code for business cards](/blog/vcard-qr-code-generator-free)
+- [Bulk QR code generator — 50 codes at once](/blog/bulk-qr-code-generator-free)
+- [Static vs dynamic QR codes — which do you need?](/blog/static-vs-dynamic-qr-code-complete-guide)
+
+[Create a Free Logo QR Code Now →](/qr)`,
+  },
+
+  {
+    slug: 'best-free-qr-code-generator-2026',
+    title: 'Best Free QR Code Generator 2026 — No Signup, No Watermark (Ranked)',
+    description: 'Ranked comparison of the best free QR code generators in 2026. Tested for features, limitations, and hidden costs. TooStamply ranked #1 for genuinely free, privacy-focused generation.',
+    category: 'qr',
+    date: '2026-03-29',
+    readTime: '9 min',
+    keywords: ['best free qr code generator', 'best qr code generator 2026', 'free qr code generator no signup', 'qr code generator comparison', 'qr code generator no watermark', 'free qr code maker 2026'],
+    faq: [
+      { q: 'Which QR code generator is truly free?', a: 'TooStamply is genuinely free — no signup, no watermark, no premium tier, and no artificial limits. Logo upload, custom colours, SVG export, and batch generation are all free. Most competitors only offer a limited free tier.' },
+      { q: 'Do free QR code generators add watermarks?', a: 'Most do on downloads, or on exported PNG/SVG files. TooStamply does not add any watermark to any download. The QR code you download is completely clean.' },
+      { q: 'Do I need to create an account to generate QR codes?', a: 'On TooStamply, no. Most other QR generators require an email address or account even for basic generation. TooStamply requires zero signup for all features.' },
+      { q: 'Are free QR codes lower quality than paid ones?', a: 'No. QR code quality is determined by the generation algorithm, not the price. Static QR codes work identically whether generated by a free or paid tool. The only real advantages of paid tools are dynamic QR codes (editable after print) and built-in analytics.' },
+      { q: 'Which QR generator is best for business cards?', a: 'TooStamply is ideal for business cards — vCard QR with custom logo and colours, SVG export for print quality, and no watermark. It\'s also free.' },
+    ],
+    content: `## How We Ranked These QR Code Generators
+
+We tested each tool against the same criteria:
+- Is it genuinely free (no credit card, no subscription)?
+- Does it add watermarks to downloads?
+- Is signup required?
+- Are logo upload and SVG export free?
+- Is data processed client-side (privacy)?
+- Do generated QR codes expire?
+
+---
+
+## #1 — TooStamply (Best Overall Free QR Generator)
+
+**Website:** toostamply.com/qr
+
+### What's genuinely free:
+- ✅ All 12 QR types (URL, WiFi, vCard, email, SMS, WhatsApp, location, phone, app store, Bitcoin, calendar, text)
+- ✅ Logo upload (PNG, SVG, JPG — no watermark)
+- ✅ Custom dot colours, background colours, gradients
+- ✅ 10 dot style presets + 6 individual dot shapes
+- ✅ 12 frame styles with custom CTA text
+- ✅ SVG export (vector, infinite resolution)
+- ✅ PNG export up to 2048px
+- ✅ Batch generation (50 QR codes at once, ZIP download)
+- ✅ Real-time scannability checker
+- ✅ No signup, no email, no account
+- ✅ No watermarks on any download
+- ✅ 100% client-side — no data sent to server
+
+### Limitations:
+- ❌ No dynamic QR codes (no redirect-based codes)
+- ❌ No built-in scan analytics
+
+**Best for:** Business cards, marketing, packaging, product labels, restaurant menus, events — any use case where a static code is appropriate.
+
+**Trustpilot / Reviews:** N/A (new tool, no reviews yet — but no hidden limits to discover)
+
+---
+
+## #2 — QR Code Monkey
+
+**Free tier includes:** Basic QR generation, some colour customisation, logo upload (with watermark on free tier), PNG download.
+
+**Limitations:** Watermark on free downloads. SVG export requires a paid account. No signup needed for basic use.
+
+**Hidden costs:** Logo QR without watermark: paid plan required.
+
+---
+
+## #3 — Canva QR Code Generator
+
+**Free tier includes:** Basic QR generation within Canva designs. Simple colour options.
+
+**Limitations:** Designed for Canva users. Less customisation than dedicated QR tools. Logo upload requires Canva Pro. Not usable as a standalone tool easily.
+
+**Hidden costs:** Logo QR, advanced customisation: Canva Pro ($15/month).
+
+---
+
+## #4 — QR Code Generator Pro (goqr.me)
+
+**Free tier includes:** Basic QR generation, colour options.
+
+**Limitations:** Signup required for most features. Logo upload is paywalled. Trustpilot rating: **1.5/5** — multiple reviews cite "hostage code" practices where QR codes stop working after cancellation of their dynamic QR service.
+
+**Warning:** Dynamic QR codes generated here expire if you cancel. Multiple small businesses have reported printed materials becoming useless after subscription cancellation.
+
+---
+
+## #5 — Beaconstac
+
+**Free tier includes:** Very limited — mainly a trial.
+
+**Limitations:** Heavy focus on dynamic QR codes and enterprise. Signup required. Free tier is essentially a 14-day trial.
+
+**Pricing:** From $15/month.
+
+**Best for:** Enterprises needing scan analytics and dynamic redirect management.
+
+---
+
+## #6 — QR Tiger
+
+**Free tier includes:** 3 free dynamic QR codes, basic static QR generation.
+
+**Limitations:** Dynamic QR codes expire if not upgraded. Signup required. Logo upload paywalled.
+
+**Pricing:** From $7/month.
+
+---
+
+## The Real Cost of "Free" QR Generators
+
+Most QR generators advertise a free tier but:
+
+| Hidden cost | Common providers |
+|---|---|
+| Watermark on downloads | QR Monkey (free tier), many others |
+| Signup required | QR Tiger, Beaconstac, QR Code Generator Pro |
+| Dynamic codes expire | QR Code Generator Pro, QR Tiger, most dynamic QR providers |
+| Logo upload paywalled | Most providers |
+| SVG export paywalled | Most providers |
+| Scan limits | Some providers cap free tier scans |
+| Data stored on server | All dynamic QR providers |
+
+---
+
+## Feature Comparison Table
+
+| Feature | TooStamply | QR Monkey | Canva | QR Code Gen Pro |
+|---|---|---|---|---|
+| Signup required | ❌ No | ❌ No | ✅ Yes | ✅ Yes |
+| Logo upload | ✅ Free | ⚠️ Watermark | ⚠️ Pro only | ❌ Paid |
+| SVG export | ✅ Free | ❌ Paid | ⚠️ Limited | ❌ Paid |
+| Watermark | ❌ None | ⚠️ Free tier | ❌ None | ⚠️ Some |
+| Batch generation | ✅ 50 QR free | ❌ No | ❌ No | ❌ Paid |
+| Expiry | ❌ Never | ❌ Never (static) | ❌ Never | ⚠️ Dynamic expire |
+| Privacy (client-side) | ✅ Yes | ❌ Server-side | ❌ Server-side | ❌ Server-side |
+| Price | $0 | $0 / Paid | $0 / $15 mo | $9–25/month |
+
+---
+
+## Recommendation by Use Case
+
+| Use Case | Recommended Tool |
+|---|---|
+| Business cards | TooStamply (vCard + logo + SVG, free) |
+| Restaurant menus | TooStamply (WiFi + URL, no expiry) |
+| Product packaging | TooStamply (static, never expires) |
+| Bulk QR for events | TooStamply (batch 50 at once, free) |
+| Dynamic QR with analytics | Beaconstac or QR Tiger (paid) |
+| Canva design integration | Canva (free basic) |
+
+---
+
+## Why TooStamply Ranks #1
+
+1. **Genuinely free** — no watermarks, no signup, no premium tier, no artificial limits
+2. **Privacy-first** — all processing is client-side; your URLs and data are never sent to a server
+3. **No expiry** — static QR codes work forever with no subscription required
+4. **Full feature set** — logo, SVG, batch, 12 QR types, 12 frames, all free
+5. **No "hostage code" risk** — there is no subscription to cancel, so codes never expire
+
+## Related Guides
+
+- [Free QR code generator with logo — guide](/blog/free-qr-code-generator-with-logo)
+- [Static vs dynamic QR codes — complete guide](/blog/static-vs-dynamic-qr-code-complete-guide)
+- [QR code for business cards — free](/blog/qr-code-for-business-card-free)
+- [Bulk QR code generator free](/blog/bulk-qr-code-generator-free)
+
+[Try TooStamply Free — No Signup Needed →](/qr)`,
+  },
+
+  {
+    slug: 'free-invoice-generator-for-freelancers-2026',
+    title: 'Free Invoice Generator for Freelancers 2026 — No Signup, Instant PDF',
+    description: 'The best free invoice generator for freelancers in 2026. Create professional PDF invoices in 60 seconds — no account, no watermark, multi-currency. Includes invoice templates and best practices.',
+    category: 'invoice',
+    date: '2026-03-29',
+    readTime: '8 min',
+    keywords: ['free invoice generator for freelancers', 'freelance invoice generator', 'invoice generator freelancers 2026', 'free invoice maker freelancer', 'invoice template freelancer free', 'create invoice free freelancer'],
+    faq: [
+      { q: 'What should a freelancer invoice include?', a: 'A professional freelance invoice should include: your business name and contact details, client name and address, unique invoice number, invoice date, payment due date, itemised list of services with rates, subtotal, tax (if applicable), total amount, and payment instructions (bank details, PayPal, etc.).' },
+      { q: 'How do I create a freelance invoice for free?', a: 'Go to TooStamply\'s free invoice generator at /invoice. Fill in your details and your client\'s details, add your services as line items, select your currency, and download as PDF. No account required.' },
+      { q: 'Do I need invoicing software as a freelancer?', a: 'For simple invoicing needs, free tools like TooStamply are sufficient. Paid software (FreshBooks, QuickBooks, Wave) adds value if you need accounting integration, recurring invoices, or client management. Most freelancers starting out don\'t need these features.' },
+      { q: 'How do I invoice clients in different currencies?', a: 'TooStamply\'s invoice generator supports multiple currencies. Select the currency from the dropdown when creating your invoice. Specify the currency clearly on the invoice to avoid confusion.' },
+      { q: 'Should I charge VAT/tax as a freelancer?', a: 'This depends on your country and earnings threshold. In the UK, you must register for VAT if your taxable turnover exceeds £90,000. In the US, whether you charge sales tax depends on your state and the type of service. Consult a local accountant for your specific situation.' },
+    ],
+    content: `## Why Freelancers Need a Good Invoice Generator
+
+Getting paid on time is one of the biggest challenges for freelancers. A professional invoice:
+
+- **Sets clear payment expectations** — due date, payment methods, penalty terms
+- **Establishes professionalism** — clients pay faster when the invoice looks credible
+- **Creates a paper trail** — important for tax, disputes, and financial records
+- **Saves time** — a good generator lets you create invoices in under a minute
+
+The wrong tool costs money (subscription fees), adds friction (mandatory signup), or compromises your brand (watermarks).
+
+---
+
+## What to Look for in a Free Freelance Invoice Generator
+
+| Feature | Why It Matters |
+|---|---|
+| No signup | Start immediately, no email verification |
+| No watermark | Professional appearance for client-facing documents |
+| PDF export | Universal format clients can open anywhere |
+| Logo upload | Brand your invoices |
+| Line item flexibility | Hourly, project, retainer — all billing types |
+| Multi-currency | International clients |
+| Tax calculation | Automatic tax line items |
+| Invoice numbering | Sequential numbering for your records |
+| Due date field | Critical for setting payment expectations |
+
+---
+
+## TooStamply Invoice Generator — Free for Freelancers
+
+[TooStamply's invoice generator](/invoice) was built for exactly this use case:
+
+### Features (all free):
+- **12 professional templates** — minimal to corporate
+- **Unlimited line items** — hourly rates, project fees, expenses
+- **Multi-currency** — USD, EUR, GBP, AUD, CAD, JPY, and more
+- **Tax calculation** — add one or multiple tax lines
+- **Logo upload** — your brand on every invoice
+- **Instant PDF download** — generated in your browser, no server wait
+- **No signup, no account** — start immediately
+- **No watermark** — fully professional output
+- **Auto-save** — your details persist in browser storage for next time
+
+---
+
+## How to Create a Freelance Invoice — Step by Step
+
+### Step 1: Fill in your business details
+Enter your name or business name, address, email, and phone. This section saves in your browser — you only fill it in once.
+
+### Step 2: Fill in client details
+Enter the client's name, company, and address. For international clients, include the country.
+
+### Step 3: Set the invoice number and dates
+- **Invoice number:** Use a sequential system (INV-001, INV-002...) or include the date (2026-001)
+- **Invoice date:** Today's date
+- **Due date:** Typically 14 or 30 days after the invoice date
+
+### Step 4: Add line items
+For each service:
+- **Description:** Be specific ("Website redesign — homepage and about page" rather than "Design work")
+- **Quantity:** Hours worked, or 1 for a fixed project fee
+- **Rate:** Hourly rate or project price
+- **Amount:** Calculated automatically
+
+### Step 5: Add tax
+If you charge VAT, GST, or sales tax, add a tax line. Enter the percentage — the tool calculates the amount.
+
+### Step 6: Add payment instructions
+Use the notes field to add:
+- Bank transfer details (account name, sort code, account number, IBAN/SWIFT for international)
+- PayPal email address
+- Wise or Revolut details
+- Payment terms ("Late payments incur 2% monthly interest")
+
+### Step 7: Download PDF
+Click Download → your invoice is generated instantly as a PDF. Save a copy for your records.
+
+---
+
+## Freelance Invoice Best Practices
+
+### 1. Invoice immediately upon completion
+The longer you wait to invoice, the longer you wait to get paid. Invoice the same day you complete the work or hit a milestone.
+
+### 2. Use specific due dates, not "Net 30"
+"Due: 15 April 2026" gets paid faster than "Net 30". Specific dates create urgency.
+
+### 3. Follow up before the due date
+Send a polite reminder 3–5 days before the due date. Most late payments are simply forgotten, not intentional.
+
+### 4. Include a late payment policy
+Add to your notes: "Invoices unpaid after 30 days incur a 2% monthly late fee." This alone speeds up payment significantly.
+
+### 5. Number every invoice sequentially
+Sequential numbering (INV-001, INV-002...) makes it easy to reference invoices in communications and track outstanding payments.
+
+### 6. Keep copies of everything
+Download every invoice PDF and save it. Maintain a simple spreadsheet tracking invoice number, client, amount, date issued, and date paid.
+
+---
+
+## Free vs Paid Invoicing Tools for Freelancers
+
+| Tool | Cost | Signup | Watermark | Best For |
+|---|---|---|---|---|
+| **TooStamply** | Free | ❌ No | ❌ None | Quick invoicing, small volume |
+| Wave | Free | ✅ Yes | ❌ None | Accounting + invoicing |
+| FreshBooks | $19–55/mo | ✅ Yes | ❌ None | High-volume, time tracking |
+| QuickBooks | $35–85/mo | ✅ Yes | ❌ None | Full accounting |
+| PayPal Invoicing | Free | ✅ Yes | ❌ None | PayPal payment collection |
+| Canva | Free / $15mo | ✅ Yes | ❌ None | Design-first invoices |
+
+**When to use TooStamply:** You need professional invoices quickly, without creating accounts or paying subscriptions. Ideal for freelancers with up to 20–30 invoices per month.
+
+**When to upgrade:** If you need recurring invoices, time tracking, client portals, or accounting integration.
+
+---
+
+## Invoice Templates for Different Freelance Industries
+
+### Design and Creative
+- Line items: Concept design, revisions (x rounds), final deliverables
+- Recommended template: Minimal or Creative
+- Note: Specify file formats included in the deliverable
+
+### Development
+- Line items: Development hours (hourly), project milestones (fixed), hosting setup (one-time)
+- Recommended template: Modern or Corporate
+- Note: Include GitHub repo link or delivery method
+
+### Writing and Content
+- Line items: Articles (per piece or per word), SEO optimisation, editing rounds
+- Recommended template: Minimal or Professional
+- Note: Specify word count and revision policy
+
+### Consulting
+- Line items: Consultation sessions (hourly), reports, strategy documents
+- Recommended template: Executive or Corporate
+
+---
+
+## Related Guides
+
+- [Free invoice generator — no signup](/blog/free-invoice-generator-no-signup) — get started immediately
+- [Invoice template for small business](/blog/invoice-template-generator-small-business) — industry-specific templates
+- [Best invoice generator for freelancers](/blog/best-invoice-generator-for-freelancers) — full comparison
+- [Freelancer invoice guide](/invoice/guide-freelancer) — complete invoicing guide
+
+[Open Free Invoice Generator →](/invoice)`,
+  },
+
+  {
+    slug: 'color-palette-generator-extract-colors-from-image',
+    title: 'Color Palette Generator: Extract Colors from Any Image Free (2026)',
+    description: 'How to extract a color palette from any image — photos, logos, artwork, screenshots. Free online tool, export to Tailwind CSS, SCSS, and CSS variables. No signup, instant results.',
+    category: 'palette',
+    date: '2026-03-29',
+    readTime: '7 min',
+    keywords: ['color palette generator from image', 'extract colors from image', 'color palette generator', 'image color extractor', 'color palette from photo', 'color scheme generator from image free'],
+    faq: [
+      { q: 'How do I extract a color palette from an image?', a: 'Go to TooStamply\'s Color Palette Generator at /palette. Click "Upload Image" and select any photo, logo, screenshot, or artwork. The tool analyses the image and extracts the dominant colors instantly. No signup required.' },
+      { q: 'How many colors can I extract from an image?', a: 'TooStamply extracts up to 12 dominant colors from any image. You can copy each color in HEX, RGB, HSL, or OKLCH format, and export the full palette to Tailwind CSS, SCSS, CSS variables, Bootstrap, or JSON.' },
+      { q: 'What image formats are supported for color extraction?', a: 'JPG, PNG, SVG, and WebP are supported. The tool analyses the actual pixel data, so any photo or illustration works. Screenshots, brand logos, and product photos all work well.' },
+      { q: 'Can I use extracted colors in Tailwind CSS?', a: 'Yes. TooStamply generates full Tailwind CSS config output with shade scales (50, 100, 200... 950) for each extracted color. It also supports Tailwind v4 @theme syntax.' },
+      { q: 'Does the color extraction tool work for brand color matching?', a: 'Yes. Upload a brand logo or brand image, and the tool extracts the exact colors. You can then use these HEX values to match colors in your design tools (Figma, Canva, Illustrator) or CSS.' },
+    ],
+    content: `## Why Extract Colors from Images?
+
+Whether you're building a website, designing a brand identity, or creating marketing materials, extracting colors from images solves common design problems:
+
+- **Brand consistency** — match your website colors exactly to your logo
+- **Palette inspiration** — use a photo as a starting point for a color scheme
+- **Client work** — extract colors from a client's existing materials
+- **Design systems** — build a full color scale from a single brand color
+- **Art direction** — pull palette colors from film stills, photographs, or artwork
+
+---
+
+## How the Color Extraction Algorithm Works
+
+TooStamply uses a **k-means clustering** algorithm to extract colors:
+
+1. The image is downscaled for performance
+2. Pixels are grouped into clusters based on color similarity
+3. The centroid (average) of each cluster becomes an extracted color
+4. Colors are ranked by the percentage of image they represent (dominant colors first)
+5. Similar colors are merged to avoid near-duplicate shades
+
+This produces a coherent palette that represents the image's actual color composition — not just the most common pixels.
+
+---
+
+## Step-by-Step: Extract Colors from Any Image
+
+### Step 1: Open the Color Palette Generator
+
+Go to [TooStamply's Color Palette Generator](/palette). No account needed.
+
+### Step 2: Upload Your Image
+
+Click **Upload Image** (or drag and drop). Supported formats: JPG, PNG, SVG, WebP. Up to around 10MB.
+
+Good source images for palette extraction:
+- Brand logos
+- Product photos
+- Artwork, illustrations, or paintings
+- Photographs with a mood you want to capture
+- Screenshots from websites or apps
+- Film stills or animation frames
+
+### Step 3: Review Extracted Colors
+
+The tool displays up to 12 extracted colors, ranked by dominance. Each color shows:
+- Color swatch
+- HEX code (#3B82F6)
+- RGB values (59, 130, 246)
+- HSL values (217°, 91%, 60%)
+
+Click any color to copy its HEX code instantly.
+
+### Step 4: Generate Shade Scales
+
+For each extracted color, you can generate a full shade scale (50, 100, 200, 300... 950) using perceptual color interpolation (OKLCH). This is useful for design systems and Tailwind CSS.
+
+### Step 5: Check Contrast
+
+The **WCAG contrast checker** shows accessibility ratings for each color against white and black backgrounds. Essential for ensuring text colors meet AA (4.5:1) and AAA (7:1) contrast requirements.
+
+### Step 6: Export
+
+Choose your export format:
+
+| Format | Use Case |
+|---|---|
+| **HEX** | Figma, Sketch, general design |
+| **CSS Variables** | Web development |
+| **Tailwind CSS config** | Tailwind v3 projects |
+| **Tailwind v4 @theme** | Tailwind v4 projects |
+| **SCSS variables** | Sass/SCSS projects |
+| **Bootstrap variables** | Bootstrap projects |
+| **JSON** | APIs, custom tooling |
+
+---
+
+## Best Image Types for Color Extraction
+
+### Brand Logos
+Upload your logo (PNG with transparent background works well). The tool extracts your primary, secondary, and accent brand colors. Use these HEX values to maintain perfect brand consistency across all materials.
+
+### Photography
+Landscape photos produce earthy palettes. Product photos give you accurate color representations. Fashion photos extract clothing and accessory colors.
+
+### Artwork and Illustration
+Extract palettes from painting references, illustration styles, or mood boards. Great for developing cohesive color stories.
+
+### Competitor Websites
+Take a screenshot of a competitor's key page and extract their color palette. Useful for competitive analysis and differentiation.
+
+---
+
+## From Extracted Colors to a Full Design System
+
+A common workflow:
+
+1. **Extract 3–5 key colors** from your brand image
+2. **Identify primary, secondary, and accent** colors from the extraction
+3. **Generate shade scales** for each (50 to 950)
+4. **Check WCAG contrast** on all shades used for text
+5. **Export to Tailwind CSS config** or CSS variables
+6. **Apply throughout your project** with consistent naming
+
+Example Tailwind config from a blue extracted color:
+
+\`\`\`js
+module.exports = {
+  theme: {
+    extend: {
+      colors: {
+        brand: {
+          50: '#eff6ff',
+          100: '#dbeafe',
+          200: '#bfdbfe',
+          300: '#93c5fd',
+          400: '#60a5fa',
+          500: '#3b82f6',  // extracted color
+          600: '#2563eb',
+          700: '#1d4ed8',
+          800: '#1e40af',
+          900: '#1e3a8a',
+          950: '#172554',
+        }
+      }
+    }
+  }
+}
+\`\`\`
+
+---
+
+## Color Theory: Understanding Your Extracted Palette
+
+When you extract colors from an image, you'll typically find:
+
+- **Dominant colors** — the most prevalent (backgrounds, large areas)
+- **Secondary colors** — supporting colors (objects, elements)
+- **Accent colors** — small but distinctive (highlights, details)
+
+For a web color system, use:
+- **Primary** = your main brand color (usually a medium shade)
+- **Secondary** = a complementary color from the palette
+- **Neutral** = greys derived from your primary (with a slight hue tint)
+- **Accent** = a high-contrast, energetic color for CTAs and highlights
+
+---
+
+## Color Palette Tools Comparison
+
+| Tool | Extract from Image | Tailwind Export | Shade Generation | Contrast Check | Free |
+|---|---|---|---|---|---|
+| **TooStamply** | ✅ | ✅ v3 + v4 | ✅ OKLCH | ✅ WCAG | ✅ |
+| Coolors | ❌ Generate only | ❌ | ⚠️ Limited | ❌ | ✅ |
+| Adobe Color | ✅ | ❌ | ❌ | ❌ | ✅ |
+| Colormind | ✅ | ❌ | ❌ | ❌ | ✅ |
+| Canva Color Palette | ✅ | ❌ | ❌ | ❌ | ✅ |
+| Huemint | ❌ | ❌ | ❌ | ❌ | ✅ |
+
+TooStamply is the only free tool combining image extraction + Tailwind v4 export + OKLCH shade generation + WCAG contrast checking in one place.
+
+---
+
+## Related Guides
+
+- [How to extract a color palette from any image](/blog/color-palette-generator-from-image-free) — detailed tool walkthrough
+- [Tailwind CSS color palette generator](/blog/tailwind-css-color-palette-generator) — Tailwind-specific guide
+- [Best color palette tools for designers](/blog/best-color-palette-tools-for-designers) — comparison
+- [Extract colors from image — formats and export](/blog/extract-colors-from-image-free-tool)
+
+[Open Free Color Palette Generator →](/palette)`,
+  },
+
+  {
+    slug: 'best-free-email-signature-generator-2026',
+    title: 'Best Free Email Signature Generator 2026 — No Signup, Works with Gmail & Outlook',
+    description: 'Ranked list of the best free email signature generators in 2026. Tested for features, limitations, and compatibility with Gmail, Outlook, and Apple Mail. TooStamply ranked #1.',
+    category: 'signature',
+    date: '2026-03-29',
+    readTime: '7 min',
+    keywords: ['best free email signature generator', 'email signature generator 2026', 'free email signature maker', 'best email signature tool', 'email signature generator no signup', 'gmail signature generator free'],
+    faq: [
+      { q: 'Which is the best free email signature generator?', a: 'TooStamply ranks #1 for genuinely free email signature generation — no signup, no watermark, 6 professional templates, and direct HTML copy for Gmail, Outlook, and Apple Mail. Most competitors require account creation or add watermarks to free signatures.' },
+      { q: 'Do free email signature generators work with Gmail?', a: 'Yes. TooStamply generates clean HTML that you paste directly into Gmail Settings → See all settings → General → Signature. The guide at /how-to-add-to-gmail shows the exact steps.' },
+      { q: 'Do I need an account to create a free email signature?', a: 'Not with TooStamply. Open the tool, fill in your details, copy the HTML, and paste into your email client. No email address, password, or account of any kind required.' },
+      { q: 'What should a professional email signature include?', a: 'A good email signature includes: your full name, job title, company name, phone number, email address (optional — recipients already have it), website URL, and 2–3 social media icons. Keep it concise — under 6 lines works best.' },
+      { q: 'Why does my email signature look different in Outlook?', a: 'Outlook renders HTML differently from Gmail and Apple Mail. TooStamply\'s HTML is tested for Outlook compatibility. If formatting breaks, use the Outlook-specific guide at /how-to-add-to-outlook.' },
+    ],
+    content: `## What Makes a Great Email Signature Generator?
+
+We evaluated email signature tools on:
+- Is it genuinely free (no credit card, no subscription)?
+- Does it require signup?
+- Does it add a watermark or "Made with [Tool]" line?
+- Does the generated HTML work in Gmail, Outlook, and Apple Mail?
+- How many templates are available?
+- Can you add a photo, logo, and social icons?
+- Is it easy to use without design knowledge?
+
+---
+
+## #1 — TooStamply (Best Free Email Signature Generator)
+
+**Website:** toostamply.com/signatures
+
+### Why it ranks #1:
+- ✅ **6 professional templates** — Modern, Minimal, Executive, Bold, Creative, Compact
+- ✅ **No signup required** — open, fill, copy, done
+- ✅ **No watermark** — the signature is completely clean
+- ✅ **Photo upload** — professional headshot support
+- ✅ **Logo upload** — company branding
+- ✅ **Social media icons** — LinkedIn, Twitter/X, GitHub, Instagram, YouTube, and more
+- ✅ **Custom colours** — match your brand
+- ✅ **One-click HTML copy** — paste directly into Gmail or Outlook
+- ✅ **Step-by-step guides** — Gmail, Outlook, Apple Mail instructions included
+- ✅ **100% client-side** — your data never leaves your browser
+
+### Templates available:
+1. **Modern** — clean layout, subtle divider line, icon row
+2. **Minimal** — text-only, fast-loading, high deliverability
+3. **Executive** — bold name, title in accent colour, company logo prominent
+4. **Bold** — high-contrast, strong visual hierarchy
+5. **Creative** — coloured header bar, suitable for designers and agencies
+6. **Compact** — single-line format, ideal for mobile replies
+
+### How to use:
+1. Go to [TooStamply Email Signature Generator](/signatures)
+2. Fill in your name, title, company, phone, website
+3. Upload photo or logo
+4. Add social icons
+5. Choose your template
+6. Click "Copy HTML" → paste into Gmail/Outlook
+
+[Step-by-step Gmail guide →](/how-to-add-to-gmail)
+[Step-by-step Outlook guide →](/how-to-add-to-outlook)
+
+---
+
+## #2 — HubSpot Email Signature Generator
+
+**Cost:** Free
+**Signup required:** ✅ Yes (email required, leads to HubSpot CRM upsell)
+
+**Pros:** Clean templates, good Outlook compatibility.
+
+**Cons:** Requires email signup. Data is used for HubSpot marketing. Limited template customisation in free tier. The goal is lead generation for HubSpot's CRM product.
+
+---
+
+## #3 — MySignature.io
+
+**Cost:** Free tier + paid plans ($4–$12/month)
+
+**Signup required:** ✅ Yes
+
+**Pros:** More templates than most free tools. Analytics (paid tier).
+
+**Cons:** Free tier adds a small promotional footer ("Powered by MySignature"). Full features require subscription.
+
+---
+
+## #4 — Wisestamp
+
+**Cost:** Free tier + Pro ($6/month)
+
+**Signup required:** ✅ Yes
+
+**Pros:** Many templates, app integrations, social feed widgets.
+
+**Cons:** Free tier is very limited. Most useful features require Pro. "Powered by WiseStamp" watermark on free tier.
+
+---
+
+## #5 — Newoldstamp
+
+**Cost:** From $8/month
+
+**Signup required:** ✅ Yes
+
+**Pros:** Team management, signature analytics, good Outlook support.
+
+**Cons:** No meaningful free tier. Designed for enterprise teams.
+
+---
+
+## Feature Comparison
+
+| Feature | TooStamply | HubSpot | MySignature | Wisestamp |
+|---|---|---|---|---|
+| Signup required | ❌ No | ✅ Yes | ✅ Yes | ✅ Yes |
+| Watermark / promo | ❌ None | ❌ None | ⚠️ Free tier | ⚠️ Free tier |
+| Templates (free) | 6 | 3 | 5 | 2 |
+| Photo upload | ✅ | ✅ | ✅ | ✅ |
+| Logo upload | ✅ | ✅ | ✅ | ⚠️ Paid |
+| Social icons | ✅ 10+ | ✅ 5 | ✅ | ⚠️ Limited |
+| Custom colours | ✅ | ⚠️ Limited | ⚠️ Limited | ⚠️ Paid |
+| Gmail compatible | ✅ | ✅ | ✅ | ✅ |
+| Outlook compatible | ✅ | ✅ | ✅ | ✅ |
+| Price | $0 | $0 | $0 / $4+ mo | $0 / $6+ mo |
+
+---
+
+## What a Professional Email Signature Should Include
+
+### Essential elements:
+1. **Full name** — first and last name
+2. **Job title** — specific (not just "Manager")
+3. **Company name** — with link to website
+4. **Phone number** — direct line preferred
+5. **Website** — your company or portfolio URL
+
+### Optional but valuable:
+- Professional photo (increases trust and response rates)
+- Company logo
+- 2–3 social media icons (LinkedIn most important for B2B)
+- Pronouns (increasingly standard in professional communications)
+- Booking link (Calendly, Cal.com) — reduces back-and-forth
+
+### Avoid:
+- Email address (recipients already have it)
+- More than 3 social icons (clutters the signature)
+- Animated GIFs or large images (deliverability risk)
+- Long inspirational quotes
+- Legal disclaimers longer than 2 lines
+
+---
+
+## Email Signature Best Practices (2026)
+
+### 1. Keep it under 6 lines
+Long signatures are ignored. Short signatures get read.
+
+### 2. Use a professional photo
+Signatures with photos get 10–20% higher response rates in cold outreach. Use a plain background, professional attire.
+
+### 3. Test on mobile
+Over 60% of emails are read on mobile. Check that your signature looks good on a small screen.
+
+### 4. Match your brand
+Use your exact brand colours (HEX codes). Consistency builds recognition.
+
+### 5. Link your LinkedIn
+For B2B professionals, LinkedIn is the most valuable social link. Include it as a clickable icon, not a long URL.
+
+---
+
+## How to Add an Email Signature in Gmail (Quick Steps)
+
+1. Go to **Gmail → Settings (gear icon) → See all settings**
+2. Click the **General** tab
+3. Scroll to **Signature** → click **Create new**
+4. Name your signature, paste your HTML in the signature editor
+5. Set as default for **New emails** and **Reply/forward**
+6. Scroll to bottom → **Save Changes**
+
+[Full Gmail signature guide with screenshots →](/how-to-add-to-gmail)
+
+---
+
+## How to Add an Email Signature in Outlook (Quick Steps)
+
+1. Open **Outlook → File → Options → Mail → Signatures**
+2. Click **New** → name your signature
+3. Paste HTML in the editor (use the HTML view if needed)
+4. Set as default for new messages and replies
+5. Click **OK**
+
+[Full Outlook signature guide →](/how-to-add-to-outlook)
+
+---
+
+## Related Guides
+
+- [Free email signature generator for Gmail & Outlook](/blog/free-email-signature-generator-gmail-outlook)
+- [Professional email signature examples](/blog/professional-email-signature-examples)
+- [Email signature design best practices](/blog/email-signature-design-best-practices)
+- [HTML email signature template free](/blog/html-email-signature-template-free)
+
+[Create Your Free Email Signature →](/signatures)`,
+  },
+
+  {
+    slug: 'css-gradient-generator-complete-guide',
+    title: 'CSS Gradient Generator: Complete Guide (2026) — Linear, Radial, Mesh & Tailwind',
+    description: 'Complete guide to creating CSS gradients in 2026. How to use a CSS gradient generator for linear, radial, conic, and mesh gradients. Export to CSS, Tailwind, SCSS. Free tool included.',
+    category: 'gradient',
+    date: '2026-03-29',
+    readTime: '9 min',
+    keywords: ['css gradient generator', 'css gradient', 'linear gradient generator', 'css background gradient', 'tailwind gradient generator', 'radial gradient css', 'mesh gradient generator', 'css gradient tool'],
+    faq: [
+      { q: 'What is a CSS gradient generator?', a: 'A CSS gradient generator is a visual tool that lets you create CSS gradients without writing code manually. You pick colors, adjust positions and angles, and the tool outputs the CSS code you need. TooStamply\'s gradient generator supports linear, radial, conic, mesh, and animated gradients.' },
+      { q: 'How do I create a CSS gradient?', a: 'In CSS, use the linear-gradient() function: background: linear-gradient(135deg, #667eea, #764ba2); For radial: background: radial-gradient(circle, #667eea, #764ba2); TooStamply\'s generator lets you build these visually and copies the code for you.' },
+      { q: 'What is a mesh gradient?', a: 'A mesh gradient (also called a fluid gradient or blob gradient) creates organic, smooth color blends using multiple overlapping radial gradients positioned at different points. They produce the soft, liquid-like backgrounds popular in modern UI design.' },
+      { q: 'How do I add a gradient in Tailwind CSS?', a: 'Tailwind CSS supports gradients via utility classes: bg-gradient-to-r from-blue-500 to-purple-500. For custom gradients beyond the presets, TooStamply generates Tailwind v3 config and Tailwind v4 @theme syntax you can paste directly into your project.' },
+      { q: 'Can I animate a CSS gradient?', a: 'Yes, though animating gradient colors directly doesn\'t work in CSS. The technique is to animate background-position on a larger-than-viewport gradient, or animate opacity between gradient layers. TooStamply\'s animated gradient feature generates the correct CSS keyframe animation code.' },
+    ],
+    content: `## What Can a CSS Gradient Generator Do?
+
+A modern CSS gradient generator removes the need to manually calculate color stops, angles, and positions. With a visual tool, you:
+
+- Pick colors with a color picker (or enter exact HEX/RGB values)
+- Drag color stops to adjust positions
+- Change the angle or direction visually
+- Preview the result in real time
+- Copy the CSS output in one click
+
+TooStamply's gradient generator goes further — it supports 5 gradient types, OKLCH color interpolation, easing curves, and exports to CSS, Tailwind v3, Tailwind v4, SCSS, SVG, and PNG.
+
+---
+
+## The 5 Types of CSS Gradients
+
+### 1. Linear Gradient
+
+The most common type. Colors transition in a straight line.
+
+\`\`\`css
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+\`\`\`
+
+**Parameters:**
+- Angle: 0deg (top to bottom), 90deg (left to right), 135deg (diagonal)
+- Color stops: two or more colors with optional positions
+
+**Use cases:** Button backgrounds, hero sections, card backgrounds, text gradients.
+
+---
+
+### 2. Radial Gradient
+
+Colors transition outward from a central point in a circular or elliptical pattern.
+
+\`\`\`css
+background: radial-gradient(circle at center, #667eea 0%, #764ba2 100%);
+\`\`\`
+
+**Parameters:**
+- Shape: circle or ellipse
+- Position: center, top left, 30% 70%, etc.
+- Color stops: two or more colors
+
+**Use cases:** Spotlight effects, glowing elements, bokeh backgrounds.
+
+---
+
+### 3. Conic Gradient
+
+Colors rotate around a central point, like a color wheel.
+
+\`\`\`css
+background: conic-gradient(from 0deg, #667eea, #764ba2, #667eea);
+\`\`\`
+
+**Parameters:**
+- Starting angle: from 0deg, from 45deg, etc.
+- Position: at center, at 30% 50%, etc.
+- Color stops: two or more colors
+
+**Use cases:** Pie charts, donut charts, color wheel displays, creative backgrounds.
+
+---
+
+### 4. Mesh Gradient
+
+Multiple overlapping radial gradients create organic, flowing color transitions.
+
+\`\`\`css
+background:
+  radial-gradient(ellipse at 20% 30%, #667eea88 0%, transparent 50%),
+  radial-gradient(ellipse at 80% 70%, #764ba288 0%, transparent 50%),
+  radial-gradient(ellipse at 50% 50%, #f0932b88 0%, transparent 50%),
+  #f8f9fa;
+\`\`\`
+
+**Use cases:** Hero section backgrounds, landing page backgrounds, modern SaaS aesthetic.
+
+---
+
+### 5. Animated Gradient
+
+A linear gradient with a background-position animation creates a flowing color effect.
+
+\`\`\`css
+.animated-gradient {
+  background: linear-gradient(270deg, #667eea, #764ba2, #f0932b, #6ab04c);
+  background-size: 400% 400%;
+  animation: gradientShift 8s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+\`\`\`
+
+**Use cases:** Hero backgrounds, button hover effects, loading states, attention-grabbing banners.
+
+---
+
+## OKLCH Color Interpolation: Why It Matters
+
+Standard CSS gradients interpolate colors in sRGB space. This produces "grey mud" in the middle of some color transitions (e.g., blue to orange passes through a desaturated grey).
+
+**OKLCH interpolation** maintains perceptual color quality through the transition:
+
+\`\`\`css
+/* Modern CSS with OKLCH interpolation */
+background: linear-gradient(in oklch, oklch(60% 0.2 240), oklch(75% 0.18 30));
+\`\`\`
+
+TooStamply generates both standard CSS and OKLCH-interpolated gradients. Browser support for OKLCH interpolation is now excellent (Chrome 111+, Firefox 113+, Safari 16.2+).
+
+---
+
+## Gradient Export Formats
+
+| Format | Use Case |
+|---|---|
+| **CSS** | Standard web development |
+| **Tailwind v3 config** | Tailwind CSS 3.x projects |
+| **Tailwind v4 @theme** | Tailwind CSS 4.x projects |
+| **SCSS variable** | Sass/SCSS projects |
+| **SVG** | Vector graphics, email-safe backgrounds |
+| **PNG** | Static images, fallbacks, social media |
+
+---
+
+## How to Use TooStamply's Gradient Generator
+
+### Step 1: Choose gradient type
+Select Linear, Radial, Conic, Mesh, or Animated from the type tabs.
+
+### Step 2: Pick colors
+Click any color stop to open the color picker. Enter HEX, RGB, or HSL values, or use the visual picker.
+
+### Step 3: Adjust positions
+Drag color stops along the gradient bar to position them. Add more stops by clicking the gradient bar.
+
+### Step 4: Set direction (linear) or center (radial)
+For linear gradients, drag the angle dial or type an exact degree value.
+
+### Step 5: Choose interpolation
+Select sRGB (standard) or OKLCH (perceptually accurate) interpolation.
+
+### Step 6: Apply easing (optional)
+Add a cubic-bezier easing curve to create non-linear color progressions.
+
+### Step 7: Copy or export
+Click **Copy CSS** to get the CSS code. Or download as SVG or PNG.
+
+---
+
+## Popular Gradient Combinations (2026)
+
+### Blue-Purple (most popular in SaaS)
+\`linear-gradient(135deg, #667eea, #764ba2)\`
+
+### Sunset
+\`linear-gradient(135deg, #f093fb, #f5576c)\`
+
+### Ocean
+\`linear-gradient(135deg, #4facfe, #00f2fe)\`
+
+### Emerald
+\`linear-gradient(135deg, #43e97b, #38f9d7)\`
+
+### Midnight
+\`linear-gradient(135deg, #0f0c29, #302b63, #24243e)\`
+
+### Peach
+\`linear-gradient(135deg, #ffecd2, #fcb69f)\`
+
+All of these are available in TooStamply's pre-built gradient library. Click any to load it into the editor.
+
+---
+
+## CSS Gradient for Tailwind CSS
+
+### Tailwind v3 — utility classes
+\`\`\`html
+<div class="bg-gradient-to-r from-blue-500 to-purple-600">
+\`\`\`
+
+### Tailwind v3 — custom gradient in config
+\`\`\`js
+// tailwind.config.js
+module.exports = {
+  theme: {
+    extend: {
+      backgroundImage: {
+        'hero-gradient': 'linear-gradient(135deg, #667eea, #764ba2)',
+      }
+    }
+  }
+}
+\`\`\`
+
+### Tailwind v4 — @theme syntax
+\`\`\`css
+@theme {
+  --background-image-hero: linear-gradient(135deg, #667eea, #764ba2);
+}
+\`\`\`
+
+TooStamply generates both Tailwind v3 and v4 output automatically.
+
+---
+
+## Related Guides
+
+- [Tailwind CSS gradient generator](/blog/tailwind-css-gradient-generator) — Tailwind-specific gradient guide
+- [Animated CSS gradient background](/blog/animated-css-gradient-background) — keyframe animation guide
+- [CSS gradient border and text effects](/blog/css-gradient-border-text-effects) — advanced techniques
+- [OKLCH gradient guide](/gradient/guide-oklch) — perceptual color interpolation
+
+[Open Free CSS Gradient Generator →](/gradient)`,
+  },
 ];
 
 /** All posts sorted newest-first */

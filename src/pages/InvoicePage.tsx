@@ -132,7 +132,8 @@ export default function InvoicePage() {
     <>
       <Helmet>
         <title>Free Invoice Generator — Create & Download PDF Invoices Online | TooStamply</title>
-        <meta name="description" content="Create professional invoices in minutes. Download as PDF, customize templates, add your logo, multi-currency support. Free forever, no signup, no watermark, no invoice limits." />
+        <meta name="description" content="Free invoice generator — create professional PDF invoices in minutes. Add your logo, multi-currency support, no signup, no watermark, no invoice limits. The best free invoice maker online." />
+        <meta name="keywords" content="free invoice generator, invoice generator, invoice maker, free invoice maker, online invoice generator, pdf invoice generator, invoice template, free invoice creator" />
         <link rel="canonical" href="https://www.toostamply.com/invoice" />
         <meta property="og:title" content="Free Invoice Generator | TooStamply — No Signup, No Limits" />
         <meta property="og:description" content="Professional PDF invoices in minutes. Free forever, no signup required, no watermark." />

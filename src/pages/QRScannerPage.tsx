@@ -322,7 +322,7 @@ export default function QRScannerPage() {
         />
         <meta
           name="keywords"
-          content="qr code scanner online, qr code reader online, scan qr code from image, qr scanner online, free qr code scanner, read qr code online, qr code scanner, online qr reader"
+          content="qr code scanner, qr code scanner online, scan qr code online, qr code reader online, free qr code scanner, qr scanner online, scan qr code from image, qr code scanner free"
         />
         <link rel="canonical" href="https://www.toostamply.com/qr-scanner" />
         <meta property="og:title" content="Free QR Code Scanner Online — Camera & Image | TooStamply" />
