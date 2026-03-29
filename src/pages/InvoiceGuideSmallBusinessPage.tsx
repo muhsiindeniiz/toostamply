@@ -7,19 +7,30 @@ export default function InvoiceGuideSmallBusinessPage() {
   return (
     <>
       <Helmet>
-        <title>Free Invoice Generator for Small Businesses — No Signup Required | TooStamply</title>
-        <meta name="description" content="Create unlimited professional invoices for your small business. Multi-currency, tax support, custom branding. Free forever, no account needed." />
+        <title>Free Invoice Generator for Small Business — VAT, Multi-Currency & Branding | TooStamply</title>
+        <meta name="description" content="Create unlimited professional invoices for your small business. Multi-currency, VAT & tax support, custom logo & branding. Free forever — no signup, no watermark." />
+        <meta name="keywords" content="small business invoice, invoice generator small business, free invoice for small business, business invoice template, invoice software small business, simple invoice generator" />
         <link rel="canonical" href="https://www.toostamply.com/invoice/guide-small-business" />
-        <meta property="og:title" content="Free Invoice Generator for Small Businesses | TooStamply" />
-        <meta property="og:description" content="Create unlimited professional invoices with multi-currency, tax support, and custom branding. Free forever." />
+        <meta property="og:title" content="Free Invoice Generator for Small Business | TooStamply" />
+        <meta property="og:description" content="Create unlimited professional invoices with multi-currency, VAT support, and custom branding. Free forever — no signup." />
+        <meta property="og:url" content="https://www.toostamply.com/invoice/guide-small-business" />
         <script type="application/ld+json">{JSON.stringify({
           '@context': 'https://schema.org',
           '@type': 'Article',
-          headline: 'Free Invoice Generator for Small Businesses — No Signup Required',
-          description: 'Create unlimited professional invoices for your small business. Multi-currency, tax support, custom branding. Free forever, no account needed.',
+          headline: 'Free Invoice Generator for Small Business — VAT, Multi-Currency & Branding',
+          description: 'Create unlimited professional invoices for your small business. Multi-currency, VAT & tax support, custom logo & branding. Free forever — no signup.',
           author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
           publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
           mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/invoice/guide-small-business' },
+        })}</script>
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: [
+            { '@type': 'Question', name: 'What is the best free invoice generator for small business?', acceptedAnswer: { '@type': 'Answer', text: 'TooStamply is one of the best free invoice generators for small businesses. It requires no signup, has no invoice limits, supports 50+ currencies, includes a VAT/tax calculator, allows logo upload and brand color customization, and stores all data locally in your browser.' } },
+            { '@type': 'Question', name: 'Can I add VAT to my small business invoice?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. TooStamply supports up to two independent tax lines per invoice. You can add VAT, GST, local tax, or any custom tax with a label and percentage. Totals are calculated automatically.' } },
+            { '@type': 'Question', name: 'Can I invoice international clients in their currency?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. TooStamply supports 50+ world currencies including USD, EUR, GBP, JPY, CAD, AUD, INR, BRL, and more. Invoicing clients in their local currency reduces payment delays.' } },
+          ],
         })}</script>
       </Helmet>
 
@@ -152,12 +163,21 @@ export default function InvoiceGuideSmallBusinessPage() {
             price tag.
           </p>
           <Link to="/invoice">
-            <Button size="lg">
+            <Button size="lg" className="rounded-full">
               Create your free invoice
               <ArrowRight className="h-4 w-4 ml-2" />
             </Button>
           </Link>
         </section>
+
+        {/* Internal links */}
+        <nav className="pt-4 border-t">
+          <p className="text-sm font-medium mb-3">More invoice resources</p>
+          <div className="flex flex-wrap gap-3 text-sm">
+            <Link to="/invoice" className="text-primary hover:underline">Free Invoice Generator</Link>
+            <Link to="/invoice/guide-freelancer" className="text-primary hover:underline">Freelancer Invoice Guide</Link>
+          </div>
+        </nav>
       </article>
     </>
   );

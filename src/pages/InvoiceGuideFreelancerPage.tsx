@@ -7,19 +7,37 @@ export default function InvoiceGuideFreelancerPage() {
   return (
     <>
       <Helmet>
-        <title>How to Create a Professional Invoice as a Freelancer (Free Template) | TooStamply</title>
-        <meta name="description" content="Step-by-step guide for freelancers on creating invoices that get paid faster. Includes what to include, how to set payment terms, and a free invoice generator." />
+        <title>How to Invoice as a Freelancer — Free Invoice Template & Guide | TooStamply</title>
+        <meta name="description" content="Complete freelancer invoice guide: what to include, payment terms, late fees, and how to follow up. Create your free invoice in seconds — no signup, no watermark." />
+        <meta name="keywords" content="freelancer invoice, how to invoice as a freelancer, freelance invoice template, invoice for freelancers, freelance invoice guide, how to make an invoice freelancer" />
         <link rel="canonical" href="https://www.toostamply.com/invoice/guide-freelancer" />
-        <meta property="og:title" content="How to Create a Professional Invoice as a Freelancer | TooStamply" />
-        <meta property="og:description" content="Step-by-step guide for freelancers on creating invoices that get paid faster." />
+        <meta property="og:title" content="How to Invoice as a Freelancer — Free Template & Guide | TooStamply" />
+        <meta property="og:description" content="Complete freelancer invoice guide: what to include, payment terms, late fees, and how to follow up. Free invoice generator — no signup." />
+        <meta property="og:url" content="https://www.toostamply.com/invoice/guide-freelancer" />
         <script type="application/ld+json">{JSON.stringify({
           '@context': 'https://schema.org',
           '@type': 'Article',
-          headline: 'How to Create a Professional Invoice as a Freelancer (Free Template)',
-          description: 'Step-by-step guide for freelancers on creating invoices that get paid faster. Includes what to include, how to set payment terms, and a free invoice generator.',
+          headline: 'How to Invoice as a Freelancer — Free Invoice Template & Guide',
+          description: 'Complete freelancer invoice guide: what to include, payment terms, late fees, and how to follow up. Create your free invoice in seconds — no signup, no watermark.',
           author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
           publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
           mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/invoice/guide-freelancer' },
+        })}</script>
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'HowTo',
+          name: 'How to Create a Professional Freelancer Invoice',
+          description: 'Step-by-step guide for freelancers on creating invoices that get paid faster.',
+          totalTime: 'PT5M',
+          step: [
+            { '@type': 'HowToStep', position: 1, name: 'Add your business information', text: 'Enter your legal name, business name, address, email, and phone number. Include your tax ID if applicable.' },
+            { '@type': 'HowToStep', position: 2, name: 'Add client details', text: 'Enter your client\'s company name, contact name, billing address, and email.' },
+            { '@type': 'HowToStep', position: 3, name: 'Set the invoice number', text: 'Assign a unique, sequential invoice number (e.g. INV-001). Never reuse numbers.' },
+            { '@type': 'HowToStep', position: 4, name: 'Add line items', text: 'Describe each service with quantity and rate. Be specific: include date ranges and deliverable names.' },
+            { '@type': 'HowToStep', position: 5, name: 'Set payment terms', text: 'Specify the due date (Net 14, Net 30, or a specific date) and include a late payment clause.' },
+            { '@type': 'HowToStep', position: 6, name: 'Add payment instructions', text: 'Include your bank details, PayPal link, or other accepted payment methods.' },
+            { '@type': 'HowToStep', position: 7, name: 'Download PDF', text: 'Download a clean PDF invoice with no watermarks. Send it to your client immediately.' },
+          ],
         })}</script>
       </Helmet>
 
@@ -138,12 +156,21 @@ export default function InvoiceGuideFreelancerPage() {
             fees. Just clean, professional invoices that get you paid.
           </p>
           <Link to="/invoice">
-            <Button size="lg">
+            <Button size="lg" className="rounded-full">
               Create your free invoice
               <ArrowRight className="h-4 w-4 ml-2" />
             </Button>
           </Link>
         </section>
+
+        {/* Internal links */}
+        <nav className="pt-4 border-t">
+          <p className="text-sm font-medium mb-3">More invoice resources</p>
+          <div className="flex flex-wrap gap-3 text-sm">
+            <Link to="/invoice" className="text-primary hover:underline">Free Invoice Generator</Link>
+            <Link to="/invoice/guide-small-business" className="text-primary hover:underline">Small Business Invoice Guide</Link>
+          </div>
+        </nav>
       </article>
     </>
   );

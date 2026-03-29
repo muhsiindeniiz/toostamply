@@ -49,15 +49,28 @@ export function Footer() {
               </nav>
             </div>
 
+            {/* Invoices */}
+            <div className="flex flex-col items-center gap-2">
+              <span className="font-medium text-foreground text-xs uppercase tracking-wider">Invoices</span>
+              <nav className="flex flex-col items-center gap-1.5">
+                <Link to="/invoice" className="text-muted-foreground hover:text-foreground transition-colors">Invoice Generator</Link>
+                <Link to="/invoice-generator" className="text-muted-foreground hover:text-foreground transition-colors">Free Invoice Generator</Link>
+                <Link to="/invoice-template" className="text-muted-foreground hover:text-foreground transition-colors">Invoice Templates</Link>
+                <Link to="/free-invoice-template" className="text-muted-foreground hover:text-foreground transition-colors">Free Invoice Template</Link>
+                <Link to="/how-to-make-an-invoice" className="text-muted-foreground hover:text-foreground transition-colors">How to Make an Invoice</Link>
+                <Link to="/invoice/guide-freelancer" className="text-muted-foreground hover:text-foreground transition-colors">Freelancer Invoice Guide</Link>
+              </nav>
+            </div>
+
             {/* More Tools */}
             <div className="flex flex-col items-center gap-2">
               <span className="font-medium text-foreground text-xs uppercase tracking-wider">More Tools</span>
               <nav className="flex flex-col items-center gap-1.5">
-                <Link to="/invoice" className="text-muted-foreground hover:text-foreground transition-colors">Invoice Generator</Link>
                 <Link to="/gradient" className="text-muted-foreground hover:text-foreground transition-colors">CSS Gradient Generator</Link>
                 <Link to="/tailwind-color-palette-generator" className="text-muted-foreground hover:text-foreground transition-colors">Tailwind Color Palette</Link>
                 <Link to="/green-color-palette" className="text-muted-foreground hover:text-foreground transition-colors">Green Color Palette</Link>
                 <Link to="/deep-winter-color-palette" className="text-muted-foreground hover:text-foreground transition-colors">Deep Winter Palette</Link>
+                <Link to="/invoice/guide-small-business" className="text-muted-foreground hover:text-foreground transition-colors">Small Business Invoicing</Link>
                 <Link to="/blog" className="text-muted-foreground hover:text-foreground transition-colors">All Guides &amp; Blog</Link>
               </nav>
             </div>

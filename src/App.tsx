@@ -21,6 +21,10 @@ const TailwindPaletteGuidePage = lazy(() => import('@/pages/TailwindPaletteGuide
 const QRPage = lazy(() => import('@/pages/QRPage'));
 const QRScannerPage = lazy(() => import('@/pages/QRScannerPage'));
 const InvoicePage = lazy(() => import('@/pages/InvoicePage'));
+const InvoiceGeneratorPage = lazy(() => import('@/pages/InvoiceGeneratorPage'));
+const InvoiceTemplatePage = lazy(() => import('@/pages/InvoiceTemplatePage'));
+const FreeInvoiceTemplatePage = lazy(() => import('@/pages/FreeInvoiceTemplatePage'));
+const HowToMakeAnInvoicePage = lazy(() => import('@/pages/HowToMakeAnInvoicePage'));
 const InvoiceGuideFreelancerPage = lazy(() => import('@/pages/InvoiceGuideFreelancerPage'));
 const InvoiceGuideSmallBusinessPage = lazy(() => import('@/pages/InvoiceGuideSmallBusinessPage'));
 const GradientPage = lazy(() => import('@/pages/GradientPage'));
@@ -120,6 +124,10 @@ function App() {
                 <Route path="/qr-code-business-card" element={<QRBusinessCardPage />} />
                 <Route path="/bulk-qr-code-generator" element={<BulkQRGeneratorPage />} />
                 <Route path="/invoice" element={<InvoicePage />} />
+                <Route path="/invoice-generator" element={<InvoiceGeneratorPage />} />
+                <Route path="/invoice-template" element={<InvoiceTemplatePage />} />
+                <Route path="/free-invoice-template" element={<FreeInvoiceTemplatePage />} />
+                <Route path="/how-to-make-an-invoice" element={<HowToMakeAnInvoicePage />} />
                 <Route path="/invoice/guide-freelancer" element={<InvoiceGuideFreelancerPage />} />
                 <Route path="/invoice/guide-small-business" element={<InvoiceGuideSmallBusinessPage />} />
                 <Route path="/gradient" element={<GradientPage />} />
