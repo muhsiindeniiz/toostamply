@@ -371,14 +371,20 @@ export default function PalettePage() {
           <h2 className="text-2xl font-bold mb-4">Explore Color Palettes</h2>
           <div className="grid gap-3 sm:grid-cols-2">
             {[
+              { to: '/color-schemes', label: 'Color Schemes', desc: 'Complementary, analogous, monochromatic & more' },
+              { to: '/color-wheel', label: 'Color Wheel', desc: 'Find complementary & opposite colors' },
+              { to: '/spring-color-palette', label: 'Spring Color Palette', desc: 'Cherry blossom, mint, sky blue' },
+              { to: '/summer-color-palette', label: 'Summer Color Palette', desc: 'Coral, ocean blue, turquoise' },
+              { to: '/autumn-color-palette', label: 'Autumn Color Palette', desc: 'Rust, gold, forest green' },
+              { to: '/winter-color-palette', label: 'Winter Color Palette', desc: 'Icy blue, navy, crimson' },
               { to: '/soft-autumn-color-palette', label: 'Soft Autumn Color Palette', desc: 'Warm muted earth tones' },
-              { to: '/deep-autumn-color-palette', label: 'Deep Autumn Color Palette', desc: 'Rich, warm earthy colors' },
-              { to: '/soft-summer-color-palette', label: 'Soft Summer Color Palette', desc: 'Cool dusty muted tones' },
+              { to: '/warm-autumn-color-palette', label: 'Warm Autumn Color Palette', desc: 'Terracotta, copper, amber' },
               { to: '/deep-winter-color-palette', label: 'Deep Winter Color Palette', desc: 'Bold, high-contrast cool colors' },
               { to: '/pastel-color-palette', label: 'Pastel Color Palette', desc: 'Soft, light color combinations' },
+              { to: '/pink-color-palette', label: 'Pink Color Palette', desc: 'Hot pink, blush, dusty rose & more' },
               { to: '/blue-color-palette', label: 'Blue Color Palette', desc: 'All shades of blue with HEX codes' },
               { to: '/green-color-palette', label: 'Green Color Palette', desc: 'Sage, forest, emerald & more' },
-              { to: '/color-palette-generator', label: 'Color Palette Generator', desc: 'Full generator landing page' },
+              { to: '/color-palette-generator', label: 'Color Palette Generator Guide', desc: 'Complete color palette guide' },
             ].map(({ to, label, desc }) => (
               <Link key={to} to={to} className="group flex flex-col gap-0.5 rounded-lg border p-4 hover:border-primary/40 transition-colors">
                 <span className="font-medium text-sm group-hover:text-primary transition-colors">{label}</span>

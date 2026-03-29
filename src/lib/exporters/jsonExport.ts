@@ -58,7 +58,7 @@ export function exportJson(colors: ExtractedColor[]): string {
     version: '1.0.0',
     meta: {
       generator: 'TooStamply Color Palette Generator',
-      url: 'https://toostamply.com',
+      url: 'https://www.toostamply.com',
       exportedAt: new Date().toISOString(),
     },
     colors: colorsObj,

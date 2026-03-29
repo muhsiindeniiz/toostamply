@@ -1,12 +1,12 @@
 import SeasonalColorPalettePage from './SeasonalColorPalettePage';
 
 const config = {
-  title: 'Spring Color Palette — Fresh Spring Colors & Color Schemes',
-  description: 'Explore the spring color palette featuring cherry blossom pink, fresh mint, sky blue, daffodil yellow, and lavender. Copy HEX codes and use in your spring color scheme.',
-  keywords: 'spring color palette, spring colors, spring color scheme, spring colour palette',
-  canonical: 'https://toostamply.com/spring-color-palette',
-  ogTitle: 'Spring Color Palette — Fresh Spring Colors & Color Schemes',
-  ogDescription: 'Explore the spring color palette featuring cherry blossom pink, fresh mint, sky blue, daffodil yellow, and lavender. Copy HEX codes and use in your spring color scheme.',
+  title: 'Spring Color Palette — Fresh Spring Colors, HEX Codes & Color Schemes | TooStamply',
+  description: 'Explore the spring color palette: cherry blossom pink, fresh mint, sky blue, daffodil yellow, and lavender. HEX codes for all spring colours. Spring color scheme for design, fashion, and weddings.',
+  keywords: 'spring color palette, spring colors, spring color scheme, spring colour palette, spring color combinations, pastel spring palette, spring aesthetic colors, spring color ideas',
+  canonical: 'https://www.toostamply.com/spring-color-palette',
+  ogTitle: 'Spring Color Palette — Fresh Spring Colors, HEX Codes & Color Schemes',
+  ogDescription: 'Cherry blossom pink, fresh mint, sky blue, daffodil yellow and more. Complete spring color palette with HEX codes. Free generator.',
   h1: 'Spring Color Palette',
   intro: 'The spring color palette captures the freshness and renewal of the season — cherry blossom pinks, soft sky blues, daffodil yellows, and lush greens. These colors are light, bright, and nature-inspired, evoking blooming gardens, warm breezes, and new beginnings.',
   swatches: [

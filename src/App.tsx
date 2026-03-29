@@ -53,6 +53,14 @@ const DeepWinterColorPalettePage = lazy(() => import('@/pages/DeepWinterColorPal
 const PastelColorPalettePage = lazy(() => import('@/pages/PastelColorPalettePage'));
 const BlueColorPalettePage = lazy(() => import('@/pages/BlueColorPalettePage'));
 const GreenColorPalettePage = lazy(() => import('@/pages/GreenColorPalettePage'));
+const SpringColorPalettePage = lazy(() => import('@/pages/SpringColorPalettePage'));
+const SummerColorPalettePage = lazy(() => import('@/pages/SummerColorPalettePage'));
+const AutumnColorPalettePage = lazy(() => import('@/pages/AutumnColorPalettePage'));
+const WinterColorPalettePage = lazy(() => import('@/pages/WinterColorPalettePage'));
+const WarmAutumnColorPalettePage = lazy(() => import('@/pages/WarmAutumnColorPalettePage'));
+const PinkColorPalettePage = lazy(() => import('@/pages/PinkColorPalettePage'));
+const ColorWheelPage = lazy(() => import('@/pages/ColorWheelPage'));
+const ColorSchemesPage = lazy(() => import('@/pages/ColorSchemesPage'));
 
 /** Scrolls to top on every route change */
 function ScrollToTop() {
@@ -117,6 +125,14 @@ function App() {
                 <Route path="/pastel-color-palette" element={<PastelColorPalettePage />} />
                 <Route path="/blue-color-palette" element={<BlueColorPalettePage />} />
                 <Route path="/green-color-palette" element={<GreenColorPalettePage />} />
+                <Route path="/spring-color-palette" element={<SpringColorPalettePage />} />
+                <Route path="/summer-color-palette" element={<SummerColorPalettePage />} />
+                <Route path="/autumn-color-palette" element={<AutumnColorPalettePage />} />
+                <Route path="/winter-color-palette" element={<WinterColorPalettePage />} />
+                <Route path="/warm-autumn-color-palette" element={<WarmAutumnColorPalettePage />} />
+                <Route path="/pink-color-palette" element={<PinkColorPalettePage />} />
+                <Route path="/color-wheel" element={<ColorWheelPage />} />
+                <Route path="/color-schemes" element={<ColorSchemesPage />} />
                 <Route path="/qr" element={<QRPage />} />
                 <Route path="/qr-scanner" element={<QRScannerPage />} />
                 <Route path="/qr-code-reader" element={<QRCodeReaderPage />} />

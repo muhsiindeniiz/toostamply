@@ -71,7 +71,12 @@ const jsonLd = [
 ];
 
 const seasonalPalettes = [
+  { to: '/spring-color-palette', name: 'Spring', desc: 'Cherry blossom, mint, sky blue, daffodil yellow', colors: ['#FFB7C5', '#98E4C2', '#87CEEB', '#FFD700', '#E6CCFF'] },
+  { to: '/summer-color-palette', name: 'Summer', desc: 'Ocean blue, coral, turquoise, sunshine yellow', colors: ['#006994', '#FF6B6B', '#40E0D0', '#FFD700', '#FC6C85'] },
+  { to: '/autumn-color-palette', name: 'Autumn', desc: 'Rust orange, golden yellow, forest green, burgundy', colors: ['#B7410E', '#DAA520', '#228B22', '#800020', '#FF7518'] },
+  { to: '/winter-color-palette', name: 'Winter', desc: 'Icy blue, snow white, deep navy, crimson red', colors: ['#A5F2F3', '#FFFAFA', '#1C2951', '#DC143C', '#C0C0C0'] },
   { to: '/soft-autumn-color-palette', name: 'Soft Autumn', desc: 'Warm muted earth tones — terracotta, sage, dusty rose', colors: ['#C4956A', '#8B7355', '#9CAF88', '#D4A5A5', '#C9B99A'] },
+  { to: '/warm-autumn-color-palette', name: 'Warm Autumn', desc: 'Terracotta, burnt orange, copper, amber', colors: ['#C4704F', '#CC5500', '#8B6914', '#B87333', '#FFBF00'] },
   { to: '/deep-autumn-color-palette', name: 'Deep Autumn', desc: 'Rich earthy warmth — burnt sienna, olive, chocolate', colors: ['#8B4513', '#6B7C35', '#3D2B1F', '#8B6914', '#556B2F'] },
   { to: '/soft-summer-color-palette', name: 'Soft Summer', desc: 'Cool dusty mutes — lavender, blush, sage', colors: ['#B8A9C9', '#D4A5B5', '#9FB8B8', '#C8B8D4', '#B5C4C1'] },
   { to: '/deep-winter-color-palette', name: 'Deep Winter', desc: 'Bold high-contrast — true red, navy, emerald', colors: ['#CC0000', '#003366', '#006633', '#660099', '#F0F0F0'] },
@@ -81,6 +86,9 @@ const seasonalPalettes = [
 const colorPalettes = [
   { to: '/blue-color-palette', name: 'Blue Color Palette', desc: 'Navy, royal, sky, cobalt, teal', color: '#2563EB' },
   { to: '/green-color-palette', name: 'Green Color Palette', desc: 'Sage, forest, emerald, olive, mint', color: '#16A34A' },
+  { to: '/pink-color-palette', name: 'Pink Color Palette', desc: 'Hot pink, blush, baby pink, dusty rose', color: '#FF69B4' },
+  { to: '/color-schemes', name: 'Color Schemes', desc: 'Complementary, analogous, monochromatic', color: '#8B5CF6' },
+  { to: '/color-wheel', name: 'Color Wheel', desc: 'Find complementary & opposite colors', color: '#F59E0B' },
 ];
 
 export default function ColorPaletteGeneratorPage() {

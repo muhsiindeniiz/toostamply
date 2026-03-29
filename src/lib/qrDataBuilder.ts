@@ -3,7 +3,7 @@ import type { QRState } from '@/types/qrCode';
 export function buildQRData(state: QRState): string {
   switch (state.activeType) {
     case 'website':
-      return state.url || 'https://toostamply.com';
+      return state.url || 'https://www.toostamply.com';
 
     case 'wifi': {
       const hidden = state.wifiHidden ? 'H:true;' : '';
@@ -85,6 +85,6 @@ export function buildQRData(state: QRState): string {
     }
 
     default:
-      return 'https://toostamply.com';
+      return 'https://www.toostamply.com';
   }
 }

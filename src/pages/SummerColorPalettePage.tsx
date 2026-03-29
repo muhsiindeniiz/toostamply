@@ -1,12 +1,12 @@
 import SeasonalColorPalettePage from './SeasonalColorPalettePage';
 
 const config = {
-  title: 'Summer Color Palette — Vibrant Summer Colors & Color Schemes',
-  description: 'Discover the summer color palette with ocean blue, coral, turquoise, and sunshine yellow. Copy HEX codes for your summer color scheme and beach-inspired designs.',
-  keywords: 'summer color palette, summer colors, summer color scheme, summer colour palette',
-  canonical: 'https://toostamply.com/summer-color-palette',
-  ogTitle: 'Summer Color Palette — Vibrant Summer Colors & Color Schemes',
-  ogDescription: 'Discover the summer color palette with ocean blue, coral, turquoise, and sunshine yellow. Copy HEX codes for your summer color scheme and beach-inspired designs.',
+  title: 'Summer Color Palette — Vibrant Summer Colors, HEX Codes & Color Schemes | TooStamply',
+  description: 'Discover the summer color palette: ocean blue, coral, turquoise, and sunshine yellow. HEX codes for all summer colors. Summer colour palette for beach branding, fashion, and tropical design.',
+  keywords: 'summer color palette, summer colors, summer color scheme, summer colour palette, tropical color palette, beach color palette, summer color combinations, bright summer colors',
+  canonical: 'https://www.toostamply.com/summer-color-palette',
+  ogTitle: 'Summer Color Palette — Vibrant Summer Colors, HEX Codes & Tropical Schemes',
+  ogDescription: 'Ocean blue, coral, turquoise, sunshine yellow and more. Complete summer colour palette with HEX codes. Free generator.',
   h1: 'Summer Color Palette',
   intro: 'The summer color palette is vibrant, warm, and full of energy — think ocean blues, coral sunsets, turquoise waters, and sunshine yellow. These high-saturation colors capture the tropical heat of summer and work beautifully in fashion, marketing, and social media.',
   swatches: [

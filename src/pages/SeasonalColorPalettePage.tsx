@@ -225,6 +225,8 @@ export default function SeasonalColorPalettePage({ config }: { config: SeasonalP
             <Link to="/color-palette-generator" className="text-primary hover:underline">Palette Generator Guide</Link>
             <Link to="/color-palette-from-image" className="text-primary hover:underline">Extract Colors from Image</Link>
             <Link to="/tailwind-color-palette-generator" className="text-primary hover:underline">Tailwind Color Palette</Link>
+            <Link to="/color-schemes" className="text-primary hover:underline">Color Schemes</Link>
+            <Link to="/color-wheel" className="text-primary hover:underline">Color Wheel</Link>
           </div>
         </nav>
       </div>

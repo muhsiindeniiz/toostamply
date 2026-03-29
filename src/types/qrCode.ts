@@ -193,7 +193,7 @@ export interface QRState {
 
 export const defaultQRState: QRState = {
   activeType: 'website',
-  url: 'https://toostamply.com',
+  url: 'https://www.toostamply.com',
 
   wifiSsid: 'MyNetwork',
   wifiPassword: 'password123',
