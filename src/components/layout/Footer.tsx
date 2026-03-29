@@ -6,7 +6,7 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10">
         <div className="flex flex-col items-center gap-8 text-center">
           <p className="text-sm text-muted-foreground">
-            &copy; 2025 TooStamply &middot; Free Developer &amp; Design Tools
+            &copy; 2026 TooStamply &middot; Free Developer &amp; Design Tools
           </p>
 
           <div className="flex flex-col sm:flex-row gap-8 sm:gap-16 text-sm">
@@ -35,13 +35,35 @@ export function Footer() {
               </nav>
             </div>
 
+            {/* Email Signatures */}
+            <div className="flex flex-col items-center gap-2">
+              <span className="font-medium text-foreground text-xs uppercase tracking-wider">Email Signatures</span>
+              <nav className="flex flex-col items-center gap-1.5">
+                <Link to="/signatures" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Email Signature Generator
+                </Link>
+                <Link to="/email-signature-generator" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Free Email Signature Maker
+                </Link>
+                <Link to="/free-email-signature" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Free Email Signature
+                </Link>
+                <Link to="/professional-email-signature-examples" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Email Signature Examples
+                </Link>
+                <Link to="/how-to-add-to-gmail" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Gmail Signature Guide
+                </Link>
+                <Link to="/how-to-add-to-outlook" className="text-muted-foreground hover:text-foreground transition-colors">
+                  Outlook Signature Guide
+                </Link>
+              </nav>
+            </div>
+
             {/* More Tools */}
             <div className="flex flex-col items-center gap-2">
               <span className="font-medium text-foreground text-xs uppercase tracking-wider">More Tools</span>
               <nav className="flex flex-col items-center gap-1.5">
-                <Link to="/signatures" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Email Signatures
-                </Link>
                 <Link to="/palette" className="text-muted-foreground hover:text-foreground transition-colors">
                   Color Palette Generator
                 </Link>
@@ -50,22 +72,6 @@ export function Footer() {
                 </Link>
                 <Link to="/gradient" className="text-muted-foreground hover:text-foreground transition-colors">
                   CSS Gradient Generator
-                </Link>
-              </nav>
-            </div>
-
-            {/* Guides */}
-            <div className="flex flex-col items-center gap-2">
-              <span className="font-medium text-foreground text-xs uppercase tracking-wider">Guides</span>
-              <nav className="flex flex-col items-center gap-1.5">
-                <Link to="/how-to-add-to-gmail" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Gmail Signature Guide
-                </Link>
-                <Link to="/how-to-add-to-outlook" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Outlook Signature Guide
-                </Link>
-                <Link to="/how-to-add-to-apple-mail" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Apple Mail Guide
                 </Link>
                 <Link to="/color-palette-from-image" className="text-muted-foreground hover:text-foreground transition-colors">
                   Color Palette from Image

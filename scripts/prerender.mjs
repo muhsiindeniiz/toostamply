@@ -33,11 +33,32 @@ const BASE = 'https://www.toostamply.com';
 // ── Static route meta ──
 const routeMeta = {
   '/signatures': {
-    title: 'Free Email Signature Generator — Gmail, Outlook & Apple Mail (2025) | TooStamply',
-    description: 'Create professional email signatures for free. 6 templates, custom colors, social icons. Works with Gmail, Outlook, Apple Mail. No signup, no watermark.',
-    ogTitle: 'Free Email Signature Generator for Gmail & Outlook | TooStamply',
-    ogDescription: 'Professional email signatures in 60 seconds. 6 templates, free forever.',
+    title: 'Free Email Signature Generator — Gmail, Outlook & Apple Mail | TooStamply',
+    description: 'Free email signature generator for Gmail, Outlook & Apple Mail. 6 professional templates, custom colors, social media icons. No signup, no watermark. Create your HTML email signature in 60 seconds.',
+    ogTitle: 'Free Email Signature Generator — Gmail, Outlook & Apple Mail | TooStamply',
+    ogDescription: 'Create professional email signatures for Gmail, Outlook & Apple Mail. 6 free templates, custom colors, social icons. No signup, no watermark.',
     type: 'WebApplication',
+  },
+  '/email-signature-generator': {
+    title: 'Email Signature Generator — Free, No Signup | TooStamply',
+    description: 'The best free email signature generator. Create professional HTML email signatures for Gmail, Outlook, and Apple Mail in 60 seconds. 6 templates, custom colors, social media icons. No signup, no watermark, free forever.',
+    ogTitle: 'Email Signature Generator — Free, No Signup | TooStamply',
+    ogDescription: 'Create professional HTML email signatures for Gmail, Outlook & Apple Mail. Free, 6 templates, no signup.',
+    type: 'WebApplication',
+  },
+  '/free-email-signature': {
+    title: 'Free Email Signature — Create & Download Instantly | TooStamply',
+    description: 'Create a free email signature with no limits, no watermark, and no signup. Professional HTML templates for Gmail, Outlook, and Apple Mail. Custom colors, fonts, and social media icons. 100% free forever.',
+    ogTitle: 'Free Email Signature — No Watermark, No Signup | TooStamply',
+    ogDescription: 'Free email signatures for Gmail, Outlook, and Apple Mail. No watermark, no signup, no limits.',
+    type: 'WebApplication',
+  },
+  '/professional-email-signature-examples': {
+    title: 'Professional Email Signature Examples & Templates (2026) | TooStamply',
+    description: 'Browse 30+ professional email signature examples for business, students, freelancers, and executives. Copy-ready HTML templates for Gmail and Outlook. Free email signature generator included.',
+    ogTitle: 'Professional Email Signature Examples & Templates | TooStamply',
+    ogDescription: '30+ professional email signature examples for business, students, and freelancers. Free HTML templates for Gmail & Outlook.',
+    type: 'Article',
   },
   '/qr': {
     title: 'Free QR Code Generator — Create Custom QR Codes with Logo | QR Code Maker | TooStamply',
@@ -68,18 +89,24 @@ const routeMeta = {
     type: 'WebApplication',
   },
   '/how-to-add-to-gmail': {
-    title: 'How to Add an Email Signature in Gmail — Step-by-Step Guide (2025) | TooStamply',
-    description: 'Add a professional HTML email signature to Gmail in 3 steps. Free signature generator included.',
+    title: 'How to Add an Email Signature in Gmail — Step-by-Step Guide (2026) | TooStamply',
+    description: 'Add a professional HTML email signature to Gmail in 3 steps. Free signature generator included. Works with Gmail web and mobile. Complete step-by-step instructions for Gmail signatures.',
+    ogTitle: 'How to Add an Email Signature in Gmail (2026 Guide) | TooStamply',
+    ogDescription: 'Add a professional HTML signature to Gmail in 3 steps. Free signature generator included.',
     type: 'Article',
   },
   '/how-to-add-to-outlook': {
-    title: 'How to Create & Add Email Signature in Outlook (2025 Guide) | TooStamply',
-    description: 'Step-by-step guide to creating and adding a professional email signature in Outlook.',
+    title: 'How to Add an Email Signature in Outlook — Step-by-Step Guide (2026) | TooStamply',
+    description: 'Step-by-step guide to creating and adding a professional email signature in Outlook. Desktop, web, and mobile instructions. Free signature generator included. Works with all Outlook versions.',
+    ogTitle: 'How to Add an Email Signature in Outlook (2026 Guide) | TooStamply',
+    ogDescription: 'Add a professional signature to Outlook web, desktop, and mobile. Free generator included.',
     type: 'Article',
   },
   '/how-to-add-to-apple-mail': {
-    title: 'How to Add an Email Signature in Apple Mail — macOS Guide (2025) | TooStamply',
-    description: 'Add a custom HTML email signature to Apple Mail on Mac. Step-by-step guide.',
+    title: 'How to Add an Email Signature in Apple Mail — macOS Guide (2026) | TooStamply',
+    description: 'Add a custom HTML email signature to Apple Mail on Mac. Step-by-step guide with file path instructions, locking tips, and troubleshooting. Free signature generator included.',
+    ogTitle: 'How to Add an Email Signature in Apple Mail (2026 Guide) | TooStamply',
+    ogDescription: 'Install a custom HTML signature in Apple Mail on macOS. File-based method with locking instructions.',
     type: 'Article',
   },
   '/color-palette-from-image': {
@@ -275,7 +302,8 @@ const blogMeta = {
 
 // ── Build route list ──
 const staticRoutes = [
-  '/signatures', '/qr', '/palette', '/invoice', '/gradient',
+  '/signatures', '/email-signature-generator', '/free-email-signature', '/professional-email-signature-examples',
+  '/qr', '/palette', '/invoice', '/gradient',
   '/how-to-add-to-gmail', '/how-to-add-to-outlook', '/how-to-add-to-apple-mail',
   '/color-palette-from-image', '/tailwind-color-palette-generator',
   '/invoice/guide-freelancer', '/invoice/guide-small-business',

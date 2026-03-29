@@ -2,22 +2,44 @@ import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { seoData } from '@/lib/seoData';
 
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: 'How to Add an Email Signature in Outlook — Step-by-Step Guide (2026)',
+    description: seoData.outlook.description,
+    author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+    publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/how-to-add-to-outlook' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    name: 'How to Add an Email Signature in Outlook on the Web',
+    description: 'Step-by-step guide to adding a professional HTML email signature in Outlook web.',
+    totalTime: 'PT5M',
+    step: [
+      { '@type': 'HowToStep', name: 'Create your signature', text: 'Use TooStamply to design your signature. Click "Copy for Outlook" when done.' },
+      { '@type': 'HowToStep', name: 'Open Outlook Settings', text: 'Click the gear icon in Outlook web → View all Outlook settings.' },
+      { '@type': 'HowToStep', name: 'Go to Compose and Reply', text: 'In Settings, click Mail → Compose and reply.' },
+      { '@type': 'HowToStep', name: 'Create a new signature', text: 'Click "New signature", give it a name, then click inside the editor.' },
+      { '@type': 'HowToStep', name: 'Paste your signature', text: 'Press Ctrl+V (or Cmd+V on Mac) to paste your TooStamply signature.' },
+      { '@type': 'HowToStep', name: 'Set as default', text: 'Select your signature in the "For new messages" and "For replies/forwards" dropdowns.' },
+      { '@type': 'HowToStep', name: 'Save', text: 'Click the Save button to apply your changes.' },
+    ],
+  },
+];
+
 export default function OutlookGuidePage() {
   return (
     <>
       <Helmet>
         <title>{seoData.outlook.title}</title>
         <meta name="description" content={seoData.outlook.description} />
+        <meta name="keywords" content={seoData.outlook.keywords} />
         <link rel="canonical" href={seoData.outlook.canonical} />
-        <script type="application/ld+json">{JSON.stringify({
-          '@context': 'https://schema.org',
-          '@type': 'Article',
-          headline: 'How to Create & Add Email Signature in Outlook (2025 Guide)',
-          description: 'Step-by-step guide to creating and adding a professional email signature in Outlook. Desktop, web, and mobile instructions. Free signature generator included.',
-          author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
-          publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
-          mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/how-to-add-to-outlook' },
-        })}</script>
+        <script type="application/ld+json">{JSON.stringify(jsonLd[0])}</script>
+        <script type="application/ld+json">{JSON.stringify(jsonLd[1])}</script>
       </Helmet>
 
       <article className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-12">
@@ -202,12 +224,23 @@ export default function OutlookGuidePage() {
             signup required.
           </p>
           <Link
-            to="/"
-            className="inline-flex items-center text-primary font-medium hover:underline"
+            to="/signatures"
+            className="inline-flex items-center justify-center rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition-colors"
           >
-            Create your free signature at TooStamply &rarr;
+            Create your free Outlook signature &rarr;
           </Link>
         </section>
+
+        {/* Internal links */}
+        <nav className="mt-10 pt-8 border-t">
+          <p className="text-sm font-medium text-muted-foreground mb-3">Related guides</p>
+          <div className="flex flex-wrap gap-4 text-sm">
+            <Link to="/how-to-add-to-gmail" className="text-primary hover:underline">Gmail Email Signature Guide</Link>
+            <Link to="/how-to-add-to-apple-mail" className="text-primary hover:underline">Apple Mail Signature Guide</Link>
+            <Link to="/email-signature-generator" className="text-primary hover:underline">Free Email Signature Generator</Link>
+            <Link to="/professional-email-signature-examples" className="text-primary hover:underline">Professional Email Signature Examples</Link>
+          </div>
+        </nav>
       </article>
     </>
   );

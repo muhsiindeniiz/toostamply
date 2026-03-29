@@ -2,22 +2,46 @@ import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { seoData } from '@/lib/seoData';
 
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: 'How to Add an Email Signature in Apple Mail — macOS Guide (2026)',
+    description: seoData.appleMail.description,
+    author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+    publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/how-to-add-to-apple-mail' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    name: 'How to Install an HTML Email Signature in Apple Mail',
+    description: 'Step-by-step guide to installing a custom HTML email signature in Apple Mail on macOS.',
+    totalTime: 'PT15M',
+    step: [
+      { '@type': 'HowToStep', name: 'Generate and copy HTML', text: 'Use TooStamply to create your signature. Click "Copy HTML" to copy the raw HTML source.' },
+      { '@type': 'HowToStep', name: 'Open Apple Mail Signatures', text: 'In Apple Mail, go to Mail → Settings → Signatures tab.' },
+      { '@type': 'HowToStep', name: 'Create a placeholder signature', text: 'Select your email account, click +, name the signature, and type any placeholder text.' },
+      { '@type': 'HowToStep', name: 'Quit Apple Mail', text: 'Fully quit Apple Mail (Cmd+Q) before editing the signature file.' },
+      { '@type': 'HowToStep', name: 'Navigate to the Signatures folder', text: 'In Finder, press Cmd+Shift+G and enter ~/Library/Mail/V10/MailData/Signatures/' },
+      { '@type': 'HowToStep', name: 'Find and open the signature file', text: 'Sort by Date Modified and open the most recent .mailsignature file in a text editor.' },
+      { '@type': 'HowToStep', name: 'Replace the body with your HTML', text: 'Keep all header lines, delete everything after the blank line, and paste your TooStamply HTML.' },
+      { '@type': 'HowToStep', name: 'Save and lock the file', text: 'Save the file, then right-click → Get Info → check Locked to prevent Apple Mail from overwriting it.' },
+      { '@type': 'HowToStep', name: 'Reopen Apple Mail and test', text: 'Launch Apple Mail and compose a test email to verify your signature appears correctly.' },
+    ],
+  },
+];
+
 export default function AppleMailGuidePage() {
   return (
     <>
       <Helmet>
         <title>{seoData.appleMail.title}</title>
         <meta name="description" content={seoData.appleMail.description} />
+        <meta name="keywords" content={seoData.appleMail.keywords} />
         <link rel="canonical" href={seoData.appleMail.canonical} />
-        <script type="application/ld+json">{JSON.stringify({
-          '@context': 'https://schema.org',
-          '@type': 'Article',
-          headline: 'How to Add an Email Signature in Apple Mail — macOS Guide (2025)',
-          description: 'Add a custom HTML email signature to Apple Mail on Mac. Step-by-step guide with file path instructions. Free signature generator included.',
-          author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
-          publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
-          mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/how-to-add-to-apple-mail' },
-        })}</script>
+        <script type="application/ld+json">{JSON.stringify(jsonLd[0])}</script>
+        <script type="application/ld+json">{JSON.stringify(jsonLd[1])}</script>
       </Helmet>
 
       <article className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-12">
@@ -217,12 +241,23 @@ export default function AppleMailGuidePage() {
             no signup required.
           </p>
           <Link
-            to="/"
-            className="inline-flex items-center text-primary font-medium hover:underline"
+            to="/signatures"
+            className="inline-flex items-center justify-center rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition-colors"
           >
-            Create your free signature at TooStamply &rarr;
+            Create your free Apple Mail signature &rarr;
           </Link>
         </section>
+
+        {/* Internal links */}
+        <nav className="mt-10 pt-8 border-t">
+          <p className="text-sm font-medium text-muted-foreground mb-3">Related guides</p>
+          <div className="flex flex-wrap gap-4 text-sm">
+            <Link to="/how-to-add-to-gmail" className="text-primary hover:underline">Gmail Email Signature Guide</Link>
+            <Link to="/how-to-add-to-outlook" className="text-primary hover:underline">Outlook Signature Guide</Link>
+            <Link to="/email-signature-generator" className="text-primary hover:underline">Free Email Signature Generator</Link>
+            <Link to="/professional-email-signature-examples" className="text-primary hover:underline">Professional Email Signature Examples</Link>
+          </div>
+        </nav>
       </article>
     </>
   );

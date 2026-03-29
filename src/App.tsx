@@ -38,6 +38,9 @@ const QRCodeReaderPage = lazy(() => import('@/pages/QRCodeReaderPage'));
 const WiFiQRGeneratorPage = lazy(() => import('@/pages/WiFiQRGeneratorPage'));
 const QRBusinessCardPage = lazy(() => import('@/pages/QRBusinessCardPage'));
 const BulkQRGeneratorPage = lazy(() => import('@/pages/BulkQRGeneratorPage'));
+const EmailSignatureGeneratorPage = lazy(() => import('@/pages/EmailSignatureGeneratorPage'));
+const FreeEmailSignaturePage = lazy(() => import('@/pages/FreeEmailSignaturePage'));
+const ProfessionalEmailSignatureExamplesPage = lazy(() => import('@/pages/ProfessionalEmailSignatureExamplesPage'));
 
 /** Scrolls to top on every route change */
 function ScrollToTop() {
@@ -83,6 +86,9 @@ function App() {
               <Routes>
                 <Route path="/" element={<LandingPage />} />
                 <Route path="/signatures" element={<HomePage />} />
+                <Route path="/email-signature-generator" element={<EmailSignatureGeneratorPage />} />
+                <Route path="/free-email-signature" element={<FreeEmailSignaturePage />} />
+                <Route path="/professional-email-signature-examples" element={<ProfessionalEmailSignatureExamplesPage />} />
 
                 <Route path="/templates" element={<Navigate to="/signatures" replace />} />
                 <Route path="/how-to-add-to-gmail" element={<GmailGuidePage />} />
