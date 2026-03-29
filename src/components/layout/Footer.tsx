@@ -9,29 +9,17 @@ export function Footer() {
             &copy; 2026 TooStamply &middot; Free Developer &amp; Design Tools
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-8 sm:gap-16 text-sm">
-            {/* Popular Tools */}
+          <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-8 sm:gap-12 text-sm">
+            {/* QR Codes */}
             <div className="flex flex-col items-center gap-2">
-              <span className="font-medium text-foreground text-xs uppercase tracking-wider">Popular Tools</span>
+              <span className="font-medium text-foreground text-xs uppercase tracking-wider">QR Codes</span>
               <nav className="flex flex-col items-center gap-1.5">
-                <Link to="/qr" className="text-muted-foreground hover:text-foreground transition-colors">
-                  QR Code Generator
-                </Link>
-                <Link to="/qr-scanner" className="text-muted-foreground hover:text-foreground transition-colors">
-                  QR Code Scanner
-                </Link>
-                <Link to="/qr-code-reader" className="text-muted-foreground hover:text-foreground transition-colors">
-                  QR Code Reader
-                </Link>
-                <Link to="/wifi-qr-code-generator" className="text-muted-foreground hover:text-foreground transition-colors">
-                  WiFi QR Code Generator
-                </Link>
-                <Link to="/qr-code-business-card" className="text-muted-foreground hover:text-foreground transition-colors">
-                  QR Business Card Generator
-                </Link>
-                <Link to="/bulk-qr-code-generator" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Bulk QR Code Generator
-                </Link>
+                <Link to="/qr" className="text-muted-foreground hover:text-foreground transition-colors">QR Code Generator</Link>
+                <Link to="/qr-scanner" className="text-muted-foreground hover:text-foreground transition-colors">QR Code Scanner</Link>
+                <Link to="/qr-code-reader" className="text-muted-foreground hover:text-foreground transition-colors">QR Code Reader</Link>
+                <Link to="/wifi-qr-code-generator" className="text-muted-foreground hover:text-foreground transition-colors">WiFi QR Code Generator</Link>
+                <Link to="/qr-code-business-card" className="text-muted-foreground hover:text-foreground transition-colors">QR Business Card</Link>
+                <Link to="/bulk-qr-code-generator" className="text-muted-foreground hover:text-foreground transition-colors">Bulk QR Generator</Link>
               </nav>
             </div>
 
@@ -39,24 +27,25 @@ export function Footer() {
             <div className="flex flex-col items-center gap-2">
               <span className="font-medium text-foreground text-xs uppercase tracking-wider">Email Signatures</span>
               <nav className="flex flex-col items-center gap-1.5">
-                <Link to="/signatures" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Email Signature Generator
-                </Link>
-                <Link to="/email-signature-generator" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Free Email Signature Maker
-                </Link>
-                <Link to="/free-email-signature" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Free Email Signature
-                </Link>
-                <Link to="/professional-email-signature-examples" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Email Signature Examples
-                </Link>
-                <Link to="/how-to-add-to-gmail" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Gmail Signature Guide
-                </Link>
-                <Link to="/how-to-add-to-outlook" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Outlook Signature Guide
-                </Link>
+                <Link to="/signatures" className="text-muted-foreground hover:text-foreground transition-colors">Email Signature Generator</Link>
+                <Link to="/email-signature-generator" className="text-muted-foreground hover:text-foreground transition-colors">Free Email Signature Maker</Link>
+                <Link to="/free-email-signature" className="text-muted-foreground hover:text-foreground transition-colors">Free Email Signature</Link>
+                <Link to="/professional-email-signature-examples" className="text-muted-foreground hover:text-foreground transition-colors">Email Signature Examples</Link>
+                <Link to="/how-to-add-to-gmail" className="text-muted-foreground hover:text-foreground transition-colors">Gmail Signature Guide</Link>
+                <Link to="/how-to-add-to-outlook" className="text-muted-foreground hover:text-foreground transition-colors">Outlook Signature Guide</Link>
+              </nav>
+            </div>
+
+            {/* Color Palettes */}
+            <div className="flex flex-col items-center gap-2">
+              <span className="font-medium text-foreground text-xs uppercase tracking-wider">Color Palettes</span>
+              <nav className="flex flex-col items-center gap-1.5">
+                <Link to="/palette" className="text-muted-foreground hover:text-foreground transition-colors">Color Palette Generator</Link>
+                <Link to="/color-palette-generator" className="text-muted-foreground hover:text-foreground transition-colors">Palette Generator Guide</Link>
+                <Link to="/color-palette-from-image" className="text-muted-foreground hover:text-foreground transition-colors">Color Palette from Image</Link>
+                <Link to="/soft-autumn-color-palette" className="text-muted-foreground hover:text-foreground transition-colors">Soft Autumn Palette</Link>
+                <Link to="/pastel-color-palette" className="text-muted-foreground hover:text-foreground transition-colors">Pastel Color Palette</Link>
+                <Link to="/blue-color-palette" className="text-muted-foreground hover:text-foreground transition-colors">Blue Color Palette</Link>
               </nav>
             </div>
 
@@ -64,21 +53,12 @@ export function Footer() {
             <div className="flex flex-col items-center gap-2">
               <span className="font-medium text-foreground text-xs uppercase tracking-wider">More Tools</span>
               <nav className="flex flex-col items-center gap-1.5">
-                <Link to="/palette" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Color Palette Generator
-                </Link>
-                <Link to="/invoice" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Invoice Generator
-                </Link>
-                <Link to="/gradient" className="text-muted-foreground hover:text-foreground transition-colors">
-                  CSS Gradient Generator
-                </Link>
-                <Link to="/color-palette-from-image" className="text-muted-foreground hover:text-foreground transition-colors">
-                  Color Palette from Image
-                </Link>
-                <Link to="/blog" className="text-muted-foreground hover:text-foreground transition-colors">
-                  All Guides &amp; Blog
-                </Link>
+                <Link to="/invoice" className="text-muted-foreground hover:text-foreground transition-colors">Invoice Generator</Link>
+                <Link to="/gradient" className="text-muted-foreground hover:text-foreground transition-colors">CSS Gradient Generator</Link>
+                <Link to="/tailwind-color-palette-generator" className="text-muted-foreground hover:text-foreground transition-colors">Tailwind Color Palette</Link>
+                <Link to="/green-color-palette" className="text-muted-foreground hover:text-foreground transition-colors">Green Color Palette</Link>
+                <Link to="/deep-winter-color-palette" className="text-muted-foreground hover:text-foreground transition-colors">Deep Winter Palette</Link>
+                <Link to="/blog" className="text-muted-foreground hover:text-foreground transition-colors">All Guides &amp; Blog</Link>
               </nav>
             </div>
           </div>

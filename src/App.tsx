@@ -41,6 +41,14 @@ const BulkQRGeneratorPage = lazy(() => import('@/pages/BulkQRGeneratorPage'));
 const EmailSignatureGeneratorPage = lazy(() => import('@/pages/EmailSignatureGeneratorPage'));
 const FreeEmailSignaturePage = lazy(() => import('@/pages/FreeEmailSignaturePage'));
 const ProfessionalEmailSignatureExamplesPage = lazy(() => import('@/pages/ProfessionalEmailSignatureExamplesPage'));
+const ColorPaletteGeneratorPage = lazy(() => import('@/pages/ColorPaletteGeneratorPage'));
+const SoftAutumnColorPalettePage = lazy(() => import('@/pages/SoftAutumnColorPalettePage'));
+const DeepAutumnColorPalettePage = lazy(() => import('@/pages/DeepAutumnColorPalettePage'));
+const SoftSummerColorPalettePage = lazy(() => import('@/pages/SoftSummerColorPalettePage'));
+const DeepWinterColorPalettePage = lazy(() => import('@/pages/DeepWinterColorPalettePage'));
+const PastelColorPalettePage = lazy(() => import('@/pages/PastelColorPalettePage'));
+const BlueColorPalettePage = lazy(() => import('@/pages/BlueColorPalettePage'));
+const GreenColorPalettePage = lazy(() => import('@/pages/GreenColorPalettePage'));
 
 /** Scrolls to top on every route change */
 function ScrollToTop() {
@@ -95,8 +103,16 @@ function App() {
                 <Route path="/how-to-add-to-outlook" element={<OutlookGuidePage />} />
                 <Route path="/how-to-add-to-apple-mail" element={<AppleMailGuidePage />} />
                 <Route path="/palette" element={<PalettePage />} />
+                <Route path="/color-palette-generator" element={<ColorPaletteGeneratorPage />} />
                 <Route path="/color-palette-from-image" element={<ColorFromImageGuidePage />} />
                 <Route path="/tailwind-color-palette-generator" element={<TailwindPaletteGuidePage />} />
+                <Route path="/soft-autumn-color-palette" element={<SoftAutumnColorPalettePage />} />
+                <Route path="/deep-autumn-color-palette" element={<DeepAutumnColorPalettePage />} />
+                <Route path="/soft-summer-color-palette" element={<SoftSummerColorPalettePage />} />
+                <Route path="/deep-winter-color-palette" element={<DeepWinterColorPalettePage />} />
+                <Route path="/pastel-color-palette" element={<PastelColorPalettePage />} />
+                <Route path="/blue-color-palette" element={<BlueColorPalettePage />} />
+                <Route path="/green-color-palette" element={<GreenColorPalettePage />} />
                 <Route path="/qr" element={<QRPage />} />
                 <Route path="/qr-scanner" element={<QRScannerPage />} />
                 <Route path="/qr-code-reader" element={<QRCodeReaderPage />} />

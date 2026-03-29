@@ -15,11 +15,12 @@ export default function TailwindPaletteGuidePage() {
         <meta property="og:description" content={seo.description} />
         <meta property="og:url" content={seo.canonical} />
         <meta property="og:type" content="article" />
+        <meta name="keywords" content={seo.keywords} />
         <script type="application/ld+json">{JSON.stringify({
           '@context': 'https://schema.org',
           '@type': 'Article',
           headline: 'Tailwind CSS Color Palette Generator — Custom Colors from Image (Free)',
-          description: 'Generate custom Tailwind CSS color palettes from images. Get tailwind.config.js and Tailwind v4 @theme output with full shade scales. Free Tailwind color generator.',
+          description: seo.description,
           author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
           publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
           mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/tailwind-color-palette-generator' },
@@ -267,11 +268,23 @@ module.exports = {
           </p>
           <Link
             to="/palette"
-            className="inline-block rounded-lg bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors"
+            className="inline-flex items-center justify-center rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition-colors"
           >
             Try the Free Color Palette Generator &rarr;
           </Link>
         </div>
+
+        {/* Internal links */}
+        <nav className="pt-6 border-t">
+          <p className="text-sm font-medium text-muted-foreground mb-3">Explore more</p>
+          <div className="flex flex-wrap gap-4 text-sm">
+            <Link to="/color-palette-from-image" className="text-primary hover:underline">Color Palette from Image Guide</Link>
+            <Link to="/color-palette-generator" className="text-primary hover:underline">Color Palette Generator</Link>
+            <Link to="/soft-autumn-color-palette" className="text-primary hover:underline">Soft Autumn Color Palette</Link>
+            <Link to="/blue-color-palette" className="text-primary hover:underline">Blue Color Palette</Link>
+            <Link to="/green-color-palette" className="text-primary hover:underline">Green Color Palette</Link>
+          </div>
+        </nav>
       </article>
     </>
   );

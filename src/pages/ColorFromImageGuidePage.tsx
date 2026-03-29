@@ -15,14 +15,30 @@ export default function ColorFromImageGuidePage() {
         <meta property="og:description" content={seo.description} />
         <meta property="og:url" content={seo.canonical} />
         <meta property="og:type" content="article" />
+        <meta name="keywords" content={seo.keywords} />
         <script type="application/ld+json">{JSON.stringify({
           '@context': 'https://schema.org',
           '@type': 'Article',
-          headline: 'How to Extract a Color Palette from Any Image — Free Tool & Guide',
-          description: 'Extract colors from photos, logos, and artwork. Get HEX, RGB, HSL values. Export to Tailwind CSS, SCSS, Bootstrap. Free color palette extractor tool included.',
+          headline: 'Extract Color Palette from Image — Free Online Tool',
+          description: seo.description,
           author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
           publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
           mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/color-palette-from-image' },
+        })}</script>
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'HowTo',
+          name: 'How to Extract a Color Palette from an Image',
+          description: 'Step-by-step guide to extracting a color palette from any photo or artwork using TooStamply.',
+          totalTime: 'PT3M',
+          step: [
+            { '@type': 'HowToStep', name: 'Upload your image', text: 'Drag and drop a JPG, PNG, WebP, or SVG image onto the upload zone, or paste an image URL.' },
+            { '@type': 'HowToStep', name: 'Choose color count', text: 'Set the number of colors to extract (2–12) using the color count slider.' },
+            { '@type': 'HowToStep', name: 'Select an algorithm', text: 'Choose Dominant, Vibrant, Muted, or Balanced extraction algorithm.' },
+            { '@type': 'HowToStep', name: 'Review and edit colors', text: 'Click any swatch to edit colors manually. Reassign color roles as needed.' },
+            { '@type': 'HowToStep', name: 'Check WCAG contrast', text: 'Use the built-in WCAG checker to ensure your palette is accessible.' },
+            { '@type': 'HowToStep', name: 'Export your palette', text: 'Choose from 9 formats and copy the code to use in your project.' },
+          ],
         })}</script>
       </Helmet>
 
@@ -204,11 +220,23 @@ export default function ColorFromImageGuidePage() {
           </p>
           <Link
             to="/palette"
-            className="inline-block rounded-lg bg-primary px-6 py-3 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors"
+            className="inline-flex items-center justify-center rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition-colors"
           >
             Try the Free Color Palette Generator &rarr;
           </Link>
         </div>
+
+        {/* Internal links */}
+        <nav className="pt-6 border-t">
+          <p className="text-sm font-medium text-muted-foreground mb-3">Explore more</p>
+          <div className="flex flex-wrap gap-4 text-sm">
+            <Link to="/tailwind-color-palette-generator" className="text-primary hover:underline">Tailwind CSS Color Palette Generator</Link>
+            <Link to="/color-palette-generator" className="text-primary hover:underline">Color Palette Generator Guide</Link>
+            <Link to="/soft-autumn-color-palette" className="text-primary hover:underline">Soft Autumn Color Palette</Link>
+            <Link to="/pastel-color-palette" className="text-primary hover:underline">Pastel Color Palette</Link>
+            <Link to="/blue-color-palette" className="text-primary hover:underline">Blue Color Palette</Link>
+          </div>
+        </nav>
       </article>
     </>
   );
