@@ -67,6 +67,34 @@ const routeMeta = {
     ogDescription: 'Create free custom QR codes with logo, colors, shapes & frames. QR maker for URL, WiFi, vCard. PNG & SVG export. No signup.',
     type: 'WebApplication',
   },
+  '/qr-code-business-card': {
+    title: 'QR Code Business Card Generator — Free vCard & Contact QR | TooStamply',
+    description: 'Create a QR code for your business card that saves contact info directly to any phone. Free vCard QR generator with custom colors, logo, and shapes. No signup.',
+    ogTitle: 'Free QR Code Business Card Generator | TooStamply',
+    ogDescription: 'Generate a business card QR code with your contact info. Scan to save to phone. Free, no signup.',
+    type: 'WebApplication',
+  },
+  '/qr-code-reader': {
+    title: 'QR Code Reader — Scan & Decode QR Codes Online (Free) | TooStamply',
+    description: 'Read and decode any QR code online for free. Upload an image or use your camera to scan QR codes instantly. No app download required.',
+    ogTitle: 'Free Online QR Code Reader & Decoder | TooStamply',
+    ogDescription: 'Decode any QR code instantly. Upload image or use camera. Free online QR reader — no app needed.',
+    type: 'WebApplication',
+  },
+  '/qr-scanner': {
+    title: 'QR Code Scanner — Scan QR Codes Online Free | TooStamply',
+    description: 'Scan QR codes online using your camera or by uploading an image. Free QR scanner that works on any device — no app download needed.',
+    ogTitle: 'Free Online QR Code Scanner | TooStamply',
+    ogDescription: 'Scan QR codes with your camera or from an image. Works on any device, no app needed. Free.',
+    type: 'WebApplication',
+  },
+  '/bulk-qr-code-generator': {
+    title: 'Bulk QR Code Generator — Create Hundreds of QR Codes at Once (Free) | TooStamply',
+    description: 'Generate hundreds of QR codes in one go with the free bulk QR code generator. Upload a CSV, customize design, and download as ZIP. No signup required.',
+    ogTitle: 'Free Bulk QR Code Generator — CSV to QR Codes | TooStamply',
+    ogDescription: 'Upload a CSV and generate hundreds of custom QR codes at once. Download as ZIP. Free, no signup.',
+    type: 'WebApplication',
+  },
   '/palette': {
     title: 'Color Palette Generator from Image — Free, Export to Tailwind CSS & SCSS | TooStamply',
     description: 'Free color palette generator from image. Upload any photo and extract beautiful color palettes instantly. Export to Tailwind CSS, SCSS, CSS Variables, Bootstrap. WCAG contrast checker. No signup, no watermark.',
@@ -322,6 +350,13 @@ const routeMeta = {
     description: 'Guides, tutorials, and best practices for QR codes, email signatures, color palettes, invoices, and CSS gradients.',
     type: 'Blog',
   },
+  '/wifi-qr-code-generator': {
+    title: 'WiFi QR Code Generator — Share Your Password Instantly (Free) | TooStamply',
+    description: 'Create a WiFi QR code that connects devices to your network automatically. Free generator for restaurants, offices, Airbnbs. No signup required.',
+    ogTitle: 'Free WiFi QR Code Generator — No Signup | TooStamply',
+    ogDescription: 'Generate a WiFi QR code in seconds. Guests scan to connect — no typing needed. Free forever.',
+    type: 'WebApplication',
+  },
 };
 
 // ── Blog post meta ──
@@ -350,7 +385,7 @@ const blogMeta = {
     title: 'Link to QR Code — Convert Any URL to QR Code Instantly (Free) | TooStamply',
     description: 'Turn any link into a scannable QR code in seconds. Free URL to QR code converter with custom colors, logo, and frames.',
   },
-  'wifi-qr-code-generator-free': {
+  'wifi-qr-code-generator': {
     title: 'WiFi QR Code Generator — Share Your WiFi Password Instantly (Free) | TooStamply',
     description: 'Create a WiFi QR code that connects devices to your network automatically. Free generator for restaurants, offices, Airbnbs.',
   },
@@ -464,6 +499,11 @@ const staticRoutes = [
   '/gradient/ui-gradients', '/gradient/grabient', '/gradient/web-gradients',
   '/gradient/coolhue', '/gradient/buttons',
   '/blog',
+  '/wifi-qr-code-generator',
+  '/qr-code-business-card',
+  '/qr-code-reader',
+  '/qr-scanner',
+  '/bulk-qr-code-generator',
 ];
 
 const blogRoutes = Object.keys(blogMeta).map((slug) => `/blog/${slug}`);
