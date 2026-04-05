@@ -188,41 +188,27 @@ export default function LandingPage() {
           </p>
 
           <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
-            <Link
-              to="/signatures"
-              className="inline-flex items-center justify-center rounded-full bg-primary px-8 py-3 text-sm font-medium text-primary-foreground shadow hover:bg-primary/90 transition-colors"
-            >
-              Email Signatures
-              <ArrowRight className="ml-2 h-4 w-4" />
-            </Link>
-            <Link
-              to="/qr"
-              className="inline-flex items-center justify-center rounded-full border bg-secondary px-8 py-3 text-sm font-medium text-secondary-foreground shadow-sm hover:bg-secondary/80 transition-colors"
-            >
-              QR Codes
-              <ArrowRight className="ml-2 h-4 w-4" />
-            </Link>
-            <Link
-              to="/palette"
-              className="inline-flex items-center justify-center rounded-full border bg-secondary px-8 py-3 text-sm font-medium text-secondary-foreground shadow-sm hover:bg-secondary/80 transition-colors"
-            >
-              Color Palette
-              <ArrowRight className="ml-2 h-4 w-4" />
-            </Link>
-            <Link
-              to="/invoice"
-              className="inline-flex items-center justify-center rounded-full px-8 py-3 text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
-            >
-              Invoices
-              <ArrowRight className="ml-2 h-4 w-4" />
-            </Link>
-            <Link
-              to="/gradient"
-              className="inline-flex items-center justify-center rounded-full px-8 py-3 text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
-            >
-              Gradients
-              <ArrowRight className="ml-2 h-4 w-4" />
-            </Link>
+            {[
+              { to: '/signatures', label: 'Email Signatures', icon: Pen, primary: true },
+              { to: '/qr', label: 'QR Codes', icon: QrCode, primary: false },
+              { to: '/palette', label: 'Color Palette', icon: Palette, primary: false },
+              { to: '/invoice', label: 'Invoices', icon: FileText, primary: false },
+              { to: '/gradient', label: 'Gradients', icon: Blend, primary: false },
+            ].map(({ to, label, icon: Icon, primary }) => (
+              <Link
+                key={to}
+                to={to}
+                className={`group inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-medium shadow-sm border transition-all hover:-translate-y-0.5 hover:shadow-md ${
+                  primary
+                    ? 'bg-primary text-primary-foreground border-primary hover:bg-primary/90'
+                    : 'bg-card text-foreground border-border hover:border-primary/40 hover:bg-muted/60'
+                }`}
+              >
+                <Icon className="h-4 w-4 shrink-0" />
+                {label}
+                <ArrowRight className="h-3.5 w-3.5 opacity-50 group-hover:opacity-100 group-hover:translate-x-0.5 transition-all" />
+              </Link>
+            ))}
           </div>
 
           {/* Stats */}
