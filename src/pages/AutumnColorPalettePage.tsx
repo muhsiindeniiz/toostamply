@@ -47,7 +47,8 @@ const config = {
     { to: '/deep-autumn-color-palette', label: 'Deep Autumn Color Palette' },
     { to: '/warm-autumn-color-palette', label: 'Warm Autumn Color Palette' },
     { to: '/winter-color-palette', label: 'Winter Color Palette' },
-    { to: '/color-schemes', label: 'Color Schemes Guide' },
+    { to: '/spring-color-palette', label: 'Spring Color Palette' },
+    { to: '/color-schemes', label: 'Color Schemes Generator' },
     { to: '/color-palette-generator', label: 'Color Palette Generator' },
   ],
   faq: [

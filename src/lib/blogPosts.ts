@@ -4164,6 +4164,858 @@ TooStamply generates both Tailwind v3 and v4 output automatically.
 
 [Open Free CSS Gradient Generator →](/gradient)`,
   },
+
+  // ── New High-Priority SEO Posts ──
+  {
+    slug: 'google-qr-code-generator',
+    title: 'Google QR Code Generator — Free Alternative with More Features (2026)',
+    description: 'Looking for a Google QR code generator? Google no longer offers a free QR code tool. Here is the best free alternative with logo support, custom colors, 12 types, and no signup — plus a direct comparison.',
+    category: 'qr',
+    date: '2026-04-05',
+    readTime: '7 min',
+    keywords: ['google qr code generator', 'qr code generator google', 'google qr code', 'make qr code google', 'google qr generator', 'google qr code maker', 'free qr code generator', 'qr code generator free', 'qr code maker free no signup', 'best free qr code generator 2026'],
+    faq: [
+      { q: 'Does Google have a free QR code generator?', a: 'Google used to offer QR code generation inside Google Chrome and Google Sites, but it no longer has a dedicated free QR code generator tool. You can generate a simple QR code for a URL in the Chrome address bar (desktop), but it offers no customization — no colors, no logo, no shapes, and no download options beyond PNG.' },
+      { q: 'What is the best free alternative to Google QR code generator?', a: 'TooStamply is the best free alternative. It generates QR codes for 12 data types (URL, WiFi, vCard, WhatsApp, email, SMS, and more), supports logo upload, custom colors, 10 shape presets, 12 frame styles, and PNG/SVG download. No signup required and no watermarks.' },
+      { q: 'Can I create a QR code with my logo for free?', a: 'Yes. TooStamply supports logo upload completely free. Upload a PNG, SVG, or JPG logo and it will be embedded in the center of your QR code with automatic H-level error correction to ensure reliable scanning.' },
+      { q: 'Do QR codes created by free generators expire?', a: 'Static QR codes never expire — the data is encoded directly in the pattern. TooStamply generates static QR codes, so they work forever with no subscription needed. Dynamic QR codes (offered by paid services) can expire if you stop paying.' },
+      { q: 'How do I create a QR code for a Google Form, Google Doc, or Google Drive link?', a: 'Copy the shareable link from your Google Form, Google Doc, or Google Drive file, then paste it into TooStamply\'s QR code generator as a URL type. The resulting QR code will send anyone who scans it directly to that link.' },
+    ],
+    content: `## Does Google Have a QR Code Generator?
+
+Millions of people search for "Google QR code generator" every month expecting to find an official Google tool. Here's the reality: **Google does not have a dedicated QR code generator**.
+
+Google Chrome (desktop) does include a small QR code button in the address bar when you want to share the current page — but this generates a plain black-and-white QR code with zero customization options. You can't add a logo, change colors, choose shapes, add a frame, or download as SVG. It's a convenience feature, not a tool.
+
+So what do you use instead?
+
+## The Best Free Google QR Code Generator Alternative
+
+**[TooStamply QR Code Generator](/qr)** was built for exactly this use case — it's everything the Chrome QR button isn't:
+
+| Feature | Chrome QR button | TooStamply |
+|---|---|---|
+| Free | ✓ | ✓ |
+| No signup required | ✓ | ✓ |
+| URL QR codes | ✓ | ✓ |
+| Custom colors | ✗ | ✓ |
+| Logo upload | ✗ | ✓ |
+| Shape presets | ✗ | 10 shapes |
+| Frame styles | ✗ | 12 frames |
+| QR types | URL only | 12 types |
+| SVG export | ✗ | ✓ |
+| PNG resolution options | ✗ | 512–2048px |
+| WiFi, vCard, WhatsApp | ✗ | ✓ |
+
+## How to Create a QR Code for Google Services
+
+### QR Code for a Google Form
+1. Open your Google Form → click **Send**
+2. Copy the shareable link
+3. Go to [TooStamply QR Generator](/qr)
+4. Select **URL** type → paste your link
+5. Customize and download
+
+### QR Code for a Google Doc or Google Drive file
+1. Open your document → **File → Share → Copy link**
+2. Make sure sharing is set to "Anyone with the link"
+3. Paste the link into TooStamply → generate and download
+
+### QR Code for a Google Maps location
+1. Open Google Maps → search for the location
+2. Click **Share** → **Copy link**
+3. Paste into TooStamply → customize and download
+
+### QR Code for a Google Meet
+1. Copy the Google Meet URL from your calendar invite
+2. Paste into TooStamply as a URL type
+3. Download and share in your presentation or email
+
+### QR Code for Google Pay or Google Wallet
+Use TooStamply's **URL** type with your Google Pay payment link to create a branded payment QR code for your business.
+
+## Why Google Doesn't Offer a Full QR Code Generator
+
+QR code generation is done entirely in the browser (client-side JavaScript). There's no server processing needed. This is why free tools like TooStamply can offer full-featured QR code generators without charging you — and why Google hasn't bothered building one, since there's no revenue model in it.
+
+The paid QR code generator industry ($10–60/month for basic features) survives on the misconception that QR codes require server infrastructure. They don't.
+
+## How to Create a Branded QR Code in 5 Steps
+
+1. **Go to [TooStamply's QR Code Generator](/qr)** — no signup, opens instantly
+2. **Choose your QR type** — URL is most common; also supports WiFi, vCard, WhatsApp, email, SMS, phone, and more
+3. **Upload your logo** — PNG, SVG, or JPG up to 2MB
+4. **Pick colors and shape** — choose from 10 dot shapes, set foreground and background colors, enable gradients
+5. **Download PNG or SVG** — 512px for digital, 2048px for print, SVG for scalable vector use
+
+## QR Code Types Supported (All Free)
+
+- **URL** — Link to any website, Google Form, Google Doc, YouTube video
+- **WiFi** — Share network credentials for restaurants, offices, events
+- **vCard** — Save contact info directly to phone — perfect for business cards
+- **WhatsApp** — Open a WhatsApp conversation instantly
+- **Email** — Pre-fill recipient, subject, and body
+- **SMS** — Pre-fill recipient and message
+- **Phone** — Dial a number with one scan
+- **Google Maps** — Link to a location
+- **PDF** — Share documents by scanning
+- **Plain Text** — Encode any text string
+- **Instagram / Social** — Link to social profiles
+
+## QR Code for Google Business Profile
+
+If you have a Google Business Profile (formerly Google My Business), create a QR code that links directly to your review page to collect more Google reviews.
+
+1. Find your Google Maps review link (Google Business → Get more reviews → Copy link)
+2. Paste into TooStamply → URL type
+3. Add your business logo → download branded QR code
+4. Print on receipts, tables, packaging, or windows
+
+This is one of the highest-ROI uses of a QR code for local businesses.
+
+## Related Guides
+
+- [Free QR Code Generator — All Types](/qr) — the complete tool
+- [QR code with logo — free guide](/blog/free-qr-code-generator-with-logo) — add your brand logo
+- [WiFi QR code generator](/blog/wifi-qr-code-generator-free) — share passwords with a scan
+- [QR code for business cards](/blog/qr-code-for-business-card-free) — vCard QR codes that save contacts
+- [QR code design ideas](/blog/qr-code-design-ideas-shapes-colors) — shapes, colors, and frames
+- [Best free QR code generators 2026](/blog/best-free-qr-code-generator-2026) — feature comparison
+
+[Create your free QR code now →](/qr)`,
+  },
+
+  {
+    slug: 'invoice-template-generator-small-business',
+    title: 'Invoice Template Generator for Small Business — Free PDF, VAT & Multi-Currency (2026)',
+    description: 'Free invoice template generator for small businesses. Create professional PDF invoices with VAT, multi-currency support, and custom branding. 12 templates, no signup, no watermark. Everything FreshBooks and Invoice Simple charge for.',
+    category: 'invoice',
+    date: '2026-04-05',
+    readTime: '8 min',
+    keywords: ['invoice template generator small business', 'free invoice template small business', 'small business invoice generator', 'invoice maker small business', 'free invoice for small business', 'business invoice template free', 'invoice software small business free', 'simple invoice generator free', 'professional invoice template free', 'invoice template pdf free download'],
+    faq: [
+      { q: 'What should a small business invoice include?', a: 'A complete small business invoice must include: your business name and address, your client\'s name and address, a unique invoice number, invoice date and payment due date, an itemized list of goods or services with quantities and unit prices, subtotal, any applicable taxes (VAT, GST, sales tax) as separate line items, the final total amount due, payment terms (e.g. Net 30), and your preferred payment method or bank details.' },
+      { q: 'Is there a completely free invoice generator for small businesses?', a: 'Yes — TooStamply is 100% free with no hidden limits. It supports unlimited invoices, custom branding (logo + color), VAT and multi-tax lines, 50+ currencies, 12 professional templates, PDF download, invoice history, and shareable invoice links. No signup required, no watermark, and your data stays in your browser.' },
+      { q: 'How do I add VAT to my small business invoice?', a: 'In TooStamply\'s invoice generator, scroll to the tax section and enable up to two tax lines. Enter a label (e.g., "VAT 20%") and the percentage rate. The tax amount is calculated automatically and added to the total. You can add one tax for VAT and a second for a local or state tax if needed.' },
+      { q: 'Can I invoice international clients in their currency?', a: 'Yes. TooStamply supports 50+ world currencies including USD, EUR, GBP, JPY, CAD, AUD, INR, CHF, and many more. Invoicing clients in their local currency reduces payment friction and speeds up collection.' },
+      { q: 'How do I number my invoices correctly?', a: 'Use a consistent numbering system such as INV-0001, INV-0002 or year-based like 2026-001, 2026-002. Never reuse invoice numbers. Sequential numbering makes record-keeping easier and is often required for VAT compliance. TooStamply auto-increments your invoice number each time you create a new invoice.' },
+      { q: 'What is the difference between an invoice and a receipt?', a: 'An invoice is sent before or at the time of payment — it is a request for payment. A receipt is issued after payment is received — it confirms the transaction is complete. Both should reference the same invoice number for easy reconciliation.' },
+    ],
+    content: `## Why Small Businesses Overpay for Invoicing Software
+
+FreshBooks starts at $19/month. QuickBooks at $35/month. Invoice Simple at $20/month. Wave embeds ads in your invoices. Stripe requires a developer.
+
+For a small business sending 10–50 invoices per month, none of this is necessary. A professional invoice requires:
+
+- Your business details and logo
+- Your client's details
+- Line items with quantities and prices
+- Tax calculation
+- Payment terms
+
+That's it. Everything a $35/month subscription does, a free browser-based tool can do just as well.
+
+**[TooStamply's Invoice Generator](/invoice)** handles all of this — free, with no account required.
+
+## What a Complete Small Business Invoice Must Include
+
+A legally valid invoice for most jurisdictions requires:
+
+### Required Elements
+| Field | Notes |
+|---|---|
+| **Your business name & address** | Must match your registered business name |
+| **Client name & address** | Full legal name for B2B invoices |
+| **Invoice number** | Unique, sequential — never reuse |
+| **Invoice date** | Date of issue |
+| **Payment due date** | e.g., "Due 30 days from invoice date" |
+| **Line items** | Description, quantity, unit price |
+| **Subtotal** | Before taxes |
+| **Tax lines** | VAT, GST, or sales tax as separate line items |
+| **Total due** | In the invoiced currency |
+| **Payment method** | Bank details, PayPal, Stripe link, check |
+
+### For VAT-Registered Businesses
+Add your **VAT registration number** (EU, UK, Australia, Canada). Without it, your client cannot reclaim the VAT — and they'll ask for a corrected invoice, causing payment delays.
+
+### For US Businesses
+Include your **EIN** (Employer Identification Number) on formal invoices. While not always legally required, it's standard practice for B2B invoicing and is needed if clients issue 1099 forms.
+
+## How to Set Up Your Invoice Template in Under 5 Minutes
+
+1. **Open [TooStamply Invoice Generator](/invoice)** — no account, no download
+2. **Upload your logo** — PNG or SVG with transparent background works best
+3. **Set your brand color** — enter your hex code for a consistent look
+4. **Choose your template** — 12 designs from Classic to Modern to Bold
+5. **Add your business details** — saved automatically for future invoices
+6. **Fill line items** — description, quantity, price; subtotal calculates instantly
+7. **Add tax lines** — label + percentage for VAT, GST, or sales tax
+8. **Set payment terms** — Net 15, Net 30, or custom terms
+9. **Download PDF** — professional, ready to send
+
+Your business details are saved in your browser's local storage — every time you return, they're pre-filled automatically.
+
+## Invoice Numbering Best Practices
+
+### Sequential Format (most common)
+\`\`\`
+INV-0001
+INV-0002
+INV-0003
+\`\`\`
+
+### Year-Based Format (for annual record-keeping)
+\`\`\`
+2026-001
+2026-002
+2026-003
+\`\`\`
+
+### Client-Based Format (for multiple clients)
+\`\`\`
+ACME-2026-001
+JONES-2026-001
+\`\`\`
+
+**Never reuse invoice numbers.** This creates accounting confusion and can cause issues with VAT compliance audits. TooStamply auto-increments invoice numbers — you just set the starting point.
+
+## VAT and Tax: How to Handle It Correctly
+
+### EU VAT Rules
+- VAT must appear as a separate line item on every B2B invoice
+- Include your VAT registration number and your client's VAT number for EU cross-border invoices
+- The VAT rate depends on the service type and customer location (OSS rules for digital services)
+
+### UK VAT (Post-Brexit)
+- Same format requirement: VAT as a separate line, VAT number on invoice
+- UK VAT numbers start with "GB"
+
+### US Sales Tax
+- Rules vary by state and county
+- Many states exempt services from sales tax but require it on physical goods
+- Some states (Oregon, Montana, Delaware, New Hampshire) have no sales tax at all
+
+### Australia GST
+- 10% GST applies to most goods and services
+- Must show GST amount separately on tax invoices over AUD $82.50
+
+**TooStamply supports two independent tax lines per invoice.** Add "VAT 20%" and "Local tax 2%" as separate lines — totals calculate automatically.
+
+## Multi-Currency Invoicing for International Clients
+
+Sending invoices in your client's local currency:
+
+- **Reduces friction** — no currency conversion for the client
+- **Speeds up payment** — clarity on exact amount due
+- **Looks professional** — shows you understand international business
+
+### Supported Currencies (50+)
+USD, EUR, GBP, JPY, CAD, AUD, CHF, INR, BRL, MXN, SGD, HKD, NOK, SEK, DKK, NZD, ZAR, AED, and many more.
+
+### Currency Note Best Practice
+Include a note on foreign currency invoices:
+> *"Amount in EUR. Based on EUR/USD rate of 1.08 as of [invoice date]. Payment should be made in the invoiced currency."*
+
+This prevents disputes about exchange rate fluctuations between invoice date and payment date.
+
+## Choosing the Right Invoice Template
+
+| Business Type | Recommended Template |
+|---|---|
+| Law / Consulting | Classic or Elegant — clean, authoritative |
+| Design / Creative | Modern or Bold — personality, color |
+| Tech / SaaS | Minimal — whitespace, geometric |
+| Construction / Trades | Simple or Standard — straightforward |
+| Retail / Product | Professional — clear itemization |
+| Freelance / Solo | Compact or Clean — efficient, personal |
+
+## How to Follow Up on Unpaid Invoices
+
+### Day 1 (Invoice sent)
+Send the invoice with a friendly note: *"Please let me know if you have any questions before the due date."*
+
+### Day 30 (Due date)
+If unpaid: *"This invoice is now due. Please let me know if payment is on its way or if you need another copy."*
+
+### Day 37 (+7 days late)
+More direct: *"Invoice INV-0042 is 7 days overdue. Please arrange payment by [date] to avoid a late fee."*
+
+### Day 44 (+14 days late)
+Reference your late fee clause: *"As per our payment terms, a 1.5% monthly late fee has been applied. The new balance is [amount]."*
+
+### Day 60+
+Consider a formal demand letter or small claims court for persistent non-payment.
+
+**Prevention tip:** Get a 50% deposit upfront for new clients and project work. This filter alone eliminates most payment problems.
+
+## Free Invoice Generator vs. Paid Alternatives — Feature Comparison
+
+| Feature | TooStamply | FreshBooks | Invoice Simple | Wave |
+|---|---|---|---|---|
+| Price | **Free** | $19/mo | $20/mo | Free (ads) |
+| Signup required | No | Yes | Yes | Yes |
+| Invoice limit | Unlimited | Unlimited | 3 (free) | Unlimited |
+| Custom logo | ✓ | ✓ | ✗ (free) | ✓ |
+| VAT/tax lines | 2 lines | ✓ | ✓ | ✓ |
+| Multi-currency | 50+ | ✓ | ✓ | Limited |
+| PDF download | Instant | ✓ | ✓ | ✓ |
+| No watermark | ✓ | ✓ | ✗ (free) | ✗ (ads) |
+| Local storage only | ✓ | ✗ | ✗ | ✗ |
+| Templates | 12 | 4 | 5 | 3 |
+
+## Related Invoice Resources
+
+- [Free Invoice Generator](/invoice) — create your first invoice now
+- [Freelancer Invoice Guide](/invoice/guide-freelancer) — payment terms, late fees, contracts
+- [How to Make an Invoice](/how-to-make-an-invoice) — step-by-step tutorial
+- [Free Invoice Template Download](/invoice-template) — browse all 12 templates
+- [Free Invoice Generator for Freelancers 2026](/blog/free-invoice-generator-for-freelancers-2026) — freelancer-specific advice
+
+[Create your free small business invoice →](/invoice)`,
+  },
+
+  {
+    slug: 'pink-color-palette-hex-codes',
+    title: 'Pink Color Palette — Every Shade of Pink with HEX Codes (2026)',
+    description: 'Complete pink color palette with HEX codes for every shade: hot pink, blush, baby pink, dusty rose, magenta, rose gold, bubblegum, and more. Color combinations, design tips, and use cases for fashion, beauty, and branding.',
+    category: 'palette',
+    date: '2026-04-05',
+    readTime: '8 min',
+    keywords: ['pink color palette', 'shades of pink', 'pink color palette hex codes', 'pink color scheme', 'hot pink hex code', 'baby pink hex code', 'blush pink hex code', 'dusty rose hex code', 'pastel pink palette', 'pink aesthetic color palette'],
+    faq: [
+      { q: 'What is the HEX code for hot pink?', a: 'The standard HEX code for hot pink is #FF69B4. This is the most widely used hot pink — vivid, energetic, and eye-catching. Related shades: Deep Hot Pink #FF1493, Neon Hot Pink #FF007F.' },
+      { q: 'What is the HEX code for baby pink?', a: 'Baby pink HEX code is #F4C2C2. It\'s a very pale, desaturated warm pink that reads as soft and gentle. Alternative baby pink tones: #FFD1DC (slightly warmer), #FADADD (slightly cooler).' },
+      { q: 'What is the HEX code for blush pink?', a: 'Blush pink HEX code is #FFADB0. It\'s a soft, slightly warm pink between baby pink and salmon. Also used: #DE7C8A (deeper blush), #F2B8B8 (lighter blush).' },
+      { q: 'What is the HEX code for dusty rose?', a: 'Dusty rose HEX code is #DCAE96. It\'s a muted, brownish-pink with earthy warmth — quite different from other pinks. Dusty rose has low saturation and reads as an earthy neutral in many contexts.' },
+      { q: 'What colors go with pink?', a: 'Pink pairs beautifully with: white (clean, fresh), gold (luxurious), navy blue (sophisticated), charcoal/black (bold, modern), sage green (natural, feminine), and cream (soft, warm). For bold combinations: pink + yellow, pink + electric blue, or pink + dark purple create high-impact palettes.' },
+      { q: 'What is rose gold color in HEX?', a: 'Rose gold HEX code is approximately #B76E79 or #E8B4B8 for a lighter tone. Rose gold is a warm, metallic pink with gold undertones — distinct from dusty rose (which is browner) and blush (which is softer and cooler).' },
+    ],
+    content: `## The Complete Pink Color Palette with HEX Codes
+
+Pink is not one color — it's a family of dozens. From the palest whisper of baby pink to the electric intensity of magenta, the pink spectrum spans warm, cool, muted, vivid, pastel, and bold territories. This guide covers every major shade of pink with accurate HEX codes, RGB values, and design context.
+
+---
+
+## Core Pink Shades — HEX Codes
+
+### Hot Pink
+**HEX: #FF69B4** | RGB: 255, 105, 180
+The most iconic pink — bold, high-energy, and instantly recognizable. Associated with Y2K fashion, Barbie, and pop culture. Use for high-impact marketing, calls to action, and youth-oriented brands.
+
+### Rose (Pure Pink)
+**HEX: #FF007F** | RGB: 255, 0, 127
+Pure, saturated rose — the most vivid non-neon pink. Deeply romantic and intense. Used in Valentine's Day design, luxury beauty branding, and bold fashion.
+
+### Blush Pink
+**HEX: #FFADB0** | RGB: 255, 173, 176
+Soft, warm pink — delicate and elegant. A perennial favorite for weddings, skincare branding, and feminine UI design. Close to skin tone with a warm cast.
+
+### Baby Pink
+**HEX: #F4C2C2** | RGB: 244, 194, 194
+Very pale, gentle pink — innocence and softness. Classic for baby showers, nurseries, and delicate branding. Has warm undertones despite its lightness.
+
+### Dusty Rose
+**HEX: #DCAE96** | RGB: 220, 174, 150
+Muted warm pink-brown — vintage, sophisticated, earthy. Very different from other pinks — sits between pink and tan. Beloved in boho, rustic, and autumn-adjacent aesthetics.
+
+### Bubblegum Pink
+**HEX: #FFC1CC** | RGB: 255, 193, 204
+Sweet, playful light pink — fun, youthful, candy-like. Common in confectionery, children's brands, and kawaii aesthetics.
+
+### Magenta
+**HEX: #FF00FF** | RGB: 255, 0, 255
+Pure magenta — the most vivid and bold pink, bordering on purple. A CMYK primary color. Used in print design, tech branding (T-Mobile), and digital media.
+
+### Carnation Pink
+**HEX: #FFA6C9** | RGB: 255, 166, 201
+Warm medium pink — bright yet soft, like a carnation flower. Sits between baby pink and hot pink. Versatile for fashion and floral design.
+
+### Salmon Pink
+**HEX: #FF91A4** | RGB: 255, 145, 164
+Warm, orange-tinted pink — the bridge between pink and coral. Popular in coastal, Mediterranean, and summer-themed design.
+
+### Rose Gold
+**HEX: #B76E79** | RGB: 183, 110, 121
+Metallic-inspired warm pink with golden depth. The defining color of 2016–2020 tech aesthetics (iPhone rose gold). Still strong in luxury beauty and premium branding.
+
+### Millennial Pink
+**HEX: #F4C2B2** | RGB: 244, 194, 178
+The iconic 2010s pink — warm, sandy, and desaturated. More orange-tan than traditional pink. Defined a decade of Instagrammable branding and interior design.
+
+### Pastel Pink
+**HEX: #FFD1DC** | RGB: 255, 209, 220
+Very light, cool-leaning pastel pink — ethereal and dreamy. Common in anime aesthetics, soft girl fashion, and cloud-themed design.
+
+### Neon Pink / Electric Pink
+**HEX: #FF003F** | RGB: 255, 0, 63
+Ultra-vivid, glowing pink approaching red. Used for rave, EDM, cyberpunk, and neon sign aesthetics. Extremely high visibility.
+
+### Deep Pink (Fuchsia)
+**HEX: #C71585** | RGB: 199, 21, 133
+Dark, vivid pink-magenta. The named CSS color "mediumvioletred". Rich and jewel-like — used in luxury cosmetics and fashion.
+
+---
+
+## Pink Color Combinations That Work
+
+### 1. Romantic Bridal Palette
+- Blush Pink #FFADB0 + Dusty Rose #DCAE96 + Ivory #FFFFF0 + Gold #FFD700
+*Perfect for: wedding design, invitations, floral branding*
+
+### 2. Bold Pop Art Palette
+- Hot Pink #FF69B4 + Electric Yellow #FFFF00 + Black #000000
+*Perfect for: streetwear, posters, social media campaigns*
+
+### 3. Soft Feminine UI
+- Baby Pink #F4C2C2 + Lavender #E6E6FA + White #FFFFFF + Pale Gold #F0D080
+*Perfect for: beauty apps, wellness brands, lifestyle blogs*
+
+### 4. Modern Luxury
+- Rose Gold #B76E79 + Champagne #F7E7CE + Dark Charcoal #333333
+*Perfect for: premium packaging, jewelry, cosmetics*
+
+### 5. Vibrant Gen Z
+- Neon Pink #FF003F + Neon Green #39FF14 + Black #000000
+*Perfect for: streetwear, gaming, tech brands targeting under-25s*
+
+### 6. Boho Natural
+- Dusty Rose #DCAE96 + Terracotta #E07854 + Sage Green #8FAF8F + Cream #F5F0E8
+*Perfect for: artisan brands, festival aesthetics, earthy design*
+
+---
+
+## How to Use Pink in Branding
+
+### Cool Pink vs. Warm Pink
+**Cool pinks** (rose, magenta, carnation) have blue undertones. They read as more sophisticated, intense, and modern.
+**Warm pinks** (salmon, blush, dusty rose, millennial pink) have yellow or orange undertones. They read as welcoming, earthy, and soft.
+
+Mismatching pink types in a palette creates visual tension. Keep all your pinks either cool or warm for cohesion.
+
+### Pink + Neutral Pairings
+- **Pink + White** = fresh, clean, innocent
+- **Pink + Cream/Ivory** = warm, romantic, vintage
+- **Pink + Charcoal** = sophisticated, modern, balanced
+- **Pink + Black** = bold, high-contrast, edgy
+- **Pink + Gold** = luxurious, celebratory, premium
+
+### When Pink Reads as Feminine (and When It Doesn't)
+Baby pink and bubblegum pink carry the strongest "feminine" cultural associations. Neon pink, magenta, and hot pink are increasingly gender-neutral in modern design. Dusty rose reads more as a "sophisticated neutral" than as a gendered color in contemporary contexts.
+
+---
+
+## Pink in Different Design Industries
+
+### Beauty & Cosmetics
+Pink is the most used color in beauty branding worldwide. Glossier (millennial pink), Charlotte Tilbury (rose gold), and Kylie Cosmetics (hot pink) have each built visual identities around specific pink tones.
+
+### Fashion Design
+Every season features pink in some form. Spring/Summer collections lean toward hot pink, fuchsia, and coral-pink. Autumn/Winter collections use dusty rose, mauve, and deep pink. Pink palettes are essential reference for textile and apparel designers.
+
+### Interior Design
+Dusty pink and blush are perennial favorites for bedrooms and living rooms. They add warmth without the aggression of red or the starkness of white. Paired with warm white and natural materials, pink interiors feel serene and timeless.
+
+### Digital & UI Design
+Pink CTAs increase click-through rates in A/B tests for beauty and lifestyle brands. Hot pink as a primary action color (buttons, links) works particularly well for brands targeting female audiences. Baby pink and blush backgrounds convey softness in beauty apps and wellness platforms.
+
+---
+
+## Extract Your Own Pink Palette from an Image
+
+Upload any image — a floral photograph, a fashion mood board, a pink sunset — to [TooStamply's Color Palette Generator](/palette) and extract the exact pink shades present in your image. Get HEX, RGB, and HSL values. Export to Tailwind CSS, SCSS variables, or CSS custom properties.
+
+---
+
+## Related Color Resources
+
+- [Pink Color Palette — Swatches & Combinations](/pink-color-palette) — interactive pink palette tool
+- [Pastel Color Palette — HEX Codes & Schemes](/pastel-color-palette) — pastels including baby pink and lavender
+- [Soft Summer Color Palette](/soft-summer-color-palette) — muted, cool pinks for summer palettes
+- [Soft Autumn Color Palette](/soft-autumn-color-palette) — warm, earthy rose and dusty pink tones
+- [Color Palette Generator from Image](/palette) — extract pink shades from any photo
+- [Color Schemes Generator](/color-schemes) — build complete schemes around any pink
+
+[Open Pink Color Palette Tool →](/pink-color-palette)`,
+  },
+
+  {
+    slug: 'soft-summer-color-palette-guide',
+    title: 'Soft Summer Color Palette — Complete Guide, HEX Codes & What Colors to Wear (2026)',
+    description: 'The complete soft summer color palette guide: muted lavender, dusty blue, blush pink, sage gray. HEX codes, what colors go with soft summer, fashion guide, interior design ideas, and wedding palette inspiration.',
+    category: 'palette',
+    date: '2026-04-05',
+    readTime: '9 min',
+    keywords: ['soft summer color palette', 'soft summer colors', 'what colors go with soft summer', 'soft summer palette hex codes', 'soft summer fashion colors', 'soft summer vs cool summer', 'soft summer color analysis', 'soft summer wedding palette', 'soft summer interior design', 'soft summer makeup colors'],
+    faq: [
+      { q: 'What colors go with soft summer?', a: 'Soft summer colors pair best with other muted, cool, desaturated tones. The best combinations are: dusty blue + blush pink + sage gray, lavender + powder blue + rose gray, and soft teal + muted mauve + dusty white. Avoid warm, vivid, or dark colors — they overwhelm the soft summer palette. Black is too harsh; opt for charcoal or soft navy instead.' },
+      { q: 'What are the soft summer colors to wear?', a: 'Soft summer clothing colors include: soft lavender, dusty blue, blush pink, sage gray, muted mauve, powder blue, rose gray, soft teal, dusty rose (cool-leaning), and soft greige. The key rule: every color should feel muted, hazy, and cool-toned. Avoid vivid, warm, or dark colors.' },
+      { q: 'What is the difference between soft summer and cool summer?', a: 'Soft summer is the most muted sub-season of summer — the lowest contrast, the most grayed-down tones. Cool summer (also called True Summer or Light Summer) can have slightly more saturation and slightly more contrast. Soft summer is softest of all. Both are cool-toned.' },
+      { q: 'What makeup colors suit a soft summer?', a: 'Soft summer makeup: foundation with pink or neutral undertones, muted rose or dusty mauve blush, cool-toned eyeshadows (lavender, taupe, soft blue-gray), dusty rose or muted berry lip colors. Avoid warm bronzers, coral lips, and warm golden eyeshadows — these clash with soft summer\'s cool muted quality.' },
+      { q: 'What is a soft summer wedding palette?', a: 'A soft summer wedding palette typically includes dusty blue bridesmaids, blush pink florals, lavender accents, and sage green foliage on white or cream. These colors are among the most popular wedding combinations worldwide because they photograph beautifully in natural light and feel timeless.' },
+      { q: 'How is soft summer different from soft autumn?', a: 'Soft summer is cool-toned with blue or pink undertones — colors feel crisp and misty. Soft autumn is warm-toned with yellow or orange undertones — colors feel earthy and hazy. Both are muted and low-contrast, but soft summer leans cool while soft autumn leans warm.' },
+    ],
+    content: `## What Is the Soft Summer Color Palette?
+
+The soft summer color palette is one of 12 seasonal color analysis "seasons" — a system used in fashion, personal styling, interior design, and branding. It belongs to the Summer family (cool, light tones) and is distinguished by being the **most muted** of all the summer sub-seasons.
+
+Think of soft summer colors as the palette of a misty coastal morning — cool, hazy, dusty, and elegant. Every color is toned down with gray, creating a soft, watercolor-like quality.
+
+**Defining characteristics:**
+- Cool undertones (blue, pink, or neutral — never warm/yellow)
+- Low to medium value (light to medium depth — no very dark colors)
+- Low saturation (all colors grayed-down — no vivid or bright tones)
+- Low contrast between colors (they blend into each other softly)
+- Dusty, hazy quality — like looking through soft focus
+
+---
+
+## Soft Summer HEX Codes
+
+| Color Name | HEX | Description |
+|---|---|---|
+| Soft Lavender | **#B8A9C9** | Cool muted purple — the defining soft summer color |
+| Dusty Blue | **#9FB8B8** | Grayed cool blue — calm and sophisticated |
+| Blush Pink | **#D4A5B5** | Cool muted rose — soft and elegant |
+| Sage Gray | **#B5C4C1** | Cool sage with a gray undertone |
+| Muted Mauve | **#C8B8D4** | Cool gray-purple — quiet and refined |
+| Powder Blue | **#A8B8C8** | Light, hazy blue — airy and serene |
+| Rose Gray | **#C4B5B8** | Cool dusty pink-gray — versatile neutral |
+| Steel Teal | **#8FA8A8** | Deep muted teal-blue — grounding accent |
+| Dusty Blush | **#D4C4CC** | Pale cool pink — lightest soft summer tone |
+
+---
+
+## What Colors Go with Soft Summer?
+
+### Rule 1: Stay Muted
+Every color you combine with soft summer must be muted. Vivid, saturated colors will overwhelm the palette. A vivid red next to soft lavender looks jarring — a muted mauve-red works.
+
+### Rule 2: Stay Cool
+Warm colors (oranges, golden yellows, warm browns) clash with soft summer's cool base. Use warm-neutrals only in their most muted, grayed-down form.
+
+### Rule 3: Avoid High Contrast
+Soft summer is a low-contrast palette. Black is too harsh — use soft charcoal #555560 or dark slate navy instead. Pure white can work in small amounts; off-white or linen white (#F4F2F0) is softer.
+
+### Best Soft Summer Color Combinations
+
+**Combination 1: Coastal Mist**
+Dusty Blue #9FB8B8 + Powder Blue #A8B8C8 + Soft White #F2F2F4
+*Perfect for: bathroom interiors, spa branding, summer fashion*
+
+**Combination 2: Romantic Garden**
+Soft Lavender #B8A9C9 + Blush Pink #D4A5B5 + Sage Gray #B5C4C1
+*Perfect for: wedding palette, florists, beauty branding*
+
+**Combination 3: Evening Dusk**
+Muted Mauve #C8B8D4 + Rose Gray #C4B5B8 + Steel Teal #8FA8A8
+*Perfect for: editorial fashion, mood-board design*
+
+**Combination 4: Soft Summer Core**
+Soft Lavender + Dusty Blue + Blush Pink + Sage Gray + Muted Mauve
+*The classic five-color soft summer palette*
+
+---
+
+## Soft Summer Fashion Guide
+
+### Colors to Wear
+- **Tops:** Soft lavender, dusty blue, powder blue, blush pink, rose gray, pale sage
+- **Bottoms:** Muted mauve, sage gray, soft greige, dusty blue, slate
+- **Outerwear:** Dusty blue, cool gray, muted lavender, soft charcoal
+- **Accessories:** Dusty rose, soft silver, muted lavender, powder blue
+
+### Colors to Avoid
+- Warm oranges, golden yellows, camel — too warm
+- Black — too harsh (use soft charcoal or slate navy)
+- Vivid red, electric blue, bright green — too saturated
+- Coral, peach, rust — too warm and too vivid
+- Pure white — slightly too stark (use off-white or ivory)
+
+### Fabric Texture Tips
+Soft summer's muted palette works best with:
+- **Matte fabrics** — linen, cotton, cashmere, jersey
+- **Soft textures** — velvet (in muted tones), brushed wool
+- **Sheen in moderation** — soft satin (not high-gloss), dull silk
+
+High-gloss fabrics amplify the color's intensity — the opposite of what soft summer needs.
+
+---
+
+## Soft Summer Makeup
+
+### Foundation
+Look for foundations with pink, rose, or neutral undertones. Avoid yellow-toned foundations which create a warm/sallow effect on soft summer complexions.
+
+### Blush
+- Muted dusty rose
+- Soft mauve-pink
+- Cool berry-rose
+Avoid: warm coral, peach, orange-toned blushes
+
+### Eyeshadow
+- Soft lavender
+- Dusty taupe-pink
+- Cool mauve
+- Soft blue-gray
+- Pale sage
+Avoid: bronze, copper, warm gold, warm brown
+
+### Lip
+- Dusty rose
+- Muted berry
+- Soft cool pink
+- Mauve-nude
+Avoid: warm brick-red, coral, orange-red, warm nude
+
+### Highlighter
+Opt for cool-toned, pearl or champagne-pink highlighters. Avoid warm bronze or gold highlighters.
+
+---
+
+## Soft Summer Interior Design
+
+### Rooms That Suit Soft Summer
+
+**Bedroom:** Dusty blue walls with blush pink bedding, lavender accent pillows, and sage green plants. Linen curtains in soft greige. The muted colors create the restful, calm atmosphere bedrooms need.
+
+**Bathroom:** Powder blue tiles, white fixtures, dusty blue-gray towels, and silver hardware. Misty, spa-like quality.
+
+**Living Room:** Soft lavender or sage gray walls with a blush sofa, dusty blue armchairs, and muted mauve cushions. Natural wood in a light, cool-toned finish (ash, whitewashed oak).
+
+**Nursery:** Baby powder blue or pale blush walls, with soft lavender and sage accents. The palette is perfect for gender-neutral nurseries.
+
+### Materials That Complement Soft Summer
+- **Natural fibers:** linen, cotton, jute, rattan
+- **Metals:** silver, brushed nickel, pewter (not gold)
+- **Wood:** light ash, whitewashed pine, pale birch
+- **Stone:** pale marble, honed limestone, white quartz
+
+---
+
+## Soft Summer Wedding Palette
+
+Soft summer is one of the most popular wedding color families in the world. The combination of dusty blue, blush, lavender, and sage green:
+
+- Photographs beautifully in natural light
+- Works across all seasons (especially spring and summer)
+- Feels timeless — not trendy
+- Suits both rustic and formal venues
+
+### Classic Soft Summer Wedding Palette
+- **Bridesmaids:** Dusty blue or soft lavender dresses
+- **Bride:** White or ivory (with cool undertone) or blush
+- **Florals:** Blush garden roses, lavender, dusty blue hydrangeas, sage greenery
+- **Stationery:** Watercolor-style printing in soft lavender or blush
+- **Venue details:** Soft linen tablecloths, silver candleholders, neutral wood
+
+### Seasonal Variations
+**Spring:** Add soft peach (cool-toned) or pale yellow (very muted) accents
+**Summer:** Keep pure — dusty blue + blush + lavender is perfection in summer
+**Autumn:** Deepen with muted plum, dusty sage, and warm greige
+**Winter:** Add soft silver accents, white florals, and deep dusty blue
+
+---
+
+## Soft Summer vs. Other Seasons: Quick Reference
+
+| Season | Undertone | Saturation | Value | Contrast |
+|---|---|---|---|---|
+| **Soft Summer** | Cool | Low-muted | Light-medium | Low |
+| **True Summer** | Cool | Medium | Light | Medium |
+| **Light Summer** | Cool | Low | Very light | Low |
+| **Soft Autumn** | Warm | Low-muted | Medium | Low |
+| **True Spring** | Warm | High | Light | Medium-high |
+
+Soft summer is the opposite of True Spring (which is warm, vivid, light). If True Spring colors wash you out, soft summer is likely your season.
+
+---
+
+## Generate Your Own Soft Summer Palette
+
+Use [TooStamply's Color Palette Generator](/palette) to extract soft summer tones from any image:
+
+1. Upload a misty coastal photo, watercolor painting, or soft floral arrangement
+2. Select the "Muted" extraction algorithm
+3. The result will closely match soft summer's aesthetic
+4. Copy HEX codes and export to CSS, Tailwind, or SCSS
+
+---
+
+## Related Color Resources
+
+- [Soft Summer Color Palette Tool](/soft-summer-color-palette) — interactive palette with swatches
+- [Soft Autumn Color Palette](/soft-autumn-color-palette) — warm, earthy counterpart
+- [Deep Winter Color Palette](/deep-winter-color-palette) — contrast-rich cool palette
+- [Pastel Color Palette](/pastel-color-palette) — light, airy pastels including soft summer tones
+- [Blue Color Palette](/blue-color-palette) — dusty and powder blues
+- [Color Schemes Generator](/color-schemes) — build complete schemes from any soft summer color
+
+[Open the Soft Summer Color Palette Tool →](/soft-summer-color-palette)`,
+  },
+
+  {
+    slug: 'wifi-qr-code-generator-complete-guide',
+    title: 'WiFi QR Code Generator — Free, Instant, No App Needed (Complete Guide 2026)',
+    description: 'Create a WiFi QR code that connects guests to your network automatically — no typing needed. Free generator for restaurants, hotels, Airbnbs, offices, and events. Step-by-step guide, security tips, and printable templates.',
+    category: 'qr',
+    date: '2026-04-05',
+    readTime: '7 min',
+    keywords: ['wifi qr code generator', 'wifi qr code', 'qr code wifi', 'create wifi qr code', 'free wifi qr code generator', 'wifi password qr code', 'wifi qr code for business', 'wifi qr code restaurant', 'wifi qr code airbnb', 'print wifi qr code'],
+    faq: [
+      { q: 'How do I create a WiFi QR code?', a: 'Go to TooStamply\'s QR Code Generator, select the WiFi type, enter your network name (SSID), password, and security type (WPA/WPA2, WEP, or none). Click generate and download as PNG or SVG. Guests scan it and connect automatically — no typing.' },
+      { q: 'Is it safe to share a WiFi QR code?', a: 'It depends on context. A WiFi QR code encodes your password — anyone who scans it (or copies the image and reads the encoded data) gets your password. For guest/public networks this is fine. For your main network, consider creating a separate guest network for the QR code. Never post a WiFi QR code that contains your main router password publicly.' },
+      { q: 'Can Android phones scan WiFi QR codes?', a: 'Yes. Android 10 and later scan WiFi QR codes natively through the camera app. On Android 9 and earlier, a third-party QR scanner app is needed. Google Lens also reads WiFi QR codes on all Android versions.' },
+      { q: 'Can iPhones scan WiFi QR codes?', a: 'Yes. iOS 11 and later (iPhone 5s and newer) scan WiFi QR codes natively through the built-in Camera app. Point the camera at the QR code and tap the notification that appears to connect automatically.' },
+      { q: 'What WiFi security type should I choose for my QR code?', a: 'Choose WPA/WPA2 for most modern routers — it\'s the most common and most secure. Choose WEP only for very old routers (it\'s less secure). Choose "None" only for open networks with no password. When in doubt, check your router settings — most modern routers use WPA2.' },
+      { q: 'Can I print a WiFi QR code for my business?', a: 'Yes — and this is one of the most valuable uses. Print your WiFi QR code on table cards, wall signs, receipts, or menu backs. Guests scan to connect without you needing to verbally give out the password. TooStamply generates high-resolution PNG (up to 2048px) and SVG for crisp printing at any size.' },
+    ],
+    content: `## What Is a WiFi QR Code?
+
+A WiFi QR code is a QR code that encodes your WiFi network's credentials — the network name (SSID), password, and security type. When someone scans it with their phone camera, their device automatically connects to the network without any typing.
+
+This is the standard way to share WiFi access in restaurants, hotels, Airbnbs, offices, conference rooms, and events.
+
+## How to Create a WiFi QR Code (Free, 3 Steps)
+
+### Step 1: Open TooStamply's QR Generator
+Go to [TooStamply's QR Code Generator](/qr) — no signup, no download, opens instantly in your browser.
+
+### Step 2: Select WiFi Type and Enter Your Details
+- **Network Name (SSID):** The name of your WiFi network (exactly as it appears in the WiFi list — case sensitive)
+- **Password:** Your WiFi password
+- **Security Type:** WPA/WPA2 (most common), WEP (old routers), or None (open network)
+- **Hidden Network:** Toggle on if your network is set to not broadcast its SSID
+
+### Step 3: Customize and Download
+Add your logo, change colors, pick a shape, add a frame — then download as PNG (up to 2048px) or SVG for print-ready quality.
+
+## WiFi QR Code Format (Technical)
+
+WiFi QR codes use a standardized encoding format:
+\`\`\`
+WIFI:T:WPA;S:YourNetworkName;P:YourPassword;;
+\`\`\`
+
+- **T:** Security type (WPA, WEP, or empty for none)
+- **S:** SSID (network name)
+- **P:** Password
+- **H:** Hidden (true/false, optional)
+
+TooStamply generates this encoding automatically — you just fill in the fields.
+
+## Where to Use WiFi QR Codes
+
+### Restaurants & Cafes
+Print on table tent cards, menu backs, or wall signs. Guests connect themselves — no staff interruption needed. A laminated A5 table card is the most durable format.
+
+**Best practice:** Create a separate guest network (most modern routers support this). Name it something like "CafeName-Guest" and use a simple memorable password for the QR code. Your main network stays private.
+
+### Hotels & Hospitality
+Print on welcome cards, key envelopes, or room info sheets. Guests connect on arrival without hunting for a password card or calling the front desk.
+
+### Airbnb & Short-Term Rentals
+Print on a welcome frame near the door or on the fridge. Guests appreciate the instant connection. Update the QR code if you change your password (free to regenerate anytime).
+
+### Offices & Coworking Spaces
+Display in reception, meeting rooms, and phone booths. Different QR codes for different networks (employee vs. guest vs. conference room). Print as A4 desk cards or A3 wall posters.
+
+### Events & Conferences
+Print on registration badges, stage backdrops, or event programs. A 400x400px QR code on a badge is readable from arm's length.
+
+### Retail & Boutiques
+Display at point of sale or fitting rooms. Customers who connect to your WiFi are more likely to share your products to social media while in-store.
+
+## Security Considerations
+
+### Use a Guest Network for Public QR Codes
+Most modern routers (ASUS, TP-Link, Netgear, Eero, etc.) support a separate guest network that is isolated from your main network. Create a guest network specifically for QR code sharing:
+
+1. Log into your router admin panel (usually 192.168.1.1)
+2. Find "Guest Network" or "Guest WiFi" settings
+3. Create a separate SSID with its own password
+4. Enable client isolation (prevents guest devices from seeing each other)
+5. Generate the QR code for the guest network only
+
+This way, if someone extracts the password from your QR code, they only have access to the guest network — not your main network or connected devices.
+
+### Who Can Read the QR Code?
+The password is encoded in the QR code image. Anyone with a QR code reader app can read the raw data. For a public location, assume the password is public knowledge — design your network security accordingly.
+
+### Change Your Password Without Reprinting?
+If you regenerate the QR code after a password change, you'll need to reprint physical displays. This is why keeping a simple, memorable guest password makes sense — you change it rarely (if ever) because the guest network is already isolated.
+
+## Scanning WiFi QR Codes — Device Guide
+
+### iPhone (iOS 11+)
+1. Open the Camera app
+2. Point at the QR code
+3. Tap the "Join Network" notification at the top of the screen
+4. Done — connected automatically
+
+Alternatively: Settings → WiFi → tap the QR code icon next to "Other..."
+
+### Android (Android 10+)
+1. Open the Camera app
+2. Point at the QR code
+3. Tap the notification to connect
+4. Done
+
+On Android 9 and earlier, use Google Lens or a QR scanner app.
+
+### Samsung Galaxy
+Settings → Connections → WiFi → tap the QR code icon → scan
+
+### Windows (Windows 10/11)
+Windows does not natively scan QR codes for WiFi connection. Users need a QR reader app, or can enter the credentials manually.
+
+### macOS
+macOS does not natively scan WiFi QR codes. iPhone/iPad hotspot to macOS is a workaround, or use a QR reader app.
+
+## Printing Your WiFi QR Code
+
+### Recommended Sizes
+| Use Case | Minimum Size | Recommended Size |
+|---|---|---|
+| Table tent card | 3×3 cm | 5×5 cm |
+| A5 wall card | 5×5 cm | 8×8 cm |
+| A4 poster | 8×8 cm | 12×12 cm |
+| A3 wall sign | 12×12 cm | 20×20 cm |
+| Digital display | 200×200 px | 400×400 px |
+
+### Download Format
+- **PNG at 2048px** — for most print sizes up to A4
+- **SVG** — for large format printing (A3, banners, signs) — scales infinitely
+
+### Design Tips
+- Add your business logo to reinforce branding
+- Include a "Scan for WiFi" call to action text above or below the code
+- Use high contrast — dark QR on light background scans most reliably
+- Laminate if displaying in high-moisture areas (kitchens, bathrooms, outdoor spaces)
+
+## WiFi QR Code vs. NFC Tag
+
+| | WiFi QR Code | NFC Tag |
+|---|---|---|
+| Cost | Free (print only) | $0.50–$2 per tag |
+| iOS support | iOS 11+ (camera) | iOS 14+ (background reading) |
+| Android support | Android 10+ native | Android 4.4+ |
+| Physical durability | Paper (laminate for durability) | Waterproof available |
+| Customizable appearance | Yes (full design) | Minimal |
+| Tapable | No | Yes |
+
+For most businesses, WiFi QR codes win on cost and visual flexibility. NFC tags are useful in upscale settings where physical aesthetic matters and budget allows.
+
+## Related Guides
+
+- [Free QR Code Generator — All Types](/qr) — URL, vCard, WhatsApp, and more
+- [WiFi QR Code Generator Tool](/wifi-qr-code-generator) — dedicated WiFi QR generator
+- [QR Code Design Ideas](/blog/qr-code-design-ideas-shapes-colors) — add logos, colors, and frames
+- [QR Code for Restaurant Menu](/blog/qr-code-for-restaurant-menu-free) — contactless menu guide
+- [How to Scan QR Code on iPhone](/blog/how-to-scan-qr-code-on-iphone) — complete iOS guide
+- [How to Scan QR Code on Android](/blog/how-to-scan-qr-code-on-android) — complete Android guide
+
+[Create your free WiFi QR code →](/qr)`,
+  },
 ];
 
 /** All posts sorted newest-first */

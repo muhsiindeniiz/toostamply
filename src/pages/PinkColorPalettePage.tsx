@@ -44,9 +44,12 @@ const config = {
   ],
   related: [
     { to: '/pastel-color-palette', label: 'Pastel Color Palette' },
-    { to: '/soft-autumn-color-palette', label: 'Soft Autumn Color Palette' },
     { to: '/soft-summer-color-palette', label: 'Soft Summer Color Palette' },
+    { to: '/soft-autumn-color-palette', label: 'Soft Autumn Color Palette' },
+    { to: '/deep-autumn-color-palette', label: 'Deep Autumn Color Palette' },
+    { to: '/color-schemes', label: 'Color Schemes Generator' },
     { to: '/color-palette-generator', label: 'Color Palette Generator' },
+    { to: '/blog/pink-color-palette-hex-codes', label: 'Pink Color Palette Guide (Blog)' },
   ],
   faq: [
     {

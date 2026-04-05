@@ -46,8 +46,10 @@ const config = {
   related: [
     { to: '/deep-autumn-color-palette', label: 'Deep Autumn Color Palette' },
     { to: '/soft-summer-color-palette', label: 'Soft Summer Color Palette' },
+    { to: '/autumn-color-palette', label: 'Autumn Color Palette' },
     { to: '/deep-winter-color-palette', label: 'Deep Winter Color Palette' },
     { to: '/pastel-color-palette', label: 'Pastel Color Palette' },
+    { to: '/pink-color-palette', label: 'Pink Color Palette' },
     { to: '/green-color-palette', label: 'Green Color Palette' },
     { to: '/color-palette-generator', label: 'Color Palette Generator' },
   ],

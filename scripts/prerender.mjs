@@ -124,10 +124,10 @@ const routeMeta = {
     type: 'Article',
   },
   '/soft-summer-color-palette': {
-    title: 'Soft Summer Color Palette — Cool Muted Colors & HEX Codes | TooStamply',
-    description: 'Soft summer color palette: cool, muted, and dusty tones including soft lavender, dusty blue, blush pink, and sage. HEX codes for all soft summer season colors.',
-    ogTitle: 'Soft Summer Color Palette — Muted Dusty Colors & HEX Codes | TooStamply',
-    ogDescription: 'Cool muted tones for soft summer: lavender, dusty blue, blush pink, sage. All HEX codes.',
+    title: 'Soft Summer Color Palette — HEX Codes, Fashion & Wedding Colors (2026) | TooStamply',
+    description: 'Soft summer color palette with HEX codes: cool muted lavender #B8A9C9, dusty blue #9FB8B8, blush pink #D4A5B5, sage gray #B5C4C1. What colors go with soft summer, fashion guide, wedding palette, and interior design.',
+    ogTitle: 'Soft Summer Color Palette — HEX Codes & What Colors to Wear (2026) | TooStamply',
+    ogDescription: 'Cool muted soft summer colors with HEX codes. Fashion guide, wedding palette, makeup tips. Free generator.',
     type: 'Article',
   },
   '/deep-winter-color-palette': {
@@ -194,10 +194,10 @@ const routeMeta = {
     type: 'Article',
   },
   '/pink-color-palette': {
-    title: 'Pink Color Palette — All Shades of Pink, HEX Codes & Color Schemes | TooStamply',
-    description: 'Explore pink color palettes: hot pink, rose, blush, baby pink, dusty rose, magenta, and salmon. HEX codes for every shade of pink. Free pink palette generator.',
-    ogTitle: 'Pink Color Palette — All Shades & HEX Codes | TooStamply',
-    ogDescription: 'Hot pink, rose, blush, baby pink, dusty rose and magenta. All pink shades with HEX codes.',
+    title: 'Pink Color Palette — Every Shade of Pink with HEX Codes (2026) | TooStamply',
+    description: 'Complete pink color palette: hot pink #FF69B4, blush #FFADB0, baby pink #F4C2C2, dusty rose #DCAE96, magenta #FF00FF, rose gold. HEX codes, color schemes, and design tips for fashion, beauty, and branding.',
+    ogTitle: 'Pink Color Palette — Every Shade of Pink with HEX Codes (2026) | TooStamply',
+    ogDescription: 'Hot pink, blush, baby pink, dusty rose, magenta — every shade of pink with HEX codes. Free palette generator.',
     type: 'Article',
   },
   '/color-wheel': {
@@ -299,10 +299,10 @@ const routeMeta = {
     type: 'Article',
   },
   '/invoice/guide-small-business': {
-    title: 'Free Invoice Generator for Small Business — VAT, Multi-Currency & Branding | TooStamply',
-    description: 'Create unlimited professional invoices for your small business. Multi-currency, VAT & tax support, custom logo & branding. Free forever — no signup, no watermark.',
-    ogTitle: 'Free Invoice Generator for Small Business | TooStamply',
-    ogDescription: 'Unlimited invoices with VAT support, multi-currency, and custom branding. Free forever — no signup.',
+    title: 'Free Invoice Generator for Small Business — VAT, Multi-Currency & Custom Branding (2026) | TooStamply',
+    description: 'Create unlimited professional invoices for your small business free. 50+ currencies, VAT & two-line tax support, logo upload, 12 templates. No signup, no watermark, no invoice limit — forever free.',
+    ogTitle: 'Free Invoice Generator for Small Business (2026) — VAT, Multi-Currency | TooStamply',
+    ogDescription: 'Unlimited small business invoices with VAT, 50+ currencies, and custom branding. Free forever — no signup, no watermark.',
     type: 'Article',
   },
   '/gradient/guide-oklch': {
@@ -520,6 +520,26 @@ const blogMeta = {
   'css-gradient-generator-complete-guide': {
     title: 'CSS Gradient Generator: Complete Guide (2026) — Linear, Radial, Mesh & Tailwind | TooStamply',
     description: 'Complete guide to creating CSS gradients in 2026. How to use a CSS gradient generator for linear, radial, conic, and mesh gradients. Export to CSS, Tailwind, SCSS.',
+  },
+  'google-qr-code-generator': {
+    title: 'Google QR Code Generator — Free Alternative with More Features (2026) | TooStamply',
+    description: 'Google has no dedicated QR code generator. Here is the best free alternative: logo support, custom colors, 12 types, WiFi, vCard, no signup required.',
+  },
+  'invoice-template-generator-small-business': {
+    title: 'Invoice Template Generator for Small Business — Free PDF, VAT & Multi-Currency (2026) | TooStamply',
+    description: 'Free invoice template generator for small businesses. VAT, multi-currency, custom branding. 12 templates, no signup, no watermark. Everything FreshBooks charges for.',
+  },
+  'pink-color-palette-hex-codes': {
+    title: 'Pink Color Palette — Every Shade of Pink with HEX Codes (2026) | TooStamply',
+    description: 'Complete pink color palette: hot pink #FF69B4, blush, baby pink, dusty rose, magenta, rose gold. HEX codes, combinations, and design tips for fashion, beauty, branding.',
+  },
+  'soft-summer-color-palette-guide': {
+    title: 'Soft Summer Color Palette — Complete Guide, HEX Codes & What Colors to Wear (2026) | TooStamply',
+    description: 'Complete soft summer color palette guide: muted lavender, dusty blue, blush pink, sage gray. What colors go with soft summer, fashion, wedding palette, interior design.',
+  },
+  'wifi-qr-code-generator-complete-guide': {
+    title: 'WiFi QR Code Generator — Free, Instant, No App Needed (Complete Guide 2026) | TooStamply',
+    description: 'Create a WiFi QR code that connects guests automatically. Free generator for restaurants, hotels, Airbnbs, offices. Security tips, printing guide, device scanning instructions.',
   },
 };
 
