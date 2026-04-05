@@ -319,85 +319,118 @@ export default function LandingPage() {
       {/* SEO Content */}
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20">
         <h2 className="text-3xl font-bold tracking-tight text-center sm:text-4xl">
-          Free Tools for Developers and Designers
+          Free Online Tools for Designers, Developers &amp; Freelancers
         </h2>
-        <div className="mt-8 max-w-3xl mx-auto space-y-6 text-muted-foreground leading-relaxed">
+        <p className="mt-3 text-center text-muted-foreground max-w-2xl mx-auto">
+          Every tool runs 100% in your browser — no signup, no watermark, no paywall. Used by freelancers, small businesses, and design teams worldwide.
+        </p>
+        <div className="mt-10 max-w-3xl mx-auto space-y-6 text-muted-foreground leading-relaxed">
           <p>
-            TooStamply is a collection of free, privacy-first tools built for
-            developers and designers who value speed and simplicity. Every tool
-            runs entirely in your browser &mdash; no data is uploaded, no account
-            is required, and there are no hidden paywalls.
+            TooStamply is a free suite of professional tools for designers, developers, and freelancers. No subscriptions,
+            no accounts, no data uploaded to any server. Open a tool, create what you need, and download — in seconds.
           </p>
+
+          <h3 className="text-lg font-semibold text-foreground">Free Email Signature Generator</h3>
           <p>
-            Our{' '}
+            The{' '}
             <Link to="/signatures" className="text-primary underline underline-offset-2 hover:text-primary/80">
-              email signature generator
+              free email signature generator
             </Link>{' '}
-            lets you create professional HTML signatures in 60 seconds. Choose
-            from 6 beautiful templates, customize colors and fonts, and copy your
-            signature directly into Gmail, Outlook, or Apple Mail. Need help?
-            Read our step-by-step guides for{' '}
-            <Link
-              to="/how-to-add-to-gmail"
-              className="text-primary underline underline-offset-2 hover:text-primary/80"
-            >
-              Gmail
-            </Link>
-            ,{' '}
-            <Link
-              to="/how-to-add-to-outlook"
-              className="text-primary underline underline-offset-2 hover:text-primary/80"
-            >
-              Outlook
-            </Link>
-            , and{' '}
-            <Link
-              to="/how-to-add-to-apple-mail"
-              className="text-primary underline underline-offset-2 hover:text-primary/80"
-            >
-              Apple Mail
-            </Link>
-            .
+            creates professional HTML signatures in 60 seconds. Six templates, live preview, one-click copy. Works with{' '}
+            <Link to="/how-to-add-to-gmail" className="text-primary underline underline-offset-2 hover:text-primary/80">Gmail</Link>,{' '}
+            <Link to="/how-to-add-to-outlook" className="text-primary underline underline-offset-2 hover:text-primary/80">Outlook</Link>, and{' '}
+            <Link to="/how-to-add-to-apple-mail" className="text-primary underline underline-offset-2 hover:text-primary/80">Apple Mail</Link>.
+            No watermark, no signup, works on mobile too.
           </p>
+
+          <h3 className="text-lg font-semibold text-foreground">Free QR Code Generator with Logo</h3>
           <p>
             The{' '}
             <Link to="/qr" className="text-primary underline underline-offset-2 hover:text-primary/80">
-              QR code generator
+              free QR code generator
             </Link>{' '}
-            creates fully customized QR codes with your logo, brand colors, 10
-            shape presets, and 12 frame styles including market bag, ticket,
-            stamp, and ribbon. It supports 12 data types including URL, WiFi,
-            vCard, WhatsApp, Email, and SMS. Download as high-resolution PNG or
-            scalable SVG &mdash; no watermarks, no scan limits, no expiry.
+            supports 12 data types: URL, WiFi, vCard, WhatsApp, email, SMS, and more. Upload your logo, pick colors,
+            choose from 10 dot shapes and 12 frame styles. Download PNG (up to 2048px) or SVG for print.
+            Also available:{' '}
+            <Link to="/wifi-qr-code-generator" className="text-primary underline underline-offset-2 hover:text-primary/80">WiFi QR code generator</Link>,{' '}
+            <Link to="/qr-code-business-card" className="text-primary underline underline-offset-2 hover:text-primary/80">QR code for business cards</Link>,{' '}
+            <Link to="/bulk-qr-code-generator" className="text-primary underline underline-offset-2 hover:text-primary/80">bulk QR code generator</Link>.
           </p>
+
+          <h3 className="text-lg font-semibold text-foreground">Free Color Palette Generator from Image</h3>
           <p>
             The{' '}
             <Link to="/palette" className="text-primary underline underline-offset-2 hover:text-primary/80">
               color palette generator
             </Link>{' '}
-            extracts harmonious color palettes from any image you upload. Export
-            your palette instantly to Tailwind CSS, SCSS variables, CSS custom
-            properties, Bootstrap, and more. It also includes a built-in WCAG
-            contrast checker and live UI mockup preview.
+            extracts dominant colors from any image and exports to Tailwind CSS, SCSS, CSS variables, Bootstrap, and Flutter.
+            Built-in WCAG contrast checker. Also explore curated color palettes:{' '}
+            <Link to="/soft-summer-color-palette" className="text-primary underline underline-offset-2 hover:text-primary/80">soft summer</Link>,{' '}
+            <Link to="/pink-color-palette" className="text-primary underline underline-offset-2 hover:text-primary/80">pink</Link>,{' '}
+            <Link to="/pastel-color-palette" className="text-primary underline underline-offset-2 hover:text-primary/80">pastel</Link>,{' '}
+            <Link to="/autumn-color-palette" className="text-primary underline underline-offset-2 hover:text-primary/80">autumn</Link>,{' '}
+            <Link to="/blue-color-palette" className="text-primary underline underline-offset-2 hover:text-primary/80">blue</Link>, and{' '}
+            <Link to="/color-schemes" className="text-primary underline underline-offset-2 hover:text-primary/80">color schemes</Link>.
           </p>
+
+          <h3 className="text-lg font-semibold text-foreground">Free Invoice Generator for Freelancers &amp; Small Business</h3>
           <p>
             The{' '}
             <Link to="/invoice" className="text-primary underline underline-offset-2 hover:text-primary/80">
-              invoice generator
+              free invoice generator
             </Link>{' '}
-            lets you create professional PDF invoices with 12 templates,
-            multi-currency support, and automatic tax calculations. Perfect for
-            freelancers and small businesses.
+            creates professional PDF invoices with 12 templates, 50+ currencies, VAT &amp; two-line tax support, logo upload,
+            and instant PDF download. No signup, no watermark, no invoice limit.
+            See also:{' '}
+            <Link to="/invoice/guide-freelancer" className="text-primary underline underline-offset-2 hover:text-primary/80">freelancer invoice guide</Link>{' '}
+            and{' '}
+            <Link to="/invoice/guide-small-business" className="text-primary underline underline-offset-2 hover:text-primary/80">small business invoice guide</Link>.
           </p>
+
+          <h3 className="text-lg font-semibold text-foreground">Free CSS Gradient Generator</h3>
           <p>
             The{' '}
             <Link to="/gradient" className="text-primary underline underline-offset-2 hover:text-primary/80">
               CSS gradient generator
             </Link>{' '}
-            provides a visual editor for linear, radial, conic, mesh, and
-            animated gradients. Browse 150+ curated presets or build your own.
-            Copy production-ready CSS with one click.
+            is a visual editor for linear, radial, conic, mesh, and animated gradients. 150+ curated presets.
+            Exports to CSS, Tailwind v3, Tailwind v4 @theme, and SCSS. Copy production-ready code with one click.
           </p>
+        </div>
+
+        {/* Secondary tool links grid */}
+        <div className="mt-12 max-w-3xl mx-auto">
+          <h3 className="text-base font-semibold text-foreground mb-4">More Free Tools</h3>
+          <div className="flex flex-wrap gap-2 text-sm">
+            {[
+              { to: '/qr-scanner', label: 'QR Code Scanner' },
+              { to: '/wifi-qr-code-generator', label: 'WiFi QR Generator' },
+              { to: '/qr-code-business-card', label: 'Business Card QR' },
+              { to: '/bulk-qr-code-generator', label: 'Bulk QR Generator' },
+              { to: '/free-invoice-template', label: 'Free Invoice Templates' },
+              { to: '/how-to-make-an-invoice', label: 'How to Make an Invoice' },
+              { to: '/color-palette-from-image', label: 'Color Palette from Image' },
+              { to: '/tailwind-color-palette-generator', label: 'Tailwind Color Palette' },
+              { to: '/soft-summer-color-palette', label: 'Soft Summer Palette' },
+              { to: '/pink-color-palette', label: 'Pink Color Palette' },
+              { to: '/pastel-color-palette', label: 'Pastel Color Palette' },
+              { to: '/autumn-color-palette', label: 'Autumn Color Palette' },
+              { to: '/blue-color-palette', label: 'Blue Color Palette' },
+              { to: '/green-color-palette', label: 'Green Color Palette' },
+              { to: '/gradient/guide-oklch', label: 'OKLCH Gradients' },
+              { to: '/color-wheel', label: 'Color Wheel' },
+              { to: '/color-schemes', label: 'Color Schemes' },
+              { to: '/blog', label: 'Free Tool Guides & Blog' },
+            ].map(({ to, label }) => (
+              <Link
+                key={to}
+                to={to}
+                className="inline-flex items-center rounded-full border px-3 py-1 text-muted-foreground hover:text-foreground hover:border-primary/40 transition-colors"
+              >
+                {label}
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
     </>

@@ -48,8 +48,9 @@ export function Header() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2">
+          <img src="/logo.png" alt="TooStamply" className="h-8 w-8 rounded-lg" />
           <span className="font-bold tracking-tight text-xl">
-            &#10022; TooStamply
+            TooStamply
           </span>
           <span className="hidden sm:inline text-sm text-muted-foreground">
             Free Developer Tools
