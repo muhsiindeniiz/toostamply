@@ -385,7 +385,7 @@ const blogMeta = {
     title: 'Link to QR Code — Convert Any URL to QR Code Instantly (Free) | TooStamply',
     description: 'Turn any link into a scannable QR code in seconds. Free URL to QR code converter with custom colors, logo, and frames.',
   },
-  'wifi-qr-code-generator': {
+  'wifi-qr-code-generator-free': {
     title: 'WiFi QR Code Generator — Share Your WiFi Password Instantly (Free) | TooStamply',
     description: 'Create a WiFi QR code that connects devices to your network automatically. Free generator for restaurants, offices, Airbnbs.',
   },
@@ -480,6 +480,46 @@ const blogMeta = {
   'css-gradient-border-text-effects': {
     title: 'CSS Gradient Border & Text Effects — Code Generator & Examples | TooStamply',
     description: 'Create CSS gradient borders, gradient text, and gradient shadow effects.',
+  },
+  'how-to-scan-qr-code-on-iphone': {
+    title: 'How to Scan a QR Code on iPhone (2026) — Camera, Photos & More | TooStamply',
+    description: 'Step-by-step guide to scanning QR codes on iPhone using the built-in camera, Photos app, and Control Center. Works on all iPhone models running iOS 11 and later.',
+  },
+  'how-to-scan-qr-code-on-android': {
+    title: 'How to Scan a QR Code on Android (2026) — Samsung, Pixel, Xiaomi & More | TooStamply',
+    description: 'Complete guide to scanning QR codes on Android phones. Step-by-step instructions for Samsung Galaxy, Google Pixel, Xiaomi, OnePlus, and all Android devices running Android 8 and later.',
+  },
+  'qr-code-not-scanning-fixes': {
+    title: 'QR Code Not Scanning? 15 Fixes That Actually Work (2026) | TooStamply',
+    description: 'QR code not scanning on iPhone, Android, or PC? Here are 15 proven fixes — from lighting and distance to damaged codes and browser issues.',
+  },
+  'static-vs-dynamic-qr-code-complete-guide': {
+    title: 'Static vs Dynamic QR Code: Complete Guide (2026) — Which Do You Need? | TooStamply',
+    description: 'Everything you need to know about static vs dynamic QR codes. Differences in cost, privacy, expiry, scan tracking, and when to use each.',
+  },
+  'qr-code-generator-with-logo-free-guide': {
+    title: 'QR Code Generator with Logo: Free Guide — Custom Design, No Watermark (2026) | TooStamply',
+    description: 'Complete guide to creating QR codes with your logo for free. How to add a logo, best practices, file formats, and common mistakes.',
+  },
+  'best-free-qr-code-generator-2026': {
+    title: 'Best Free QR Code Generator 2026 — No Signup, No Watermark (Ranked) | TooStamply',
+    description: 'Ranked comparison of the best free QR code generators in 2026. Tested for features, limitations, and hidden costs.',
+  },
+  'free-invoice-generator-for-freelancers-2026': {
+    title: 'Free Invoice Generator for Freelancers 2026 — No Signup, Instant PDF | TooStamply',
+    description: 'The best free invoice generator for freelancers in 2026. Create professional PDF invoices in 60 seconds — no account, no watermark, multi-currency.',
+  },
+  'color-palette-generator-extract-colors-from-image': {
+    title: 'Color Palette Generator: Extract Colors from Any Image Free (2026) | TooStamply',
+    description: 'How to extract a color palette from any image — photos, logos, artwork, screenshots. Free online tool, export to Tailwind CSS, SCSS, and CSS variables.',
+  },
+  'best-free-email-signature-generator-2026': {
+    title: 'Best Free Email Signature Generator 2026 — No Signup, Works with Gmail & Outlook | TooStamply',
+    description: 'Ranked list of the best free email signature generators in 2026. Tested for features, limitations, and compatibility with Gmail, Outlook, and Apple Mail.',
+  },
+  'css-gradient-generator-complete-guide': {
+    title: 'CSS Gradient Generator: Complete Guide (2026) — Linear, Radial, Mesh & Tailwind | TooStamply',
+    description: 'Complete guide to creating CSS gradients in 2026. How to use a CSS gradient generator for linear, radial, conic, and mesh gradients. Export to CSS, Tailwind, SCSS.',
   },
 };
 
