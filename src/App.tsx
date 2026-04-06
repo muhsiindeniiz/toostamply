@@ -157,6 +157,7 @@ function App() {
                 <Route path="/gradient/coolhue" element={<CoolHuePage />} />
                 <Route path="/gradient/buttons" element={<GradientButtonsPage />} />
                 <Route path="/blog" element={<BlogPage />} />
+                <Route path="/blog/page/:page" element={<BlogPage />} />
                 <Route path="/blog/:slug" element={<BlogPostPage />} />
                 <Route path="*" element={<NotFoundPage />} />
               </Routes>

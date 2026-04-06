@@ -1,4 +1,4 @@
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams, useParams } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { Calendar, Clock, QrCode, Pen, Palette, FileText, Blend, ChevronLeft, ChevronRight } from 'lucide-react';
 import { getPaginatedPosts, getTotalBlogPages, type BlogPost } from '@/lib/blogPosts';
@@ -13,16 +13,24 @@ const categoryInfo: Record<BlogPost['category'], { label: string; icon: typeof Q
 
 const BASE = 'https://www.toostamply.com';
 
+function pageUrl(p: number) {
+  return p === 1 ? '/blog' : `/blog/page/${p}`;
+}
+
 export default function BlogPage() {
   const [searchParams] = useSearchParams();
-  const page = Math.max(1, Number(searchParams.get('page')) || 1);
+  const { page: pageParam } = useParams<{ page?: string }>();
+
+  // Support both /blog/page/2 (path param) and /blog?page=2 (query string, legacy)
+  const rawPage = pageParam ? Number(pageParam) : Number(searchParams.get('page')) || 1;
+  const page = Math.max(1, rawPage);
   const totalPages = getTotalBlogPages();
   const safePage = Math.min(page, totalPages);
   const { posts } = getPaginatedPosts(safePage);
 
   const canonical = safePage === 1
     ? `${BASE}/blog`
-    : `${BASE}/blog?page=${safePage}`;
+    : `${BASE}/blog/page/${safePage}`;
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -47,10 +55,10 @@ export default function BlogPage() {
         />
         <link rel="canonical" href={canonical} />
         {safePage > 1 && (
-          <link rel="prev" href={safePage === 2 ? `${BASE}/blog` : `${BASE}/blog?page=${safePage - 1}`} />
+          <link rel="prev" href={safePage === 2 ? `${BASE}/blog` : `${BASE}/blog/page/${safePage - 1}`} />
         )}
         {safePage < totalPages && (
-          <link rel="next" href={`${BASE}/blog?page=${safePage + 1}`} />
+          <link rel="next" href={`${BASE}/blog/page/${safePage + 1}`} />
         )}
         <meta property="og:title" content="TooStamply Blog — Free Tool Guides" />
         <meta property="og:url" content={canonical} />
@@ -113,7 +121,7 @@ export default function BlogPage() {
           <nav aria-label="Blog pagination" className="mt-12 flex items-center justify-center gap-2">
             {safePage > 1 ? (
               <Link
-                to={safePage === 2 ? '/blog' : `/blog?page=${safePage - 1}`}
+                to={pageUrl(safePage - 1)}
                 className="inline-flex items-center gap-1 rounded-lg border px-3 py-2 text-sm font-medium hover:bg-accent transition-colors"
                 aria-label="Previous page"
               >
@@ -130,7 +138,7 @@ export default function BlogPage() {
             {Array.from({ length: totalPages }, (_, i) => i + 1).map((p) => (
               <Link
                 key={p}
-                to={p === 1 ? '/blog' : `/blog?page=${p}`}
+                to={pageUrl(p)}
                 className={`inline-flex items-center justify-center rounded-lg border px-3 py-2 text-sm font-medium transition-colors min-w-10 ${
                   p === safePage
                     ? 'bg-primary text-primary-foreground border-primary'
@@ -145,7 +153,7 @@ export default function BlogPage() {
 
             {safePage < totalPages ? (
               <Link
-                to={`/blog?page=${safePage + 1}`}
+                to={pageUrl(safePage + 1)}
                 className="inline-flex items-center gap-1 rounded-lg border px-3 py-2 text-sm font-medium hover:bg-accent transition-colors"
                 aria-label="Next page"
               >

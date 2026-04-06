@@ -573,7 +573,7 @@ const POSTS_PER_PAGE = 9;
 const totalBlogPages = Math.ceil(Object.keys(blogMeta).length / POSTS_PER_PAGE);
 const blogPageRoutes = [];
 for (let p = 2; p <= totalBlogPages; p++) {
-  blogPageRoutes.push(`/blog?page=${p}`);
+  blogPageRoutes.push(`/blog/page/${p}`);
 }
 
 const allRoutes = [...staticRoutes, ...blogRoutes, ...blogPageRoutes];
@@ -659,21 +659,15 @@ function injectMeta(html, meta, route) {
 let created = 0;
 
 for (const route of allRoutes) {
-  // Handle paginated routes like /blog?page=2
-  const [pathname, query] = route.split('?');
-  const pageNum = query ? new URLSearchParams(query).get('page') : null;
+  // Handle paginated routes like /blog/page/2
+  const blogPageMatch = route.match(/^\/blog\/page\/(\d+)$/);
+  const pageNum = blogPageMatch ? blogPageMatch[1] : null;
 
-  let dir;
-  if (pageNum) {
-    // /blog?page=2 → dist/blog/page/2/index.html
-    dir = path.join(distDir, pathname, 'page', pageNum);
-  } else {
-    dir = path.join(distDir, pathname);
-  }
+  const dir = path.join(distDir, route);
   fs.mkdirSync(dir, { recursive: true });
 
   // Find meta from static routes or blog
-  const slug = pathname.startsWith('/blog/') ? pathname.replace('/blog/', '') : null;
+  const slug = !pageNum && route.startsWith('/blog/') ? route.replace('/blog/', '') : null;
   let meta;
   if (pageNum) {
     meta = {
@@ -682,12 +676,10 @@ for (const route of allRoutes) {
       type: 'Blog',
     };
   } else {
-    meta = routeMeta[pathname] || (slug && { ...blogMeta[slug], type: 'BlogPosting' }) || null;
+    meta = routeMeta[route] || (slug && { ...blogMeta[slug], type: 'BlogPosting' }) || null;
   }
 
-  // Use full route (with query) for canonical
-  const canonical = pageNum ? `${pathname}?page=${pageNum}` : pathname;
-  const html = injectMeta(indexHtml, meta, canonical);
+  const html = injectMeta(indexHtml, meta, route);
   fs.writeFileSync(path.join(dir, 'index.html'), html);
   created++;
 }
