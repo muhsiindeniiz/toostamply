@@ -1,6 +1,7 @@
 import { useCallback } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
+import { ToolDiscoveryBanner } from '@/components/layout/ToolDiscoveryBanner';
 import { usePaletteState } from '@/hooks/usePaletteState';
 import { extractColors, rgbToHex, rgbToHsl } from '@/lib/colorExtractor';
 import { assignRoles } from '@/lib/roleAssigner';
@@ -420,6 +421,8 @@ export default function PalettePage() {
           </Link>
         </div>
       </section>
+
+      <ToolDiscoveryBanner currentPath="/palette" />
     </>
   );
 }

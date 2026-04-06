@@ -1,6 +1,7 @@
 import { useState, useCallback } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
+import { ToolDiscoveryBanner } from '@/components/layout/ToolDiscoveryBanner';
 import { toast } from 'sonner';
 import { CheckCircle, Lock, Star, Download, Loader2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -379,6 +380,8 @@ export default function InvoicePage() {
         </div>
 
       </section>
+
+      <ToolDiscoveryBanner currentPath="/invoice" />
     </>
   );
 }

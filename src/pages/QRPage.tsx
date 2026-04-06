@@ -2,6 +2,7 @@ import { useRef, useEffect } from 'react';
 import { useSearchParams, Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { HreflangTags } from '@/components/layout/HreflangTags';
+import { ToolDiscoveryBanner } from '@/components/layout/ToolDiscoveryBanner';
 import QRCodeStyling from 'qr-code-styling';
 import {
   Globe, Wifi, Contact, Mail, MessageSquare, MessageCircle,
@@ -322,6 +323,8 @@ export default function QRPage() {
           </section>
         </div>
       </div>
+
+      <ToolDiscoveryBanner currentPath="/qr" />
     </>
   );
 }

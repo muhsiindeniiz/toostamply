@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useSearchParams, Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
+import { ToolDiscoveryBanner } from '@/components/layout/ToolDiscoveryBanner';
 import { useSignatureData } from '@/hooks/useSignatureData';
 import { SignatureForm } from '@/components/form/SignatureForm';
 import { SignaturePreview } from '@/components/preview/SignaturePreview';
@@ -392,6 +393,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <ToolDiscoveryBanner currentPath="/signatures" />
     </>
   );
 }

@@ -1,5 +1,6 @@
 import { useMemo, useState, useCallback } from 'react';
 import { Helmet } from 'react-helmet-async';
+import { ToolDiscoveryBanner } from '@/components/layout/ToolDiscoveryBanner';
 import { Share2, Save } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
@@ -229,6 +230,8 @@ export default function GradientPage() {
         <Separator />
         <GradientPresetGallery onLoad={handleLoadPreset} />
       </div>
+
+      <ToolDiscoveryBanner currentPath="/gradient" />
     </>
   );
 }
