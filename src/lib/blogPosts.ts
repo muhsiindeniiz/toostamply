@@ -5016,6 +5016,1699 @@ For most businesses, WiFi QR codes win on cost and visual flexibility. NFC tags 
 
 [Create your free WiFi QR code →](/qr)`,
   },
+
+  // ── NEW SEO-OPTIMIZED POSTS (April 2026) ──
+
+  {
+    slug: 'do-qr-codes-expire-complete-guide',
+    title: 'Do QR Codes Expire? Static vs Dynamic QR Code Lifespan Explained (2026)',
+    description: 'Do QR codes expire? Learn the difference between static and dynamic QR codes, why some stop working, and how to create QR codes that never expire — completely free.',
+    category: 'qr',
+    date: '2026-04-10',
+    readTime: '5 min',
+    keywords: ['do qr codes expire', 'qr code expiration', 'do canva qr codes expire', 'does qr code monkey expire', 'do chrome qr codes expire', 'are canva qr codes permanent', 'free qr code generator no expiration', 'static qr code', 'dynamic qr code', 'qr code lifespan'],
+    faq: [
+      { q: 'Do QR codes expire?', a: 'Static QR codes never expire. The data is encoded directly into the pattern — no server or subscription is involved. Dynamic QR codes can expire if the provider shuts down or you stop paying for a subscription.' },
+      { q: 'Do Canva QR codes expire?', a: 'Canva generates static QR codes, so they do not expire. However, if the URL you encoded changes or is taken down, the QR code will lead to a broken page.' },
+      { q: 'Do Chrome QR codes expire?', a: 'No. Google Chrome generates static QR codes that never expire. They encode the current page URL directly into the pattern.' },
+      { q: 'Does QR Code Monkey expire?', a: 'QR Code Monkey static codes do not expire. Their dynamic codes, however, depend on QR Code Monkey servers — if the service shuts down or you exceed limits, the redirect can stop working.' },
+      { q: 'How do I create a QR code that never expires?', a: 'Use a static QR code generator like TooStamply. Static codes encode data directly in the pattern with no server dependency, so they last forever. TooStamply is 100% free with no signup required.' },
+    ],
+    content: `## The Short Answer
+
+**Static QR codes never expire.** The data (URL, text, WiFi credentials, contact info) is encoded directly into the black-and-white pattern. There is no server, no subscription, and no expiration date.
+
+**Dynamic QR codes can expire** because they redirect through a third-party server. If that server goes down or your subscription lapses, the QR code stops working.
+
+## Static vs Dynamic QR Codes
+
+| | Static QR Code | Dynamic QR Code |
+|---|---|---|
+| Expiration | Never | Depends on provider |
+| Server dependency | None | Yes — redirects through provider |
+| Cost | Usually free | Usually paid ($5–50/month) |
+| Editable after print | No | Yes — URL can be changed |
+| Scan tracking | No | Yes |
+| Speed | Instant | Slight redirect delay |
+
+## Why Some QR Codes Stop Working
+
+Even static QR codes can appear to "expire" for these reasons:
+
+1. **The destination URL changed** — The website moved, the page was deleted, or the domain expired
+2. **The URL has a typo** — A small error in the encoded URL leads to a 404 page
+3. **The QR code is too small or damaged** — Print quality degraded, making it unscannable
+4. **Low error correction** — Without sufficient error correction, minor damage can break the code
+
+## Do Free QR Code Generators Expire?
+
+It depends on the generator:
+
+- **TooStamply** — Static codes, never expire, 100% free, no signup
+- **Google Chrome** — Static codes, never expire
+- **Canva** — Static codes, never expire (but limited customization)
+- **QR Code Monkey** — Static codes don't expire; dynamic codes may
+- **Paid generators** (QR.io, Beaconstac, etc.) — Dynamic codes expire when you stop paying
+
+## How to Create a QR Code That Never Expires
+
+1. **Use a static QR code generator** — [TooStamply's free QR generator](/qr) creates static codes
+2. **Use a permanent URL** — Link to a domain you own, not a temporary page
+3. **Download as SVG** — Vector format ensures print quality at any size
+4. **Test before printing** — Scan from multiple devices to verify
+
+## Best Practices for Long-Lasting QR Codes
+
+- **Use short, stable URLs** — Shorter URLs create simpler QR patterns that scan more reliably
+- **Choose H-level error correction** if adding a logo — allows 30% of the code to be obscured
+- **Print at minimum 2×2 cm (0.8×0.8 inches)** for reliable scanning
+- **Dark on light background** — Maintain high contrast for scanners
+
+## Related Guides
+
+- [Free QR Code Generator](/qr) — create static QR codes that never expire
+- [Static vs Dynamic QR Code Explained](/blog/static-vs-dynamic-qr-code-complete-guide) — detailed comparison
+- [Best Free QR Code Generator 2026](/blog/best-free-qr-code-generator-2026) — feature comparison
+- [QR Code Not Scanning? Fixes](/blog/qr-code-not-scanning-fixes) — troubleshooting guide
+- [Free Online QR Code Scanner](/qr-scanner) — test your QR codes instantly
+
+[Create a free QR code that never expires →](/qr)`,
+  },
+
+  {
+    slug: 'google-review-qr-code-generator-free',
+    title: 'Google Review QR Code Generator — Free Template for Business (2026)',
+    description: 'Create a free Google Review QR code for your business. Generate a scannable QR code that links directly to your Google Reviews page. Free template, no signup, works with any business listing.',
+    category: 'qr',
+    date: '2026-04-09',
+    readTime: '7 min',
+    keywords: ['google review qr code', 'google review qr code generator', 'qr code for google reviews', 'google review qr code free', 'google review qr code template', 'google review qr code stand', 'google my business qr code generator', 'review us on google', 'google review sign template', 'nfc google review stand'],
+    faq: [
+      { q: 'How do I create a QR code for Google Reviews?', a: 'Find your Google Review link in Google Business Profile, copy it, and paste it into a QR code generator like TooStamply. Download the QR code and print it on signs, receipts, or table stands.' },
+      { q: 'Is the Google Review QR code free?', a: 'Yes. TooStamply generates QR codes completely free — no signup, no watermarks, no limits. You can add your business logo and customize colors at no cost.' },
+      { q: 'Where do I find my Google Review link?', a: 'Go to Google Business Profile → Home → "Get more reviews" → copy the link. Or search your business on Google Maps, click "Write a review", and copy the URL from the browser.' },
+      { q: 'Does the Google Review QR code expire?', a: 'No. Static QR codes never expire. As long as your Google Business listing is active, the QR code will work indefinitely.' },
+      { q: 'Can I add my logo to the Google Review QR code?', a: 'Yes. TooStamply lets you upload your business logo, choose custom colors, and pick from 10 shape presets and 12 frame styles — all free.' },
+    ],
+    content: `## Why Google Review QR Codes Matter
+
+88% of consumers trust online reviews as much as personal recommendations. But most satisfied customers never leave a review — not because they don't want to, but because the process has too many steps.
+
+A Google Review QR code reduces the process to a single scan. Customer scans → Google Review form opens → they type and submit. No searching, no navigating.
+
+## How to Get Your Google Review Link
+
+### Method 1: Google Business Profile Dashboard
+1. Sign in to [Google Business Profile](https://business.google.com)
+2. Go to **Home**
+3. Find the **"Get more reviews"** card
+4. Click **"Share review form"**
+5. Copy the link
+
+### Method 2: Google Maps
+1. Search your business name on Google Maps
+2. Click your business listing
+3. Click **"Write a review"**
+4. Copy the URL from the browser address bar
+
+### Method 3: Direct URL Format
+Your Google Review link follows this pattern:
+\`https://search.google.com/local/writereview?placeid=YOUR_PLACE_ID\`
+
+Find your Place ID using the [Google Place ID Finder](https://developers.google.com/maps/documentation/places/web-service/place-id).
+
+## Create Your Google Review QR Code
+
+1. **Copy your Google Review link** using any method above
+2. **Open [TooStamply QR Generator](/qr)**
+3. **Select URL type** and paste your review link
+4. **Upload your business logo** (optional but recommended)
+5. **Customize colors** to match your brand
+6. **Choose a frame** — "Scan to Review" or "Leave a Review" works great
+7. **Download as PNG** (for digital) or **SVG** (for print)
+
+## Google Review QR Code Template Ideas
+
+### Table Stand / Counter Sign
+- Print QR code at 3×3 inches minimum
+- Add text: "Enjoyed your visit? Scan to leave a review!"
+- Include your business name and Google star rating
+- Laminate for durability
+
+### Receipt / Invoice
+- Add QR code at the bottom of receipts
+- Text: "How did we do? Scan to review us on Google"
+- Works great for restaurants, salons, and service businesses
+
+### Business Card
+- Print QR code on the back of business cards
+- Combine with vCard QR on the front for a dual-purpose card
+
+### Window / Door Sticker
+- Place near the entrance or exit
+- Use a weather-resistant print
+- Text: "Review us on Google" with a star icon
+
+### Email Signature
+- Add a small QR code image to your [email signature](/signatures)
+- Link to your Google Review page
+
+## QR Code vs NFC for Google Reviews
+
+| | QR Code | NFC Stand |
+|---|---|---|
+| Cost | Free (print only) | $5–30 per stand |
+| Setup | Instant — generate and print | Buy, program, and place |
+| Range | Camera distance (6–24 inches) | Tap distance (1–2 inches) |
+| Compatibility | All smartphones | NFC-enabled phones only |
+| Customization | Full (logo, colors, shapes) | Limited |
+| Durability | Paper/laminate | Plastic/metal |
+
+For most small businesses, a printed QR code is the most cost-effective solution. NFC stands are a premium upgrade for high-traffic locations.
+
+## Tips to Get More Reviews
+
+1. **Ask at the right moment** — Right after a positive interaction
+2. **Make it visible** — Place QR codes where customers naturally pause (checkout, waiting area, table)
+3. **Keep it simple** — "Scan to review" is clearer than a paragraph of text
+4. **Respond to reviews** — Customers are more likely to leave reviews when they see you engage
+5. **Don't incentivize** — Offering rewards for reviews violates Google's policies
+
+## Related Guides
+
+- [Free QR Code Generator](/qr) — create your Google Review QR code
+- [QR Code for Business Card](/blog/qr-code-for-business-card-free) — dual-purpose cards
+- [QR Code for Restaurant Menu](/blog/qr-code-for-restaurant-menu-free) — contactless dining
+- [QR Code Design Ideas](/blog/qr-code-design-ideas-shapes-colors) — make it match your brand
+- [Free Online QR Code Scanner](/qr-scanner) — test your QR code before printing
+
+[Create your free Google Review QR code →](/qr)`,
+  },
+
+  {
+    slug: 'qr-code-for-social-media-links',
+    title: 'QR Code for Social Media Links — One Code, All Your Profiles (2026)',
+    description: 'Create a single QR code that links to all your social media profiles. Free generator for Instagram, TikTok, YouTube, LinkedIn, Twitter/X, and more. No signup required.',
+    category: 'qr',
+    date: '2026-04-08',
+    readTime: '6 min',
+    keywords: ['qr code for social media links', 'qr code multiple links', 'multiple links qr code', 'qr code for instagram', 'social media qr code', 'linktree qr code', 'qr code all social media', 'create qr code for social media links', 'free qr code generator for social media links', 'one qr code multiple links'],
+    faq: [
+      { q: 'Can I put all my social media links in one QR code?', a: 'Yes. Create a free link-in-bio page (Linktree, Beacons, or your own website) with all your profiles, then generate a QR code for that single URL using TooStamply.' },
+      { q: 'How do I create a QR code for Instagram?', a: 'Copy your Instagram profile URL (instagram.com/yourusername), paste it into TooStamply QR generator, customize with your brand colors, and download. For all social links, use a link-in-bio page instead.' },
+      { q: 'Is the social media QR code free?', a: 'Yes. TooStamply generates QR codes completely free with logo upload, custom colors, shapes, and frames. No signup or watermarks.' },
+      { q: 'What is the best QR code for multiple social media links?', a: 'The best approach is a static QR code pointing to a link-in-bio page. This gives you one permanent QR code while letting you update your social links anytime without reprinting.' },
+    ],
+    content: `## The Problem: Too Many Social Profiles, One QR Code
+
+You have Instagram, TikTok, YouTube, LinkedIn, Twitter/X, Facebook, and maybe more. Printing a separate QR code for each platform is impractical — especially on business cards, flyers, or packaging.
+
+The solution: **one QR code → one landing page → all your social links.**
+
+## Strategy 1: Link-in-Bio Page (Recommended)
+
+Create a single page that lists all your social profiles, then generate one QR code for that page.
+
+### Free Link-in-Bio Options
+- **Linktree** — free tier, customizable
+- **Beacons** — free tier with analytics
+- **Carrd** — free single-page site
+- **Your own website** — /links or /social page
+
+### How to Set Up
+1. Create your link-in-bio page with all social profiles
+2. Copy the URL
+3. Open [TooStamply QR Generator](/qr)
+4. Paste the URL and customize
+5. Download and print
+
+**Advantage:** You can update, add, or remove social links anytime without changing the QR code.
+
+## Strategy 2: Direct Platform QR Codes
+
+If you primarily want to drive traffic to one platform, create a direct QR code:
+
+### Instagram
+- URL: \`https://instagram.com/yourusername\`
+- Best for: Retail, restaurants, influencers, visual brands
+
+### TikTok
+- URL: \`https://tiktok.com/@yourusername\`
+- Best for: Entertainment, trends, younger audiences
+
+### YouTube
+- URL: \`https://youtube.com/@yourchannel\`
+- Best for: Tutorials, reviews, long-form content
+
+### LinkedIn
+- URL: \`https://linkedin.com/in/yourprofile\`
+- Best for: Professional networking, B2B, job seekers
+
+### Twitter / X
+- URL: \`https://x.com/yourusername\`
+- Best for: News, updates, community engagement
+
+### Facebook
+- URL: \`https://facebook.com/yourpage\`
+- Best for: Local businesses, community groups, events
+
+## Where to Place Your Social Media QR Code
+
+| Location | Best For |
+|---|---|
+| Business card | Networking, freelancers, sales |
+| Product packaging | E-commerce, consumer brands |
+| Event booth/banner | Conferences, trade shows |
+| Restaurant table tent | Food & beverage, hospitality |
+| Email signature | Professional communication |
+| Flyer / poster | Events, promotions, campaigns |
+| Storefront window | Retail, service businesses |
+| Resume / portfolio | Job applications, creatives |
+
+## Design Tips for Social Media QR Codes
+
+1. **Use your brand colors** — Match your QR code to your brand palette
+2. **Add your logo** — Upload your logo or a social media icon
+3. **Choose a frame** — TooStamply offers 12 frame styles including "Follow Us" and "Connect"
+4. **Keep it scannable** — Dark dots on a light background, minimum 2×2 cm for print
+5. **Test on multiple devices** — Verify the QR code works on both iOS and Android
+
+## QR Code vs Printed Handle
+
+| | QR Code | @handle printed |
+|---|---|---|
+| User effort | Scan (1 second) | Type in app (10+ seconds) |
+| Error rate | Zero | Typos common |
+| Works for all platforms | Yes (via link-in-bio) | No — one platform only |
+| Visual appeal | Customizable | Text only |
+| Trackable | With link-in-bio analytics | No |
+
+## Related Guides
+
+- [Free QR Code Generator](/qr) — create your social media QR code
+- [QR Code with Logo — Free](/blog/free-qr-code-generator-with-logo) — add your brand logo
+- [QR Code for Business Card](/blog/qr-code-for-business-card-free) — print on cards
+- [QR Code Design Ideas](/blog/qr-code-design-ideas-shapes-colors) — customize with colors and shapes
+- [Free Online QR Code Scanner](/qr-scanner) — test your code instantly
+
+[Create your social media QR code →](/qr)`,
+  },
+
+  {
+    slug: 'qr-code-message-gift-surprise',
+    title: 'QR Code Message Gift — Hidden Surprise Messages via QR Code (2026)',
+    description: 'Create a QR code with a hidden message for gifts, greeting cards, scavenger hunts, and surprise proposals. Free text-to-QR generator — no signup, no app needed to scan.',
+    category: 'qr',
+    date: '2026-04-07',
+    readTime: '5 min',
+    keywords: ['qr code message gift', 'qr code surprise message', 'qr code greeting card', 'qr code love message', 'qr code hidden message', 'text to qr code', 'qr code for gift', 'qr code scavenger hunt', 'qr code birthday card', 'personalized qr code gift'],
+    faq: [
+      { q: 'How do I create a QR code with a hidden message?', a: 'Open TooStamply QR generator, select "Text" type, type your message, customize the design, and download. The recipient scans it with their phone camera to reveal your message.' },
+      { q: 'Does the recipient need an app to read the QR code message?', a: 'No. Both iPhone (iOS 11+) and Android (9+) phones can scan QR codes using the built-in camera. No special app is needed.' },
+      { q: 'Can I include emojis in the QR code message?', a: 'Yes. TooStamply supports Unicode text including emojis. Keep in mind that longer messages create more complex QR patterns, so keep it concise for best scanning.' },
+      { q: 'How long can the message be?', a: 'QR codes can hold up to approximately 4,296 characters. However, shorter messages (under 300 characters) create simpler patterns that scan more reliably, especially when printed small.' },
+      { q: 'Does the QR code message expire?', a: 'No. Text QR codes are static — the message is encoded directly in the pattern. It will work forever, no internet connection needed.' },
+    ],
+    content: `## What Is a QR Code Message Gift?
+
+A QR code message gift is a personalized QR code that reveals a hidden text message, link, or video when scanned. It adds an interactive, tech-savvy element to greeting cards, gift boxes, scavenger hunts, and special occasions.
+
+The recipient simply points their phone camera at the QR code → the message appears on their screen.
+
+## How to Create a QR Code Message
+
+1. **Open [TooStamply QR Generator](/qr)**
+2. **Select "Text" type** for a plain message, or "URL" to link to a video/page
+3. **Type your message** — keep it under 300 characters for best results
+4. **Customize the design** — choose colors that match the occasion
+5. **Add a frame** — "Scan Me" or "Surprise Inside" style
+6. **Download as PNG** (for printing) or **SVG** (for high-quality cards)
+
+## Creative QR Code Gift Ideas
+
+### Birthday Card
+Write a heartfelt birthday message and embed it in a QR code. Print it inside a card with the text: "Scan for your birthday surprise!" You can also link to a birthday video compilation from friends and family.
+
+### Anniversary / Love Note
+Encode a love letter or link to a shared photo album. Place it in a locket, frame it, or attach it to a bouquet of flowers.
+
+### Wedding Invitation
+Link to your wedding website, RSVP form, or a video invitation. Add your monogram as the QR code logo.
+
+### Scavenger Hunt
+Create multiple QR codes, each revealing a clue to the next location. Perfect for birthdays, team building events, or proposals.
+
+### Baby Shower
+Link to the baby registry, a gender reveal video, or a heartfelt message from the parents-to-be.
+
+### Graduation Gift
+Encode a congratulatory message or link to a shared memory video. Attach to a gift or frame with the diploma.
+
+### Holiday Cards
+Add a QR code to Christmas, Hanukkah, or New Year cards that links to a family photo slideshow or video message.
+
+## Message Types You Can Encode
+
+| Type | Best For | Example |
+|---|---|---|
+| Plain text | Short personal messages | "Happy birthday! You mean the world to me." |
+| URL | Videos, photo albums, playlists | Link to a YouTube video or Google Photos album |
+| WiFi | Party/event guest WiFi access | Auto-connect guests to your home WiFi |
+| vCard | New contact sharing | Share your phone number at events |
+
+## Design Tips for Gift QR Codes
+
+- **Match the occasion** — Red and gold for holidays, pastels for baby showers, elegant black for weddings
+- **Add a logo or icon** — Upload a heart, star, or event-specific image
+- **Use a decorative frame** — TooStamply's stamp, ribbon, or ticket frames add a crafted feel
+- **Print size matters** — At least 1.5×1.5 inches for reliable scanning
+- **Test before gifting** — Always scan the final printed version with a phone
+
+## Plain Text vs URL: Which to Choose?
+
+**Plain text** works offline — the recipient doesn't need internet to read the message. Ideal for short, personal messages.
+
+**URL** is better for rich content — videos, photo albums, playlists, or interactive pages. Requires internet to access.
+
+**Pro tip:** For the best of both worlds, encode a short text message AND include a URL at the end: "Happy Birthday, Mom! Watch our video: [link]"
+
+## Related Guides
+
+- [Free QR Code Generator](/qr) — create your gift QR code
+- [Text to QR Code](/blog/qr-code-generator-with-logo-free-guide) — encode any text
+- [QR Code Design Ideas](/blog/qr-code-design-ideas-shapes-colors) — shapes, colors, and frames
+- [WiFi QR Code Generator](/blog/wifi-qr-code-generator-free) — share WiFi at events
+- [Free Online QR Code Scanner](/qr-scanner) — test your creation
+
+[Create your gift QR code message →](/qr)`,
+  },
+
+  {
+    slug: 'how-to-create-email-signature-outlook-365',
+    title: 'How to Create an Email Signature in Outlook 365 — Step-by-Step Guide (2026)',
+    description: 'Learn how to create, edit, and add an email signature in Outlook 365, Outlook desktop, and Outlook web. Step-by-step guide with screenshots for Windows, Mac, and browser.',
+    category: 'signature',
+    date: '2026-04-06',
+    readTime: '8 min',
+    keywords: ['how to create email signature in outlook', 'how to create signature in outlook 365', 'how to edit signature in outlook 365', 'how to add signature in outlook', 'outlook email signature', 'how to create a signature block in outlook', 'how to automatically add signature in outlook 365', 'how to edit signature in outlook online', 'how to add signature in outlook desktop app', 'outlook signature setup'],
+    faq: [
+      { q: 'How do I create an email signature in Outlook 365?', a: 'In Outlook 365 (web): Click the gear icon → View all Outlook settings → Mail → Compose and reply → Create your signature under "Email signature". In the desktop app: File → Options → Mail → Signatures.' },
+      { q: 'How do I add my signature automatically to every email in Outlook?', a: 'When creating your signature, set it as the default for "New messages" and "Replies/forwards" in the signature settings. This ensures it is automatically added to every email you send.' },
+      { q: 'Can I have multiple signatures in Outlook?', a: 'Yes. Outlook allows you to create multiple signatures and switch between them. Create separate signatures for formal, informal, internal, and external communications.' },
+      { q: 'How do I add an image or logo to my Outlook signature?', a: 'In the signature editor, click the image icon to insert a picture. For best results, use a pre-designed HTML signature from TooStamply — it handles image sizing, formatting, and compatibility automatically.' },
+      { q: 'Why does my Outlook signature look different when received?', a: 'Email clients render HTML differently. Signatures with complex CSS may break in some clients. Use table-based HTML layouts (like TooStamply generates) for maximum compatibility across Outlook, Gmail, and Apple Mail.' },
+    ],
+    content: `## Create a Signature in Outlook 365 (Web)
+
+### Step 1: Open Settings
+1. Sign in to [Outlook.com](https://outlook.com) or your Microsoft 365 account
+2. Click the **gear icon** (⚙️) in the top-right corner
+3. Click **"View all Outlook settings"** at the bottom
+
+### Step 2: Navigate to Signatures
+1. Select **Mail** in the left sidebar
+2. Click **Compose and reply**
+3. Scroll to **"Email signature"**
+
+### Step 3: Create Your Signature
+1. Click **"+ New signature"**
+2. Name your signature (e.g., "Work" or "Formal")
+3. Type or paste your signature in the editor
+4. Format with bold, italic, colors, and links
+5. Click **Save**
+
+### Step 4: Set as Default
+1. Under **"Select default signatures"**:
+   - **For new messages:** Choose your signature
+   - **For replies/forwards:** Choose the same or a different signature
+2. Click **Save**
+
+## Create a Signature in Outlook Desktop (Windows)
+
+### Step 1: Open Signature Settings
+1. Open Outlook desktop application
+2. Go to **File → Options → Mail**
+3. Click **"Signatures..."**
+
+### Step 2: Create New Signature
+1. Click **"New"**
+2. Name your signature
+3. Use the editor to type and format your signature
+4. To add an image: click the **image icon** and browse to your file
+
+### Step 3: Assign to Accounts
+1. Select your **email account** from the dropdown
+2. Set as default for **new messages** and/or **replies/forwards**
+3. Click **OK**
+
+## Create a Signature in Outlook for Mac
+
+1. Open Outlook → **Preferences** (⌘ + ,)
+2. Click **Signatures**
+3. Click the **"+"** button to add a new signature
+4. Type or paste your signature
+5. Close the window — it saves automatically
+6. In a new email, click **Signature** in the toolbar to select it
+
+## Add an HTML Signature (Professional Design)
+
+The built-in Outlook editor is limited. For professional signatures with logos, social icons, and clean formatting:
+
+1. **Design your signature** using [TooStamply Email Signature Generator](/signatures)
+2. **Copy the HTML signature** with one click
+3. **Paste into Outlook**:
+   - **Web:** Paste directly into the signature editor
+   - **Desktop (Windows):** Paste into the signature editor — HTML is preserved
+   - **Mac:** Compose a new email, paste the signature, select all (⌘+A), then copy and paste into Signature preferences
+
+### Why Use an HTML Signature Generator?
+
+- **Consistent formatting** across all email clients
+- **Clickable social media icons** and links
+- **Professional logo placement** with proper sizing
+- **Mobile-responsive** design
+- **One-click copy** — no coding required
+
+## Edit an Existing Signature in Outlook 365
+
+### Web:
+Settings → Mail → Compose and reply → Click the signature name → Edit → Save
+
+### Desktop (Windows):
+File → Options → Mail → Signatures → Select signature → Edit → OK
+
+### Mac:
+Preferences → Signatures → Select signature → Edit in the text area
+
+## Common Outlook Signature Issues
+
+### Signature not showing on replies
+Make sure your signature is set as default for both "New messages" AND "Replies/forwards" in the signature settings.
+
+### Images not displaying
+- Use images hosted online (URL) rather than embedded files
+- Keep image width under 600px
+- Use PNG or JPG format (avoid BMP or TIFF)
+
+### Formatting looks broken
+- Avoid using complex CSS — stick to inline styles
+- Use table-based layouts (TooStamply does this automatically)
+- Test by sending to yourself on Gmail and a phone
+
+### Signature too large
+- Keep the total signature height under 150px
+- Compress images before inserting
+- Use 3–4 lines of text maximum
+
+## Related Guides
+
+- [Free Email Signature Generator](/signatures) — design professional signatures
+- [How to Add Signature to Gmail](/how-to-add-to-gmail) — Gmail setup guide
+- [How to Add Signature to Apple Mail](/how-to-add-to-apple-mail) — Mac setup
+- [Professional Email Signature Examples](/blog/professional-email-signature-examples) — design inspiration
+- [HTML Email Signature Template](/blog/html-email-signature-template-free) — custom HTML guide
+
+[Create your professional email signature →](/signatures)`,
+  },
+
+  {
+    slug: 'email-signature-size-guide',
+    title: 'Email Signature Size Guide — Dimensions, Image Size & Best Practices (2026)',
+    description: 'The complete guide to email signature size. Ideal dimensions in pixels, image sizes for logos and banners, and formatting rules for Outlook, Gmail, and Apple Mail.',
+    category: 'signature',
+    date: '2026-04-05',
+    readTime: '5 min',
+    keywords: ['email signature size', 'email signature dimensions', 'email signature image size', 'email signature size in pixels', 'ideal email signature size', 'email signature size gmail', 'email signature size in inches', 'outlook email signature size', 'image size for email signature', 'email signature banner size'],
+    faq: [
+      { q: 'What is the ideal email signature size?', a: 'The ideal email signature is 600–700px wide and 150–200px tall. This ensures it displays correctly across desktop and mobile email clients without scrolling or clipping.' },
+      { q: 'What size should an email signature image be?', a: 'Logo: 100–200px wide, max 80px tall. Banner: 600px wide, 100–150px tall. Profile photo: 80–100px square. Keep all images under 50KB for fast loading.' },
+      { q: 'What is the best image format for email signatures?', a: 'PNG for logos with transparency, JPG for photos and banners. Avoid SVG (not supported in most email clients) and GIF (large file size, blocked by some clients).' },
+      { q: 'Why does my email signature image look blurry?', a: 'Export images at 2x the display size (e.g., 200px image displayed at 100px) for retina/high-DPI screens. Also ensure you are using PNG format for logos, not JPG.' },
+    ],
+    content: `## Email Signature Dimensions
+
+### Overall Signature Size
+| Dimension | Recommended | Maximum |
+|---|---|---|
+| Width | 600px | 700px |
+| Height | 150px | 200px |
+| Total file size | Under 50KB | 100KB |
+
+Signatures wider than 700px may be clipped or cause horizontal scrolling on mobile devices. Keep the height under 200px — signatures taller than the email body look unprofessional.
+
+### Logo Size
+| Dimension | Recommended |
+|---|---|
+| Width | 100–200px |
+| Height | 50–80px |
+| File size | Under 30KB |
+| Format | PNG (with transparency) |
+
+### Profile Photo Size
+| Dimension | Recommended |
+|---|---|
+| Width × Height | 80–100px square |
+| Shape | Circle or rounded square |
+| File size | Under 20KB |
+| Format | JPG or PNG |
+
+### Banner Size
+| Dimension | Recommended |
+|---|---|
+| Width | 600px |
+| Height | 100–150px |
+| File size | Under 50KB |
+| Format | JPG or PNG |
+
+### Social Media Icons
+| Dimension | Recommended |
+|---|---|
+| Size | 20–24px square |
+| Format | PNG with transparency |
+| Spacing | 8–12px between icons |
+
+## Size by Email Client
+
+Different email clients handle signatures differently:
+
+| Client | Max Width | Image Support | Notes |
+|---|---|---|---|
+| Gmail | 600px | Good | Clips images wider than 600px on mobile |
+| Outlook Desktop | 700px | Good | May block remote images by default |
+| Outlook Web | 600px | Good | Signature editor has limited formatting |
+| Apple Mail | 700px | Excellent | Most permissive rendering |
+| Yahoo Mail | 600px | Good | May add extra spacing |
+| Mobile (iOS/Android) | 320–400px | Varies | Always test on mobile |
+
+## Image Sizing Best Practices
+
+### Retina / High-DPI Displays
+Export images at **2x the display size** for sharp rendering on retina screens:
+- Display at 100px → Export at 200px
+- Display at 80px → Export at 160px
+- Set the HTML width attribute to the display size
+
+### File Size Optimization
+Large images slow down email loading and may be blocked:
+1. **Compress images** using TinyPNG or Squoosh
+2. **Use JPG for photos** (smaller than PNG for photographic images)
+3. **Use PNG for logos** (supports transparency, sharper for graphics)
+4. **Avoid BMP and TIFF** — not supported in most email clients
+
+### Image Hosting
+- **Hosted images** (URL) — smaller email size, but may be blocked by default
+- **Embedded images** (inline/base64) — always visible, but increases email size
+- TooStamply generates signatures with inline images for maximum compatibility
+
+## Email Signature Size in Physical Units
+
+If you're designing in Photoshop, Illustrator, or Canva:
+
+| Pixels | Inches (72 DPI) | Centimeters |
+|---|---|---|
+| 600px wide | 8.33 inches | 21.2 cm |
+| 150px tall | 2.08 inches | 5.3 cm |
+| 100px (logo) | 1.39 inches | 3.5 cm |
+| 80px (photo) | 1.11 inches | 2.8 cm |
+
+**Important:** Always design in pixels, not inches. Email clients render in pixels regardless of DPI settings.
+
+## Common Size Mistakes
+
+1. **Logo too large** — Dominates the signature, looks like an advertisement
+2. **Too many lines of text** — Keep to 3–5 lines: name, title, company, phone, website
+3. **Banner too tall** — Makes the signature longer than the email content
+4. **Social icons too big** — 20–24px is sufficient; larger icons look cluttered
+5. **No mobile testing** — Always send a test email and check on your phone
+
+## Related Guides
+
+- [Free Email Signature Generator](/signatures) — auto-sized, optimized signatures
+- [How to Add Signature to Outlook](/blog/how-to-create-email-signature-outlook-365) — setup guide
+- [How to Add Signature to Gmail](/how-to-add-to-gmail) — Gmail setup
+- [Professional Email Signature Examples](/blog/professional-email-signature-examples) — design inspiration
+- [Email Signature Design Best Practices](/blog/email-signature-design-best-practices) — formatting guide
+
+[Create a perfectly sized email signature →](/signatures)`,
+  },
+
+  {
+    slug: 'email-signature-for-students',
+    title: 'Email Signature for Students — Free Templates & Generator (2026)',
+    description: 'Create a professional email signature as a student. Free templates for college, graduate, and university students. Works with Gmail, Outlook, and university email.',
+    category: 'signature',
+    date: '2026-04-04',
+    readTime: '6 min',
+    keywords: ['email signature for students', 'student email signature template', 'student email signature generator', 'student email signature outlook', 'college student email signature', 'graduate student email signature generator', 'university email signature', 'email signature for college student', 'professional student email signature', 'student email signature example'],
+    faq: [
+      { q: 'Should students have an email signature?', a: 'Yes. A professional email signature helps students stand out when emailing professors, applying for internships, networking, and communicating with potential employers.' },
+      { q: 'What should a student include in an email signature?', a: 'Full name, university name, degree and year (e.g., "B.S. Computer Science, Class of 2027"), email, and optionally a phone number, LinkedIn profile, and portfolio link.' },
+      { q: 'Can I use my university logo in my email signature?', a: 'Most universities allow students to use the school logo in email signatures. Check your university branding guidelines or ask the communications department.' },
+      { q: 'How do I add a signature to my university email?', a: 'Most university emails use Gmail (Google Workspace) or Outlook 365. Follow the same steps as adding a personal signature — Settings → Signatures → Create new.' },
+    ],
+    content: `## Why Students Need an Email Signature
+
+As a student, your email is your professional first impression. You're emailing:
+- **Professors** for research opportunities and recommendations
+- **Recruiters** for internships and job applications
+- **Professionals** for networking and informational interviews
+- **Classmates** for group projects and organizations
+
+A professional email signature signals that you take communication seriously.
+
+## What to Include in a Student Email Signature
+
+### Essential Information
+- **Full name** — First and last name (no nicknames)
+- **University name** — Full name, not abbreviation
+- **Degree and year** — "B.S. Computer Science, Class of 2027"
+- **Email address** — University email preferred for academic communication
+
+### Optional (Recommended)
+- **Phone number** — Especially for internship/job applications
+- **LinkedIn profile** — Link to your professional profile
+- **Portfolio/website** — For design, engineering, and creative students
+- **Pronouns** — Increasingly common and appreciated
+
+### What NOT to Include
+- Personal quotes or inspirational messages
+- Multiple phone numbers
+- Social media handles (unless relevant to your field)
+- GPA or grades
+- Home address
+- Excessive colors or fonts
+
+## Student Email Signature Examples
+
+### Undergraduate Student
+**Jane Smith**
+B.A. Marketing, Class of 2027
+University of Michigan | Ross School of Business
+jane.smith@umich.edu | (555) 123-4567
+LinkedIn: linkedin.com/in/janesmith
+
+### Graduate Student / Research Assistant
+**Alex Johnson, M.S. Candidate**
+Department of Computer Science
+Stanford University
+Research: Machine Learning & NLP
+alex.johnson@stanford.edu | (555) 987-6543
+Google Scholar | GitHub | LinkedIn
+
+### PhD Candidate / Teaching Assistant
+**Dr. Maria Garcia (PhD Candidate)**
+Teaching Assistant — Introduction to Psychology
+Department of Psychology, UCLA
+maria.garcia@ucla.edu | Office Hours: MW 2–4pm, Franz Hall 3522
+
+### Student Organization Leader
+**Sam Chen**
+B.S. Mechanical Engineering, Class of 2026
+President, Engineering Student Council
+Georgia Institute of Technology
+sam.chen@gatech.edu | (555) 456-7890
+
+## How to Create Your Student Signature
+
+1. **Open [TooStamply Email Signature Generator](/signatures)**
+2. **Enter your information** — name, university, degree, contact details
+3. **Choose a template** — clean, minimal designs work best for students
+4. **Upload your university logo** (optional)
+5. **Add social links** — LinkedIn, portfolio, GitHub
+6. **Copy with one click** and paste into your email client
+
+## Setup by Email Client
+
+### Gmail (Google Workspace / University Email)
+Most universities use Google Workspace. To add your signature:
+1. Open Gmail → Settings (gear icon) → See all settings
+2. Scroll to "Signature" section
+3. Click "Create new" → paste your signature
+4. Set as default → Save changes
+
+[Detailed Gmail guide →](/how-to-add-to-gmail)
+
+### Outlook 365 (University Email)
+Many universities use Microsoft 365. To add your signature:
+1. Settings → View all Outlook settings
+2. Mail → Compose and reply
+3. Create new signature → paste
+4. Set as default → Save
+
+[Detailed Outlook guide →](/blog/how-to-create-email-signature-outlook-365)
+
+### Apple Mail
+1. Mail → Preferences → Signatures
+2. Select your university email account
+3. Click "+" → paste your signature
+4. Uncheck "Always match my default message font"
+
+[Detailed Apple Mail guide →](/how-to-add-to-apple-mail)
+
+## Tips for Student Email Signatures
+
+1. **Keep it minimal** — 3–4 lines is ideal. Don't overload with information
+2. **Use your university email** for academic and professional communication
+3. **Update yearly** — Change your class year and roles as they evolve
+4. **Match the context** — Create separate signatures for academic and job search emails
+5. **Proofread** — A typo in your signature undermines your professionalism
+
+## Related Guides
+
+- [Free Email Signature Generator](/signatures) — create your signature in 30 seconds
+- [Professional Email Signature Examples](/blog/professional-email-signature-examples) — design inspiration
+- [How to Add Signature to Gmail](/how-to-add-to-gmail) — setup guide
+- [How to Add Signature to Outlook](/blog/how-to-create-email-signature-outlook-365) — Outlook guide
+- [Email Signature Design Best Practices](/blog/email-signature-design-best-practices) — formatting tips
+
+[Create your free student email signature →](/signatures)`,
+  },
+
+  {
+    slug: 'email-signature-for-teachers',
+    title: 'Email Signature for Teachers — Free Templates & Professional Examples (2026)',
+    description: 'Create a professional email signature for teachers and educators. Free templates for K-12, college, and university teachers. Includes scheduling links, classroom info, and school branding.',
+    category: 'signature',
+    date: '2026-04-03',
+    readTime: '6 min',
+    keywords: ['email signature for teachers', 'teacher email signature template', 'teacher email signature generator', 'teacher email signature canva', 'teacher email signature template free', 'quotes for email signature teacher', 'teacher email signature quotes', 'free email signature for teachers', 'educator email signature', 'school email signature'],
+    faq: [
+      { q: 'What should a teacher include in their email signature?', a: 'Full name, title/subject, school name, email, phone or extension, office hours or availability, and optionally a link to your class website, scheduling tool, or school portal.' },
+      { q: 'Should teachers include quotes in their email signature?', a: 'A short, professional quote can add personality, but keep it brief (one line) and appropriate for all audiences including parents, administrators, and students.' },
+      { q: 'Can I use the school logo in my email signature?', a: 'Most schools encourage teachers to use the official logo. Check with your administration for approved branding assets and guidelines.' },
+      { q: 'How do I create a free teacher email signature?', a: 'Use TooStamply Email Signature Generator — it is 100% free, requires no signup, and works with Gmail, Outlook, and Apple Mail. Choose a template, add your details, and copy with one click.' },
+    ],
+    content: `## Why Teachers Need a Professional Email Signature
+
+Teachers send hundreds of emails per year to parents, students, colleagues, and administrators. A professional email signature:
+
+- **Establishes credibility** with parents and guardians
+- **Provides quick access** to scheduling links, class websites, and contact info
+- **Saves time** — no need to re-type your details in every email
+- **Represents your school** with consistent, professional branding
+
+## What to Include in a Teacher Email Signature
+
+### Essential Information
+- **Full name** with title (Mr., Ms., Mrs., Dr., Prof.)
+- **Subject and grade level** — "5th Grade Math" or "AP Chemistry"
+- **School name** — Full name with optional logo
+- **Email address** — School email
+- **Phone / extension** — Office or school phone
+
+### Recommended Additions
+- **Office hours / availability** — "Available: M–F 7:30am–3:30pm"
+- **Class website or portal** — Google Classroom, Canvas, Schoology link
+- **Scheduling link** — Calendly or similar for parent conferences
+- **School address** — Especially for new parents
+
+### Optional
+- **Professional quote** — Keep it short and appropriate
+- **Pronouns** — Increasingly common in educational settings
+- **Department** — For middle school, high school, and university
+
+## Teacher Email Signature Examples
+
+### Elementary Teacher
+**Mrs. Sarah Thompson**
+3rd Grade Teacher
+Maplewood Elementary School
+sarah.thompson@maplewood.edu | Ext. 234
+Office Hours: M–F 7:30am–3:30pm
+Google Classroom: [classroom.google.com/myclass]
+
+### High School Teacher
+**Mr. David Park, M.Ed.**
+AP Physics & Honors Chemistry
+Lincoln High School
+david.park@lhsdistrict.org | (555) 234-5678 x312
+Office Hours: Tue/Thu 3:00–4:00pm | Room 214
+Book a Conference: [calendly.com/mrpark]
+
+### College / University Professor
+**Dr. Emily Chen, Ph.D.**
+Assistant Professor of English Literature
+Department of English, Boston University
+emily.chen@bu.edu | (555) 876-5432
+Office: Room 418, College of Arts & Sciences
+Office Hours: MW 2–4pm or by appointment
+
+### Substitute / Part-Time Teacher
+**Alex Rivera**
+Substitute Teacher
+Springfield Unified School District
+alex.rivera@susd.org | (555) 345-6789
+
+## Inspirational Quotes for Teacher Signatures
+
+If you'd like to add a quote, keep it to one short line:
+
+- *"Education is the kindling of a flame, not the filling of a vessel." — Socrates*
+- *"Tell me and I forget. Teach me and I remember. Involve me and I learn." — Benjamin Franklin*
+- *"Every child deserves a champion." — Rita Pierson*
+- *"The beautiful thing about learning is that no one can take it away from you." — B.B. King*
+- *"Teaching is the greatest act of optimism." — Colleen Wilcox*
+
+**Tip:** Choose a quote that reflects your teaching philosophy, not just a popular saying.
+
+## How to Create Your Teacher Signature
+
+1. **Open [TooStamply Email Signature Generator](/signatures)**
+2. **Fill in your details** — name, title, school, contact info
+3. **Choose a clean template** — Pillar or Horizon work well for educators
+4. **Upload your school logo** (optional)
+5. **Add links** — class website, scheduling tool
+6. **Copy with one click** → paste into Gmail, Outlook, or Apple Mail
+
+## Tips for Teacher Email Signatures
+
+1. **Keep it professional** — Parents and administrators will see every email
+2. **Include availability** — Reduces "when can I reach you?" follow-up emails
+3. **Link to resources** — Class website, portal, or scheduling saves time
+4. **Update each semester** — Change office hours, room numbers, subjects
+5. **Use school branding** — Logo and school colors reinforce identity
+6. **Test on mobile** — Many parents read email on their phones
+
+## Related Guides
+
+- [Free Email Signature Generator](/signatures) — create your signature instantly
+- [Professional Email Signature Examples](/blog/professional-email-signature-examples) — more design ideas
+- [How to Add Signature to Gmail](/how-to-add-to-gmail) — Google Workspace setup
+- [How to Add Signature to Outlook](/blog/how-to-create-email-signature-outlook-365) — Outlook setup
+- [Email Signature Design Best Practices](/blog/email-signature-design-best-practices) — formatting rules
+
+[Create your free teacher email signature →](/signatures)`,
+  },
+
+  {
+    slug: 'qr-code-landing-page-guide',
+    title: 'QR Code Landing Page — How to Create a Scannable Marketing Page (2026)',
+    description: 'Learn how to create an effective QR code landing page that converts. Best practices for mobile-first design, fast loading, and clear CTAs. Free QR code generator included.',
+    category: 'qr',
+    date: '2026-04-02',
+    readTime: '6 min',
+    keywords: ['qr code landing page', 'qr code marketing', 'qr code campaign', 'mobile landing page qr code', 'qr code call to action', 'qr code for marketing', 'scan to land page', 'qr code website example', 'qr code conversion', 'qr code best practices marketing'],
+    faq: [
+      { q: 'What is a QR code landing page?', a: 'A QR code landing page is a mobile-optimized web page specifically designed to be the destination of a QR code scan. It should load fast, display well on mobile, and have a clear call to action.' },
+      { q: 'Should a QR code link to a homepage or a landing page?', a: 'A dedicated landing page almost always converts better. Homepages have many navigation options that distract. A landing page has one clear goal — sign up, buy, download, review, etc.' },
+      { q: 'How fast should a QR code landing page load?', a: 'Under 3 seconds on mobile. 53% of mobile users abandon sites that take longer than 3 seconds to load. Optimize images, minimize scripts, and use a fast hosting provider.' },
+      { q: 'Can I track QR code scans?', a: 'Yes. Use UTM parameters on your landing page URL (e.g., ?utm_source=qr&utm_campaign=flyer) and track in Google Analytics. This works with free static QR codes — no paid dynamic QR service needed.' },
+    ],
+    content: `## Why QR Codes Need Dedicated Landing Pages
+
+A QR code on a poster, flyer, or product links to... where? If the answer is your homepage, you're losing conversions.
+
+**The problem with linking to your homepage:**
+- Too many navigation options
+- Not optimized for mobile
+- No clear call to action
+- Doesn't match the context of the scan
+
+**A dedicated landing page:**
+- Has one clear goal
+- Is mobile-first
+- Matches the promise of the QR code
+- Loads fast
+
+## Anatomy of a High-Converting QR Code Landing Page
+
+### 1. Mobile-First Design
+100% of QR code traffic comes from mobile devices. Design for phones first:
+- Single column layout
+- Large, tappable buttons (minimum 44×44px)
+- Readable text without zooming (16px minimum)
+- No horizontal scrolling
+
+### 2. Fast Loading Speed
+- **Target: Under 3 seconds on 4G**
+- Compress all images
+- Minimize JavaScript
+- Use lazy loading for below-the-fold content
+- Consider AMP (Accelerated Mobile Pages)
+
+### 3. Clear Call to Action
+Every landing page needs ONE primary action:
+- "Leave a Review" — for review QR codes
+- "Download Now" — for app promotion
+- "Get Your Discount" — for retail/restaurant
+- "Sign Up Free" — for service/SaaS
+- "View Menu" — for restaurants
+
+### 4. Context Matching
+The landing page should match the context of where the QR code was scanned:
+- **Restaurant table tent** → Menu, WiFi, or review page
+- **Product packaging** → Setup guide, warranty, or feedback form
+- **Business card** → Contact info, portfolio, or LinkedIn
+- **Event poster** → Registration, schedule, or tickets
+
+## QR Code Landing Page Examples
+
+### Restaurant
+- Header: "Welcome to [Restaurant Name]!"
+- Menu button (primary CTA)
+- WiFi password
+- Review link
+- Social media follow buttons
+
+### Retail Store
+- Header: "Exclusive In-Store Offer"
+- Discount code or coupon
+- "Shop Online" button
+- Email signup for future deals
+
+### Real Estate
+- Header: "Property Details"
+- Photo gallery
+- Key specs (beds, baths, sqft, price)
+- "Schedule a Tour" button
+- Agent contact info
+
+### Event
+- Header: "Welcome to [Event Name]"
+- Schedule/agenda
+- Map/directions
+- WiFi password
+- Social hashtag
+
+## How to Track QR Code Scans (Free)
+
+You don't need expensive dynamic QR codes to track scans. Use UTM parameters:
+
+**URL Structure:**
+\`https://yoursite.com/landing-page?utm_source=qr&utm_medium=print&utm_campaign=flyer-spring-2026\`
+
+**Track in Google Analytics:**
+1. Go to Acquisition → Campaigns
+2. Filter by source = "qr"
+3. See scans, bounce rate, and conversions
+
+**UTM Parameter Guide:**
+| Parameter | Example | Purpose |
+|---|---|---|
+| utm_source | qr | Identifies QR code as the source |
+| utm_medium | print, packaging, card | Where the QR code was placed |
+| utm_campaign | spring-sale, menu-v2 | Campaign or version name |
+
+## Creating Your QR Code
+
+1. Build your landing page
+2. Add UTM parameters to the URL
+3. Open [TooStamply QR Generator](/qr)
+4. Select "URL" → paste your full URL with UTM parameters
+5. Customize with brand colors and logo
+6. Download as PNG (digital) or SVG (print)
+7. Test the full flow: scan → page load → CTA works
+
+## Common Mistakes
+
+1. **Linking to the homepage** — Always use a dedicated landing page
+2. **Not testing on mobile** — All QR traffic is mobile
+3. **Slow page speed** — Optimize images and minimize scripts
+4. **No clear CTA** — One page, one action
+5. **Too much text** — Scanners want quick information, not essays
+6. **No tracking** — Always add UTM parameters
+
+## Related Guides
+
+- [Free QR Code Generator](/qr) — create QR codes with tracking URLs
+- [Google Review QR Code](/blog/google-review-qr-code-generator-free) — restaurant & business reviews
+- [QR Code for Business Card](/blog/qr-code-for-business-card-free) — networking QR codes
+- [QR Code Design Ideas](/blog/qr-code-design-ideas-shapes-colors) — brand-matched designs
+- [Free Online QR Code Scanner](/qr-scanner) — test before printing
+
+[Create your QR code →](/qr)`,
+  },
+
+  {
+    slug: 'qr-code-multiple-links-one-code',
+    title: 'QR Code with Multiple Links — One Code, Many Destinations (2026)',
+    description: 'Create a single QR code that opens multiple links. Best methods for combining URLs into one QR code — social media, business cards, menus, and marketing materials.',
+    category: 'qr',
+    date: '2026-04-01',
+    readTime: '5 min',
+    keywords: ['qr code multiple links', 'multiple links qr code', 'multiple links in one qr code', 'qr code multi url', 'qr code multiple urls', 'one qr code multiple links', 'qr code all links', 'qr code link hub', 'qr code linktree', 'multi link qr code generator'],
+    faq: [
+      { q: 'Can a QR code contain multiple links?', a: 'A QR code encodes one piece of data (one URL). To link to multiple destinations, encode a URL that points to a landing page, link-in-bio page, or link hub that lists all your links.' },
+      { q: 'What is the best way to put multiple links in one QR code?', a: 'Create a link-in-bio page (Linktree, Beacons, Carrd, or your own website) with all your links, then generate a QR code for that single URL. This lets you update links without reprinting the QR code.' },
+      { q: 'Can I change the links after printing the QR code?', a: 'If you use a link-in-bio page or your own website, yes — update the page anytime without changing the QR code. If you encoded a direct URL, the QR code cannot be changed after printing.' },
+      { q: 'Is there a free multi-link QR code generator?', a: 'Yes. Create a free link hub page (Linktree free tier, Carrd, or an HTML page on your site), then use TooStamply to generate a free QR code for that URL.' },
+    ],
+    content: `## The Challenge: One QR Code, Many Links
+
+A QR code can only encode one piece of data — typically one URL. But businesses and creators often need to share multiple links:
+
+- Website + Instagram + LinkedIn + YouTube
+- Menu + WiFi + Reviews + Order online
+- Portfolio + Resume + GitHub + Contact
+
+The solution is a **link hub page** — one URL that displays all your links.
+
+## Method 1: Link-in-Bio Page (Easiest)
+
+A link-in-bio service creates a single page with all your links:
+
+### Free Options
+| Service | Free Plan | Custom Domain | Analytics |
+|---|---|---|---|
+| Linktree | Yes (5 links) | Paid | Basic free |
+| Beacons | Yes (unlimited) | Paid | Yes |
+| Carrd | Yes (1 page) | Paid | No |
+| Bio.link | Yes (unlimited) | Paid | Basic |
+
+### Setup
+1. Create a free account on any link-in-bio service
+2. Add all your links with titles and icons
+3. Copy the URL (e.g., linktr.ee/yourbrand)
+4. Generate a QR code at [TooStamply](/qr)
+5. Print and distribute
+
+**Pros:** Free, easy to update, analytics included
+**Cons:** Third-party branding, page may look generic
+
+## Method 2: Your Own Landing Page (Best Control)
+
+Create a simple page on your own website:
+
+### Benefits
+- **Full brand control** — your domain, your design
+- **No third-party branding** — professional appearance
+- **SEO benefits** — drives traffic to your domain
+- **Unlimited links** — no restrictions
+- **Analytics** — Google Analytics, UTM tracking
+
+### Example Structure
+\`yoursite.com/links\` or \`yoursite.com/go\`
+
+Include:
+- Logo and brand colors
+- Organized link buttons
+- Contact information
+- Social media icons
+
+## Method 3: Smart URL Redirects
+
+If you have access to your web server, create short redirect URLs:
+
+- \`yoursite.com/menu\` → full menu page
+- \`yoursite.com/wifi\` → WiFi credentials page
+- \`yoursite.com/review\` → Google Review link
+
+Then create a hub page listing all these short links, and generate one QR code for the hub.
+
+## Use Cases
+
+### Business Card
+One QR code on the back of your card links to:
+- Website
+- LinkedIn
+- Portfolio
+- Calendar booking link
+- Phone/email (as clickable links)
+
+### Restaurant Table Tent
+One QR code for:
+- Digital menu
+- WiFi password
+- Google Reviews
+- Instagram follow
+- Online ordering
+
+### Event / Conference
+One QR code on your badge or booth:
+- LinkedIn profile
+- Company website
+- Product demo
+- Slide deck
+- Contact form
+
+### Product Packaging
+One QR code for:
+- Setup guide
+- Warranty registration
+- Customer support
+- Product reviews
+- Related products
+
+## How to Create Your Multi-Link QR Code
+
+1. **Set up your link hub** — Linktree, Carrd, or your own page
+2. **Add all destination links** with clear labels
+3. **Test the page on mobile** — all QR traffic is mobile
+4. **Copy the hub URL**
+5. **Open [TooStamply QR Generator](/qr)** → select URL type
+6. **Paste the hub URL** with UTM parameters for tracking
+7. **Customize** — brand colors, logo, frame
+8. **Download and print**
+
+## Tips for Multi-Link QR Codes
+
+- **Prioritize links** — Put the most important link first
+- **Use clear labels** — "View Menu" not just "Click here"
+- **Keep the page fast** — Under 3 seconds load time on mobile
+- **Update regularly** — Remove broken links, add new ones
+- **Track clicks** — Use UTM parameters or link-in-bio analytics
+
+## Related Guides
+
+- [Free QR Code Generator](/qr) — create your multi-link QR code
+- [QR Code for Social Media Links](/blog/qr-code-for-social-media-links) — social media hub setup
+- [QR Code for Business Card](/blog/qr-code-for-business-card-free) — networking QR codes
+- [QR Code Landing Page Guide](/blog/qr-code-landing-page-guide) — optimize your destination page
+- [Free Online QR Code Scanner](/qr-scanner) — test your code
+
+[Create your multi-link QR code →](/qr)`,
+  },
+
+  {
+    slug: 'email-signature-design-ideas-inspiration',
+    title: '15 Email Signature Design Ideas — Professional Layouts & Inspiration (2026)',
+    description: 'Get inspired by 15 professional email signature design ideas. Modern layouts, creative styles, and best practices for business, creative, and personal signatures.',
+    category: 'signature',
+    date: '2026-03-30',
+    readTime: '7 min',
+    keywords: ['email signature design ideas', 'email signature design', 'professional email signature design', 'email signature inspiration', 'email signature layout', 'creative email signature', 'modern email signature', 'email signature design canva', 'email signature design template', 'business email signature design'],
+    faq: [
+      { q: 'What makes a good email signature design?', a: 'A good email signature is clean, professional, and consistent with your brand. It should be under 4 lines of text, include your key contact details, use 1–2 fonts, and work well on both desktop and mobile.' },
+      { q: 'Should I include a photo in my email signature?', a: 'It depends on your industry. Real estate agents, consultants, and sales professionals benefit from a headshot. For most corporate roles, a logo is more appropriate than a personal photo.' },
+      { q: 'How many colors should an email signature have?', a: 'Stick to 2–3 colors maximum. Use your brand primary color for your name or divider, a neutral color (gray or dark gray) for text, and optionally an accent color for links.' },
+      { q: 'Can I create an email signature design for free?', a: 'Yes. TooStamply offers 6 professionally designed templates completely free — no signup, no watermarks. Choose a template, fill in your details, and copy with one click.' },
+    ],
+    content: `## What Makes a Great Email Signature?
+
+Before diving into design ideas, here are the fundamentals every signature should follow:
+
+- **3–5 lines** of text maximum
+- **1–2 fonts** (one for name, one for details)
+- **2–3 colors** — primary, text, and accent
+- **Under 700px wide** for email client compatibility
+- **Mobile-responsive** — looks good on phone screens
+
+## 15 Email Signature Design Ideas
+
+### 1. The Classic Horizontal
+Name and title on the first line, contact details on the second. Clean divider line. Logo on the left. This is the safest choice for corporate environments.
+
+**Best for:** Corporate, finance, legal, government
+
+### 2. The Vertical Card
+Logo stacked above name, with details flowing vertically. Social icons at the bottom. Compact and elegant.
+
+**Best for:** Startups, tech companies, creative agencies
+
+### 3. The Photo Signature
+Circular headshot on the left, name and details on the right. Creates a personal connection.
+
+**Best for:** Real estate, consulting, sales, coaching
+
+### 4. The Minimal
+Name in bold. One line of contact info. No logo, no icons, no colors. Maximum professionalism through simplicity.
+
+**Best for:** Executives, academics, writers, journalists
+
+### 5. The Banner Signature
+Full-width banner image at the bottom promoting a product, event, or campaign. Rotatable for seasonal promotions.
+
+**Best for:** Marketing teams, event promotion, product launches
+
+### 6. The Social-First
+Large social media icons prominently displayed. Perfect for content creators and influencers who want to grow their following.
+
+**Best for:** Influencers, content creators, social media managers
+
+### 7. The CTA Signature
+Includes a clear call-to-action button: "Book a Meeting", "Download Our Guide", "View Portfolio". Drives conversions from every email.
+
+**Best for:** Sales, business development, consultants
+
+### 8. The Two-Column
+Information split into two columns — contact details on the left, social links and CTA on the right. Efficient use of space.
+
+**Best for:** Marketing professionals, agencies, multi-brand companies
+
+### 9. The Brand-Heavy
+Large logo, brand colors throughout, tagline included. Every email reinforces brand identity.
+
+**Best for:** Brand managers, PR professionals, franchises
+
+### 10. The Credential Signature
+Name followed by certifications, degrees, or professional designations (CPA, PMP, MD, Ph.D.). Establishes authority.
+
+**Best for:** Doctors, lawyers, CPAs, engineers, academics
+
+### 11. The Green Signature
+Includes a "Please consider the environment before printing this email" note. Subtle but meaningful for sustainability-focused organizations.
+
+**Best for:** Environmental organizations, B-corps, eco-conscious brands
+
+### 12. The Award/Badge Signature
+Features badges like "Inc. 5000", "Best of 2026", or certification logos. Builds trust through social proof.
+
+**Best for:** Award-winning businesses, certified professionals
+
+### 13. The Scheduling Signature
+Prominently features a "Book a Meeting" link with Calendly, Cal.com, or similar. Eliminates email back-and-forth for scheduling.
+
+**Best for:** Anyone who frequently schedules meetings
+
+### 14. The Multilingual Signature
+Name and key details displayed in two languages. Essential for international business.
+
+**Best for:** International business, translation, diplomacy, global teams
+
+### 15. The Student/Entry-Level
+Clean, minimal, university-branded. Shows professionalism without overclaiming authority.
+
+**Best for:** Students, recent graduates, interns
+
+## Design Principles
+
+### Color
+- **Primary color** for your name or a vertical/horizontal divider
+- **Dark gray (#333 or #4A4A4A)** for body text — avoid pure black
+- **Accent color** for links and social icons
+- Match your company/personal brand colors
+
+### Typography
+- **Name:** Bold, slightly larger (14–16px)
+- **Details:** Regular weight, smaller (12–13px)
+- Use web-safe fonts: Arial, Helvetica, Georgia, Verdana
+- Avoid decorative or script fonts
+
+### Spacing
+- **8–12px** between sections
+- **4–6px** between lines within a section
+- Don't crowd elements — whitespace is your friend
+
+### Dividers
+- **Vertical line** (pipe character) — modern, compact
+- **Horizontal line** — traditional, clear separation
+- **Color block** — brand-forward, eye-catching
+- **None** — minimalist approach
+
+## Create Your Signature Design
+
+TooStamply offers 6 professionally designed templates that follow these principles:
+
+1. **Horizon** — Classic horizontal layout with divider
+2. **Pillar** — Vertical card with stacked elements
+3. **Summit** — Bold, brand-forward design
+4. **Studio** — Creative layout with photo support
+5. **Thread** — Minimal, text-focused
+6. **Prism** — Modern two-column design
+
+All templates are free, require no signup, and generate cross-client-compatible HTML.
+
+## Related Guides
+
+- [Free Email Signature Generator](/signatures) — 6 free professional templates
+- [Professional Email Signature Examples](/blog/professional-email-signature-examples) — real-world examples
+- [Email Signature Size Guide](/blog/email-signature-size-guide) — dimensions and image sizes
+- [Email Signature Design Best Practices](/blog/email-signature-design-best-practices) — formatting rules
+- [How to Add Signature to Gmail](/how-to-add-to-gmail) — setup guide
+
+[Design your email signature →](/signatures)`,
+  },
+
+  {
+    slug: 'email-signature-quotes-professional',
+    title: '75 Professional Email Signature Quotes — Inspiring, Funny & Unique (2026)',
+    description: 'Find the perfect quote for your email signature. 75 curated quotes organized by category: professional, inspirational, funny, short, and industry-specific. Copy and paste ready.',
+    category: 'signature',
+    date: '2026-03-29',
+    readTime: '8 min',
+    keywords: ['email signature quotes', 'unique email signature quotes', 'short email signature quotes for work', 'positive inspirational quotes for email signature', 'email signature quotes funny', 'short quotes for email signature', 'professional email signature quotes', 'short signature quotes', 'email signature tagline', 'motivational quotes for email signature'],
+    faq: [
+      { q: 'Should I include a quote in my email signature?', a: 'It depends on your industry and audience. Quotes work well for educators, creatives, coaches, and consultants. In corporate, legal, or finance environments, a clean signature without a quote is typically more appropriate.' },
+      { q: 'How long should an email signature quote be?', a: 'One line — ideally under 80 characters. Long quotes push your signature below the fold and can look unprofessional. Think tagline, not paragraph.' },
+      { q: 'Should I attribute the quote?', a: 'Yes, always attribute quotes. Using someone else\'s words without credit is both ethically questionable and looks careless. Format: "Quote text" — Author Name' },
+      { q: 'Can I use a quote I made up myself?', a: 'Yes, original quotes and personal mottos work great. Just don\'t attribute them to someone famous. Present them as your own: "Your original quote here" or use it as a tagline without quotes.' },
+    ],
+    content: `## How to Choose the Right Quote
+
+Before scrolling through options, consider:
+
+1. **Your audience** — Who reads your emails? Clients, colleagues, students, or all three?
+2. **Your industry** — Creative fields are more quote-friendly than law firms
+3. **Your brand** — The quote should reflect your values or personality
+4. **Length** — One line maximum. If you need a second line, the quote is too long
+
+## Professional & Business Quotes
+
+1. *"The best way to predict the future is to create it."* — Peter Drucker
+2. *"Done is better than perfect."* — Sheryl Sandberg
+3. *"Simplicity is the ultimate sophistication."* — Leonardo da Vinci
+4. *"Innovation distinguishes between a leader and a follower."* — Steve Jobs
+5. *"Your work is going to fill a large part of your life. Do great work."* — Steve Jobs
+6. *"The only way to do great work is to love what you do."* — Steve Jobs
+7. *"Think different."* — Apple
+8. *"Move fast and fix things."* — Adapted
+9. *"Quality is not an act, it is a habit."* — Aristotle
+10. *"Be so good they can't ignore you."* — Steve Martin
+
+## Inspirational & Motivational Quotes
+
+11. *"What you do today can improve all your tomorrows."* — Ralph Marston
+12. *"Start where you are. Use what you have. Do what you can."* — Arthur Ashe
+13. *"The secret of getting ahead is getting started."* — Mark Twain
+14. *"It always seems impossible until it is done."* — Nelson Mandela
+15. *"Success is not final, failure is not fatal: it is the courage to continue."* — Winston Churchill
+16. *"Believe you can and you're halfway there."* — Theodore Roosevelt
+17. *"In the middle of difficulty lies opportunity."* — Albert Einstein
+18. *"Well done is better than well said."* — Benjamin Franklin
+19. *"Action is the foundational key to all success."* — Pablo Picasso
+20. *"The future belongs to those who believe in the beauty of their dreams."* — Eleanor Roosevelt
+
+## Short & Punchy Quotes (Under 50 Characters)
+
+21. *"Less but better."* — Dieter Rams
+22. *"Make it simple, but significant."* — Don Draper
+23. *"Stay hungry, stay foolish."* — Steve Jobs
+24. *"Create. Share. Repeat."*
+25. *"Progress, not perfection."*
+26. *"Think. Build. Ship."*
+27. *"Work smart, rest well."*
+28. *"Design is intelligence made visible."* — Alina Wheeler
+29. *"Keep it simple."*
+30. *"Onward and upward."*
+
+## Funny & Lighthearted Quotes
+
+31. *"I haven't failed. I've found 10,000 ways that don't work."* — Thomas Edison
+32. *"The elevator to success is out of order. Take the stairs."* — Zig Ziglar
+33. *"I'm not superstitious, but I am a little stitious."* — Michael Scott
+34. *"Please excuse the brevity; sent from a device with a tiny keyboard and big thumbs."*
+35. *"If at first you don't succeed, redefine success."*
+36. *"My email is brief because I respect your time (and my lunch break)."*
+37. *"Warning: I've been known to respond with GIFs."*
+38. *"Powered by coffee and good intentions."*
+39. *"I put the 'pro' in procrastinate."*
+40. *"This email is carbon neutral. It cost zero trees."*
+
+## For Teachers & Educators
+
+41. *"Education is the kindling of a flame, not the filling of a vessel."* — Socrates
+42. *"Tell me and I forget. Teach me and I remember. Involve me and I learn."* — Benjamin Franklin
+43. *"Every child deserves a champion."* — Rita Pierson
+44. *"The beautiful thing about learning is that no one can take it away from you."* — B.B. King
+45. *"Teaching is the greatest act of optimism."* — Colleen Wilcox
+46. *"Education is the most powerful weapon to change the world."* — Nelson Mandela
+47. *"A good teacher can inspire hope and ignite the imagination."* — Brad Henry
+48. *"The mind is not a vessel to be filled, but a fire to be kindled."* — Plutarch
+49. *"Children are not things to be molded, but people to be unfolded."* — Jess Lair
+50. *"Teaching kids to count is fine, but teaching them what counts is best."* — Bob Talbert
+
+## For Creatives & Designers
+
+51. *"Design is not just what it looks like. Design is how it works."* — Steve Jobs
+52. *"Creativity is intelligence having fun."* — Albert Einstein
+53. *"Good design is obvious. Great design is transparent."* — Joe Sparano
+54. *"Every artist was first an amateur."* — Ralph Waldo Emerson
+55. *"The details are not the details. They make the design."* — Charles Eames
+56. *"Color is a power which directly influences the soul."* — Wassily Kandinsky
+57. *"Creativity takes courage."* — Henri Matisse
+58. *"Art is the lie that enables us to realize the truth."* — Pablo Picasso
+59. *"The chief enemy of creativity is good sense."* — Pablo Picasso
+60. *"Create with the heart; build with the mind."* — Criss Jami
+
+## For Tech & Engineering
+
+61. *"Talk is cheap. Show me the code."* — Linus Torvalds
+62. *"First, solve the problem. Then, write the code."* — John Johnson
+63. *"Code is like humor. When you have to explain it, it's bad."* — Cory House
+64. *"The best error message is the one that never shows up."* — Thomas Fuchs
+65. *"Perfection is achieved not when there is nothing to add, but when there is nothing to take away."* — Antoine de Saint-Exupéry
+
+## For Sales & Consulting
+
+66. *"People don't buy what you do; they buy why you do it."* — Simon Sinek
+67. *"Your most unhappy customers are your greatest source of learning."* — Bill Gates
+68. *"The goal is not to do business with everyone who needs what you have. The goal is to do business with people who believe what you believe."* — Simon Sinek
+69. *"Stop selling. Start helping."* — Zig Ziglar
+70. *"Success is walking from failure to failure with no loss of enthusiasm."* — Winston Churchill
+
+## Universal / Timeless
+
+71. *"Be the change you wish to see in the world."* — Mahatma Gandhi
+72. *"We rise by lifting others."* — Robert Ingersoll
+73. *"The only limit to our realization of tomorrow is our doubts of today."* — Franklin D. Roosevelt
+74. *"What we think, we become."* — Buddha
+75. *"Do what you can, with what you have, where you are."* — Theodore Roosevelt
+
+## How to Add a Quote to Your Email Signature
+
+1. **Choose your quote** from the lists above
+2. **Open [TooStamply Email Signature Generator](/signatures)**
+3. **Design your signature** with your contact details
+4. **Add the quote** as the last line in italic, smaller text
+5. **Copy and paste** into Gmail, Outlook, or Apple Mail
+
+**Formatting tip:** Use a slightly smaller font size (11px) and italic style for the quote. Color it in a lighter gray to distinguish it from your contact information.
+
+## Related Guides
+
+- [Free Email Signature Generator](/signatures) — add your favorite quote
+- [Email Signature Design Ideas](/blog/email-signature-design-ideas-inspiration) — layout inspiration
+- [Email Signature for Teachers](/blog/email-signature-for-teachers) — educator-specific templates
+- [Professional Email Signature Examples](/blog/professional-email-signature-examples) — real-world designs
+- [Email Signature Design Best Practices](/blog/email-signature-design-best-practices) — formatting guide
+
+[Create your email signature with a quote →](/signatures)`,
+  },
+
+  {
+    slug: 'video-to-qr-code-free-guide',
+    title: 'Video to QR Code — How to Link a Video with a Free QR Code (2026)',
+    description: 'Convert any video to a QR code for free. Link YouTube, Vimeo, Google Drive, or any hosted video to a scannable QR code. No signup, no expiration.',
+    category: 'qr',
+    date: '2026-03-28',
+    readTime: '5 min',
+    keywords: ['video to qr code', 'video to qr code for free', 'video qr code generator', 'youtube video qr code', 'qr code for video', 'convert video to qr code', 'video link qr code', 'qr code video message', 'free video qr code generator', 'how to make a qr code for a video'],
+    faq: [
+      { q: 'Can I put a video in a QR code?', a: 'A QR code cannot store a video file directly — video files are too large. Instead, you create a QR code that links to your video hosted on YouTube, Vimeo, Google Drive, or any other video platform.' },
+      { q: 'How do I create a QR code for a YouTube video?', a: 'Copy the YouTube video URL, open TooStamply QR Generator, select URL type, paste the link, customize, and download. Free, no signup required.' },
+      { q: 'Does the video QR code expire?', a: 'The QR code itself never expires (it\'s static). The video will remain accessible as long as it stays published on the hosting platform.' },
+      { q: 'What is the best video hosting for QR codes?', a: 'YouTube (free, unlimited, fast loading), Vimeo (cleaner player, privacy options), or Google Drive (for private/unlisted videos). Choose based on whether the video is public or private.' },
+    ],
+    content: `## How Video QR Codes Work
+
+A QR code cannot store a video file directly — even a short video would exceed the 4KB data limit of a QR code by thousands of times.
+
+Instead, a **video QR code** is simply a QR code that encodes a URL pointing to your video. When someone scans it, their phone opens the video in a browser or the platform's app.
+
+**Scan → URL opens → Video plays**
+
+## Step-by-Step: Create a Video QR Code
+
+### 1. Upload Your Video
+Choose a hosting platform:
+
+| Platform | Cost | Privacy Options | Best For |
+|---|---|---|---|
+| YouTube | Free | Public, Unlisted, Private | Most use cases |
+| Vimeo | Free (basic) | Full privacy controls | Professional/portfolio |
+| Google Drive | Free (15GB) | Link sharing settings | Private/team videos |
+| Loom | Free (25 videos) | Password protection | Tutorials, walkthroughs |
+| Streamable | Free (limited) | Public only | Quick, short clips |
+
+### 2. Copy the Video URL
+- **YouTube:** Click Share → copy the link (use youtu.be short URL)
+- **Vimeo:** Click Share → copy the link
+- **Google Drive:** Right-click → Get link → Set to "Anyone with the link" → Copy
+
+### 3. Generate the QR Code
+1. Open [TooStamply QR Generator](/qr)
+2. Select **URL** type
+3. Paste your video URL
+4. Customize — add a play button icon as logo, choose brand colors
+5. Select a frame — "Watch Now" or "Scan to Play"
+6. Download as PNG or SVG
+
+### 4. Test the QR Code
+- Scan with an iPhone (camera app)
+- Scan with an Android phone (camera app or Google Lens)
+- Verify the video loads and plays correctly
+
+## Best Practices for Video QR Codes
+
+### Optimize the Video Landing Experience
+- **Use a platform app link** — YouTube and Vimeo open in their native apps for better playback
+- **Keep videos short** — For QR code contexts (posters, packaging), 30–90 seconds is ideal
+- **Add captions** — Many people scan QR codes in public without headphones
+- **Set a thumbnail** — The first thing users see before the video loads
+
+### Optimize the QR Code
+- **Print large enough** — Minimum 1.5×1.5 inches for reliable scanning
+- **Add a CTA** — "Scan to Watch" or "Play Video" frame text
+- **Use a video icon as logo** — Upload a play button or camera icon
+- **High contrast** — Dark QR dots on a light background
+
+## Video QR Code Use Cases
+
+### Product Packaging
+Link to setup tutorials, unboxing videos, or product demonstrations. Customers can watch a how-to video by scanning the box.
+
+### Real Estate Listings
+Link to virtual property tours. Print QR codes on yard signs, flyers, and mailers. Buyers scan to watch a walkthrough.
+
+### Education
+Teachers can link to lecture recordings, tutorial videos, or educational content. Print QR codes on handouts and classroom posters.
+
+### Marketing & Events
+Link to promotional videos, testimonials, or event highlights. Print on posters, banners, and business cards.
+
+### Personal / Gifts
+Link to a video message for birthdays, weddings, or holidays. Attach the QR code to a greeting card or gift.
+
+### Resumes & Portfolios
+Link to a video introduction or portfolio reel. Add the QR code to your printed resume or business card.
+
+## YouTube Short URL vs Long URL
+
+Always use the **short URL** for YouTube videos:
+- **Short:** \`https://youtu.be/VIDEO_ID\`
+- **Long:** \`https://www.youtube.com/watch?v=VIDEO_ID&feature=share&list=...\`
+
+Shorter URLs create simpler QR patterns → easier to scan → work at smaller print sizes.
+
+## Related Guides
+
+- [Free QR Code Generator](/qr) — create your video QR code
+- [QR Code Message Gift](/blog/qr-code-message-gift-surprise) — surprise video messages
+- [QR Code Design Ideas](/blog/qr-code-design-ideas-shapes-colors) — customize your design
+- [QR Code for Social Media Links](/blog/qr-code-for-social-media-links) — link to your YouTube channel
+- [Free Online QR Code Scanner](/qr-scanner) — test your code
+
+[Create your free video QR code →](/qr)`,
+  },
+
+  {
+    slug: 'handwritten-signature-generator-free',
+    title: 'Handwritten Signature Generator — Create a Digital Signature Free (2026)',
+    description: 'Create a realistic handwritten digital signature for free. Draw, type, or upload your signature. Use for documents, emails, and PDFs. No signup, instant download as PNG.',
+    category: 'signature',
+    date: '2026-03-27',
+    readTime: '5 min',
+    keywords: ['handwritten signature generator', 'signature generator', 'digital signature generator', 'create my signature', 'free signature generator', 'handwritten signature online', 'signature maker', 'signature creator', 'draw signature online', 'canva signature generator'],
+    faq: [
+      { q: 'How do I create a handwritten digital signature?', a: 'Use a signature generator tool: draw with your mouse/touchscreen, type your name in a handwritten font, or upload a photo of your signature. Download as a transparent PNG to use anywhere.' },
+      { q: 'Is a digital handwritten signature legally valid?', a: 'In most cases, yes. Under the ESIGN Act (US) and eIDAS Regulation (EU), electronic signatures are legally valid for most documents. However, some documents (wills, certain real estate contracts) may still require wet ink signatures. Consult a legal professional for specific requirements.' },
+      { q: 'What is the best free signature generator?', a: 'For email signatures with contact details and branding, TooStamply is the best free option. For standalone handwritten signatures, tools like CreateMySignature, SignWell, or drawing on your device work well.' },
+      { q: 'Can I use a handwritten signature in my email signature?', a: 'Yes. Create your handwritten signature as a transparent PNG, then upload it as the logo/image in TooStamply Email Signature Generator. It adds a personal, authentic touch to your emails.' },
+      { q: 'How do I make my typed signature look handwritten?', a: 'Use a handwritten or script font like Caveat, Dancing Script, Sacramento, or Great Vibes. Type your name, adjust the size, and export as a transparent PNG.' },
+    ],
+    content: `## What Is a Handwritten Signature Generator?
+
+A handwritten signature generator lets you create a digital version of your signature that you can use in documents, emails, PDFs, and online forms. Instead of signing a paper and scanning it, you create a clean, transparent signature image instantly.
+
+## 3 Ways to Create a Digital Signature
+
+### Method 1: Draw Your Signature
+Use your mouse, trackpad, or touchscreen to draw your actual signature. This produces the most authentic result.
+
+**How:**
+1. Open a signature drawing tool or any drawing app
+2. Draw your signature using your mouse or finger (touchscreen is best)
+3. Adjust the line thickness and color
+4. Export as a transparent PNG
+
+**Best for:** Authenticity, legal documents, personal branding
+
+### Method 2: Type Your Name in a Handwritten Font
+Type your name and choose a realistic handwriting font. Quick and clean.
+
+**Popular Handwritten Fonts:**
+- **Caveat** — Casual, natural handwriting
+- **Dancing Script** — Elegant cursive
+- **Sacramento** — Smooth, flowing
+- **Great Vibes** — Formal calligraphy
+- **Pacifico** — Bold, rounded
+- **Satisfy** — Classic cursive
+- **Allura** — Decorative, wedding-style
+
+**Best for:** Consistent appearance, professional documents, speed
+
+### Method 3: Upload and Digitize
+Sign on paper, photograph it, and digitize:
+
+1. Sign your name on white paper with a black pen
+2. Photograph with your phone (good lighting, no shadows)
+3. Use a background remover tool to make it transparent
+4. Save as a transparent PNG
+
+**Best for:** Using your actual signature, official documents
+
+## Where to Use Your Digital Signature
+
+### Email Signatures
+Upload your handwritten signature as the logo in [TooStamply Email Signature Generator](/signatures). It adds a personal, authentic touch that stands out from standard typed signatures.
+
+### PDF Documents
+Insert your signature PNG into PDFs using:
+- Adobe Acrobat (Edit → Fill & Sign)
+- Preview on Mac (Tools → Annotate → Signature)
+- Google Docs (Insert → Image)
+
+### Business Documents
+- Contracts and agreements
+- Letters and memos
+- Proposals and quotes
+- Invoices (use [TooStamply Invoice Generator](/invoice) with your signature)
+
+### Creative Projects
+- Blog posts and articles
+- Art prints and portfolios
+- Thank you cards
+- Personal branding materials
+
+## Making Your Signature Look Professional
+
+### Tips for Drawing
+- **Use a stylus or finger on a touchscreen** — mouse signatures look shaky
+- **Practice a few times** before saving
+- **Keep it simple** — overly complex signatures don't reproduce well at small sizes
+- **Use black or dark blue** — standard signature colors
+
+### Tips for Typed Signatures
+- **Choose one font** and stick with it for consistency
+- **Size matters** — make it large enough to be legible, small enough to look natural
+- **Adjust spacing** — Some fonts need letter-spacing adjustments
+- **Export at high resolution** — 2x the display size for retina screens
+
+### Transparent Background
+Always save your signature with a **transparent background** (PNG format). This allows you to place it on any document, email, or design without a white box around it.
+
+## Digital Signature vs Electronic Signature vs Wet Signature
+
+| Type | What It Is | Legal Status | Example |
+|---|---|---|---|
+| Wet signature | Pen on paper | Accepted everywhere | Original contract signing |
+| Electronic signature | Any digital intent to sign | Valid under ESIGN/eIDAS | Clicking "I Agree", typed name |
+| Digital signature | Cryptographic signature | Highest legal protection | DocuSign, Adobe Sign |
+| Handwritten digital | Digital image of handwriting | Valid for most purposes | PNG signature on a PDF |
+
+For most everyday business documents, a handwritten digital signature is perfectly valid. For high-stakes legal documents, consider a certified digital signature service.
+
+## Using Your Signature in Email
+
+1. **Create your handwritten signature** using any method above
+2. **Save as transparent PNG** (at least 400px wide)
+3. **Open [TooStamply Email Signature Generator](/signatures)**
+4. **Upload as your logo/image**
+5. **Add your contact details** — name, title, company, phone, email
+6. **Copy and paste** into Gmail, Outlook, or Apple Mail
+
+The combination of a handwritten signature + professional contact layout creates a signature that feels both personal and professional.
+
+## Related Guides
+
+- [Free Email Signature Generator](/signatures) — combine with your handwritten signature
+- [Professional Email Signature Examples](/blog/professional-email-signature-examples) — design inspiration
+- [Free Invoice Generator](/invoice) — add your signature to invoices
+- [Email Signature Design Ideas](/blog/email-signature-design-ideas-inspiration) — layout options
+- [How to Add Signature to Gmail](/how-to-add-to-gmail) — Gmail setup
+
+[Create your email signature →](/signatures)`,
+  },
 ];
 
 /** All posts sorted newest-first */

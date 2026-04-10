@@ -541,6 +541,62 @@ const blogMeta = {
     title: 'WiFi QR Code Generator — Free, Instant, No App Needed (Complete Guide 2026) | TooStamply',
     description: 'Create a WiFi QR code that connects guests automatically. Free generator for restaurants, hotels, Airbnbs, offices. Security tips, printing guide, device scanning instructions.',
   },
+  'do-qr-codes-expire-complete-guide': {
+    title: 'Do QR Codes Expire? Static vs Dynamic QR Code Lifespan Explained (2026) | TooStamply',
+    description: 'Do QR codes expire? Learn the difference between static and dynamic QR codes, why some stop working, and how to create QR codes that never expire — completely free.',
+  },
+  'google-review-qr-code-generator-free': {
+    title: 'Google Review QR Code Generator — Free Template for Business (2026) | TooStamply',
+    description: 'Create a free Google Review QR code for your business. Generate a scannable QR code that links directly to your Google Reviews page. Free template, no signup.',
+  },
+  'qr-code-for-social-media-links': {
+    title: 'QR Code for Social Media Links — One Code, All Your Profiles (2026) | TooStamply',
+    description: 'Create a single QR code that links to all your social media profiles. Free generator for Instagram, TikTok, YouTube, LinkedIn, Twitter/X, and more.',
+  },
+  'qr-code-message-gift-surprise': {
+    title: 'QR Code Message Gift — Hidden Surprise Messages via QR Code (2026) | TooStamply',
+    description: 'Create a QR code with a hidden message for gifts, greeting cards, scavenger hunts, and surprise proposals. Free text-to-QR generator — no signup, no app needed.',
+  },
+  'how-to-create-email-signature-outlook-365': {
+    title: 'How to Create an Email Signature in Outlook 365 — Step-by-Step Guide (2026) | TooStamply',
+    description: 'Learn how to create, edit, and add an email signature in Outlook 365, Outlook desktop, and Outlook web. Step-by-step guide for Windows, Mac, and browser.',
+  },
+  'email-signature-size-guide': {
+    title: 'Email Signature Size Guide — Dimensions, Image Size & Best Practices (2026) | TooStamply',
+    description: 'The complete guide to email signature size. Ideal dimensions in pixels, image sizes for logos and banners, and formatting rules for Outlook, Gmail, and Apple Mail.',
+  },
+  'email-signature-for-students': {
+    title: 'Email Signature for Students — Free Templates & Generator (2026) | TooStamply',
+    description: 'Create a professional email signature as a student. Free templates for college, graduate, and university students. Works with Gmail, Outlook, and university email.',
+  },
+  'email-signature-for-teachers': {
+    title: 'Email Signature for Teachers — Free Templates & Professional Examples (2026) | TooStamply',
+    description: 'Create a professional email signature for teachers and educators. Free templates for K-12, college, and university teachers.',
+  },
+  'qr-code-landing-page-guide': {
+    title: 'QR Code Landing Page — How to Create a Scannable Marketing Page (2026) | TooStamply',
+    description: 'Learn how to create an effective QR code landing page that converts. Best practices for mobile-first design, fast loading, and clear CTAs.',
+  },
+  'qr-code-multiple-links-one-code': {
+    title: 'QR Code with Multiple Links — One Code, Many Destinations (2026) | TooStamply',
+    description: 'Create a single QR code that opens multiple links. Best methods for combining URLs into one QR code — social media, business cards, menus, and marketing.',
+  },
+  'email-signature-design-ideas-inspiration': {
+    title: '15 Email Signature Design Ideas — Professional Layouts & Inspiration (2026) | TooStamply',
+    description: 'Get inspired by 15 professional email signature design ideas. Modern layouts, creative styles, and best practices for business, creative, and personal signatures.',
+  },
+  'email-signature-quotes-professional': {
+    title: '75 Professional Email Signature Quotes — Inspiring, Funny & Unique (2026) | TooStamply',
+    description: 'Find the perfect quote for your email signature. 75 curated quotes organized by category: professional, inspirational, funny, short, and industry-specific.',
+  },
+  'video-to-qr-code-free-guide': {
+    title: 'Video to QR Code — How to Link a Video with a Free QR Code (2026) | TooStamply',
+    description: 'Convert any video to a QR code for free. Link YouTube, Vimeo, Google Drive, or any hosted video to a scannable QR code. No signup, no expiration.',
+  },
+  'handwritten-signature-generator-free': {
+    title: 'Handwritten Signature Generator — Create a Digital Signature Free (2026) | TooStamply',
+    description: 'Create a realistic handwritten digital signature for free. Draw, type, or upload your signature. Use for documents, emails, and PDFs. No signup, instant download.',
+  },
 };
 
 // ── Build route list ──
