@@ -23,25 +23,54 @@ export default function BlogPostPage() {
 
   const toolLink = categoryLinks[post.category];
 
+  const BASE = 'https://www.toostamply.com';
+
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
     headline: post.title,
     description: post.description,
-    datePublished: post.date,
-    dateModified: post.date,
-    image: 'https://www.toostamply.com/toostamply-og.png',
-    url: `https://www.toostamply.com/blog/${post.slug}`,
+    datePublished: `${post.date}T00:00:00+00:00`,
+    dateModified: `${post.date}T00:00:00+00:00`,
+    image: {
+      '@type': 'ImageObject',
+      url: `${BASE}/toostamply-og.png`,
+      width: 1200,
+      height: 630,
+    },
+    url: `${BASE}/blog/${post.slug}`,
     keywords: post.keywords.join(', '),
+    wordCount: post.content.split(/\s+/).length,
+    articleSection: post.category === 'qr' ? 'QR Codes' : post.category === 'signature' ? 'Email Signatures' : post.category === 'palette' ? 'Color Palettes' : post.category === 'invoice' ? 'Invoices' : 'CSS Gradients',
+    inLanguage: 'en-US',
     author: {
-      '@type': 'Organization',
-      name: 'TooStamply',
-      url: 'https://www.toostamply.com',
+      '@type': 'Person',
+      name: 'TooStamply Team',
+      url: BASE,
+      worksFor: {
+        '@type': 'Organization',
+        name: 'TooStamply',
+        url: BASE,
+      },
     },
     publisher: {
       '@type': 'Organization',
       name: 'TooStamply',
-      url: 'https://www.toostamply.com',
+      url: BASE,
+      logo: {
+        '@type': 'ImageObject',
+        url: `${BASE}/logo.png`,
+        width: 512,
+        height: 512,
+      },
+    },
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': `${BASE}/blog/${post.slug}`,
+    },
+    speakable: {
+      '@type': 'SpeakableSpecification',
+      cssSelector: ['article h1', 'article header p'],
     },
   };
 
@@ -76,7 +105,16 @@ export default function BlogPostPage() {
         <meta property="og:description" content={post.description} />
         <meta property="og:url" content={`https://www.toostamply.com/blog/${post.slug}`} />
         <meta property="og:type" content="article" />
-        <meta property="article:published_time" content={post.date} />
+        <meta property="og:image" content={`${BASE}/toostamply-og.png`} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="article:published_time" content={`${post.date}T00:00:00+00:00`} />
+        <meta property="article:modified_time" content={`${post.date}T00:00:00+00:00`} />
+        <meta property="article:section" content={post.category === 'qr' ? 'QR Codes' : post.category === 'signature' ? 'Email Signatures' : post.category === 'palette' ? 'Color Palettes' : post.category === 'invoice' ? 'Invoices' : 'CSS Gradients'} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={post.title} />
+        <meta name="twitter:description" content={post.description} />
+        <meta name="twitter:image" content={`${BASE}/toostamply-og.png`} />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbJsonLd)}</script>
         {faqJsonLd && (

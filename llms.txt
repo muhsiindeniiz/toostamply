@@ -1,0 +1,55 @@
+# TooStamply
+
+> Free online tools for professionals — email signature generator, QR code generator, color palette extractor, invoice maker, and CSS gradient editor. No signup required.
+
+## Tools
+
+- [Email Signature Generator](https://www.toostamply.com/signatures): Create professional HTML email signatures for Gmail, Outlook, and Apple Mail with 6 templates, custom colors, and social media icons. No signup or watermarks.
+- [QR Code Generator](https://www.toostamply.com/qr): Generate custom QR codes with logos, colors, and shape presets for URLs, WiFi, vCards, and business cards. Download as PNG or SVG.
+- [QR Code Scanner](https://www.toostamply.com/qr-scanner): Scan QR codes online using your camera or by uploading an image. Works on all devices, no app install needed.
+- [Color Palette Generator](https://www.toostamply.com/palette): Upload a photo to extract color palettes. Export to Tailwind CSS, SCSS, CSS Variables, or Bootstrap. Includes WCAG contrast checker.
+- [Invoice Generator](https://www.toostamply.com/invoice): Create and download professional PDF invoices with multiple templates, logo upload, multi-currency support, and tax calculations. No signup.
+- [CSS Gradient Generator](https://www.toostamply.com/gradient): Visual editor for linear, radial, conic, and animated CSS gradients with 150+ curated presets. Copy CSS code instantly.
+- [Color Wheel](https://www.toostamply.com/color-wheel): Interactive color wheel with complementary, analogous, triadic, and monochromatic scheme generation. Find HEX codes for any combination.
+
+## Guides — Email Signatures
+
+- [Free Email Signature Guide](https://www.toostamply.com/free-email-signature): Overview of creating free email signatures with best practices and examples.
+- [Professional Email Signature Examples](https://www.toostamply.com/professional-email-signature-examples): Curated examples of professional email signatures for various industries and roles.
+- [How to Add to Gmail](https://www.toostamply.com/how-to-add-to-gmail): Step-by-step guide for adding an HTML email signature to Gmail.
+- [How to Add to Outlook](https://www.toostamply.com/how-to-add-to-outlook): Step-by-step guide for adding an HTML email signature to Microsoft Outlook.
+- [How to Add to Apple Mail](https://www.toostamply.com/how-to-add-to-apple-mail): Step-by-step guide for adding an HTML email signature to Apple Mail.
+
+## Guides — QR Codes
+
+- [WiFi QR Code Generator](https://www.toostamply.com/wifi-qr-code-generator): Generate QR codes that let people connect to your WiFi network instantly by scanning.
+- [QR Code Business Card](https://www.toostamply.com/qr-code-business-card): Create digital business card QR codes with vCard data for easy contact sharing.
+- [Bulk QR Code Generator](https://www.toostamply.com/bulk-qr-code-generator): Generate multiple QR codes at once for batch use cases like inventory or events.
+- [QR Code Reader](https://www.toostamply.com/qr-code-reader): Online QR code reader tool for decoding QR codes from images.
+
+## Guides — Color Palettes
+
+- [Color Palette from Image](https://www.toostamply.com/color-palette-from-image): Extract color palettes directly from uploaded images for design projects.
+- [Tailwind Color Palette Generator](https://www.toostamply.com/tailwind-color-palette-generator): Generate Tailwind CSS-compatible color palettes with proper shade scales.
+- [Color Schemes](https://www.toostamply.com/color-schemes): Guide to color scheme types and how to apply them in design projects.
+
+## Guides — Invoices
+
+- [Invoice Generator Guide](https://www.toostamply.com/invoice-generator): Detailed guide on using the free invoice generator tool and its features.
+- [Invoice Templates](https://www.toostamply.com/invoice-template): Browse and use professional invoice templates for different business types.
+- [How to Make an Invoice](https://www.toostamply.com/how-to-make-an-invoice): Complete guide on creating professional invoices with required fields and formatting.
+- [Invoice Guide for Freelancers](https://www.toostamply.com/invoice/guide-freelancer): Freelancer-specific invoicing tips covering payment terms, hourly vs project billing, and tax handling.
+
+## Guides — CSS Gradients
+
+- [OKLCH Gradient Guide](https://www.toostamply.com/gradient/guide-oklch): Guide to creating perceptually uniform gradients using the OKLCH color space.
+- [Mesh Gradient Guide](https://www.toostamply.com/gradient/guide-mesh): How to create mesh gradients for modern web and UI design.
+- [Animated Gradient Guide](https://www.toostamply.com/gradient/guide-animated): Tutorial on building animated CSS gradient backgrounds with keyframes.
+
+## Blog
+
+- [Blog](https://www.toostamply.com/blog): Tutorials, guides, and best practices covering QR codes, email signatures, color palettes, invoices, and CSS gradients.
+
+## Contact
+
+- Website: https://www.toostamply.com

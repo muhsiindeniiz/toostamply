@@ -1,0 +1,132 @@
+# TooStamply — Complete Site Guide
+
+> Free online tools for developers, designers, and freelancers. No signup, no watermarks, 100% browser-based. Email signatures, QR codes, color palettes, invoices, and CSS gradients.
+
+## Core Tools
+
+### Email Signature Generator
+- [Email Signature Generator](https://www.toostamply.com/signatures): Main tool page — create signatures with 6 templates
+- [Email Signature Generator (SEO)](https://www.toostamply.com/email-signature-generator): Landing page with full feature details
+- [Free Email Signature](https://www.toostamply.com/free-email-signature): Free signature creation with no limits
+
+**Features:** 6 professional templates (Horizon, Pillar, Summit, Studio, Thread, Prism), custom colors & fonts, social media icons (LinkedIn, Twitter/X, GitHub, Instagram, Facebook, YouTube), profile photo upload, live preview, one-click copy for Gmail/Outlook/Apple Mail, mobile-responsive signatures.
+
+### QR Code Generator
+- [QR Code Generator](https://www.toostamply.com/qr): Main tool — generate QR codes with logo and custom design
+- [QR Code Scanner](https://www.toostamply.com/qr-scanner): Scan QR codes from camera or image upload
+- [WiFi QR Code Generator](https://www.toostamply.com/wifi-qr-code-generator): Create WiFi network QR codes
+- [QR Code for Business Cards](https://www.toostamply.com/qr-code-business-card): vCard QR codes for business cards
+- [Bulk QR Code Generator](https://www.toostamply.com/bulk-qr-code-generator): Generate multiple QR codes from CSV/text
+- [QR Code Reader](https://www.toostamply.com/qr-code-reader): Read and decode QR codes
+
+**Features:** 12 QR types (URL, WiFi, vCard, WhatsApp, Email, SMS, Phone, Text, Event, Location, Crypto, MeCard), logo upload with auto error correction, 10 dot shape presets, 12 frame styles, custom colors, PNG export (up to 2048px), SVG export for print, URL parameter sharing.
+
+### Color Palette Generator
+- [Color Palette Generator](https://www.toostamply.com/palette): Main tool — extract palettes from images
+- [Color Palette Generator (SEO)](https://www.toostamply.com/color-palette-generator): Full feature landing page
+- [Color Palette from Image](https://www.toostamply.com/color-palette-from-image): Image-based palette extraction
+- [Tailwind Color Palette Generator](https://www.toostamply.com/tailwind-color-palette-generator): Tailwind CSS palette generator
+- [Color Wheel](https://www.toostamply.com/color-wheel): Interactive color wheel tool
+- [Color Schemes](https://www.toostamply.com/color-schemes): Color scheme explorer
+
+**Features:** Image color extraction, export to Tailwind CSS v3/v4, SCSS, CSS Variables, Bootstrap, Flutter, React Native, Swift, WCAG contrast checker, UI mockup preview, color harmony suggestions.
+
+**Curated Palettes:**
+- [Soft Summer Palette](https://www.toostamply.com/soft-summer-color-palette)
+- [Warm Autumn Palette](https://www.toostamply.com/warm-autumn-color-palette)
+- [Autumn Color Palette](https://www.toostamply.com/autumn-color-palette)
+- [Pink Color Palette](https://www.toostamply.com/pink-color-palette)
+- [Blue Color Palette](https://www.toostamply.com/blue-color-palette)
+- [Green Color Palette](https://www.toostamply.com/green-color-palette)
+- [Pastel Color Palette](https://www.toostamply.com/pastel-color-palette)
+
+### Invoice Generator
+- [Invoice Generator](https://www.toostamply.com/invoice): Main tool — create PDF invoices
+- [Invoice Generator (SEO)](https://www.toostamply.com/invoice-generator): Full feature landing page
+- [Free Invoice Templates](https://www.toostamply.com/free-invoice-template): Browse invoice templates
+- [How to Make an Invoice](https://www.toostamply.com/how-to-make-an-invoice): Step-by-step invoice creation guide
+- [Freelancer Invoice Guide](https://www.toostamply.com/invoice/guide-freelancer): Invoice guide for freelancers
+- [Small Business Invoice Guide](https://www.toostamply.com/invoice/guide-small-business): Invoice guide for small businesses
+
+**Features:** 12 professional templates, 50+ currencies, VAT & two-line tax support, logo upload, custom company details, line items with quantity/rate/discount, notes & terms, instant PDF download, no invoice limit.
+
+### CSS Gradient Generator
+- [CSS Gradient Generator](https://www.toostamply.com/gradient): Main tool — create CSS gradients visually
+- [OKLCH Gradient Guide](https://www.toostamply.com/gradient/guide-oklch): OKLCH color space gradient guide
+- [Mesh Gradient Guide](https://www.toostamply.com/gradient/guide-mesh): CSS mesh gradient tutorial
+- [Animated Gradient Guide](https://www.toostamply.com/gradient/guide-animated): Animated CSS gradient guide
+
+**Features:** Linear, radial, conic, mesh, and animated gradient types, visual editor with live preview, custom color stops, interpolation controls (sRGB, OKLCH, OKLab), 150+ curated presets, export to CSS, Tailwind v3/v4 @theme, SCSS, one-click copy.
+
+## Email Signature Guides
+- [How to Add Signature to Gmail](https://www.toostamply.com/how-to-add-to-gmail)
+- [How to Add Signature to Outlook](https://www.toostamply.com/how-to-add-to-outlook)
+- [How to Add Signature to Apple Mail](https://www.toostamply.com/how-to-add-to-apple-mail)
+- [Professional Email Signature Examples](https://www.toostamply.com/professional-email-signature-examples)
+
+## Blog Posts — QR Codes
+- [Free QR Code Generator with Logo](https://www.toostamply.com/blog/free-qr-code-generator-with-logo)
+- [Best QR Code Generator No Signup](https://www.toostamply.com/blog/best-qr-code-generator-no-signup)
+- [How to Create Custom QR Code](https://www.toostamply.com/blog/how-to-create-custom-qr-code)
+- [QR Code for Business Card Free](https://www.toostamply.com/blog/qr-code-for-business-card-free)
+- [Bulk QR Code Generator Free](https://www.toostamply.com/blog/bulk-qr-code-generator-free)
+- [WiFi QR Code Generator Free](https://www.toostamply.com/blog/wifi-qr-code-generator-free)
+- [QR Code for Restaurant Menu Free](https://www.toostamply.com/blog/qr-code-for-restaurant-menu-free)
+- [Dynamic vs Static QR Code](https://www.toostamply.com/blog/dynamic-vs-static-qr-code-explained)
+- [How to Scan QR Code on iPhone](https://www.toostamply.com/blog/how-to-scan-qr-code-on-iphone)
+- [How to Scan QR Code on Android](https://www.toostamply.com/blog/how-to-scan-qr-code-on-android)
+- [QR Code Not Scanning Fixes](https://www.toostamply.com/blog/qr-code-not-scanning-fixes)
+- [Best Free QR Code Generator 2026](https://www.toostamply.com/blog/best-free-qr-code-generator-2026)
+- [Google QR Code Generator](https://www.toostamply.com/blog/google-qr-code-generator)
+- [Do QR Codes Expire](https://www.toostamply.com/blog/do-qr-codes-expire-complete-guide)
+- [Google Review QR Code Generator](https://www.toostamply.com/blog/google-review-qr-code-generator-free)
+- [QR Code for Social Media Links](https://www.toostamply.com/blog/qr-code-for-social-media-links)
+- [Video to QR Code](https://www.toostamply.com/blog/video-to-qr-code-free-guide)
+- [QR Code Landing Page Guide](https://www.toostamply.com/blog/qr-code-landing-page-guide)
+- [QR Code Multiple Links](https://www.toostamply.com/blog/qr-code-multiple-links-one-code)
+
+## Blog Posts — Email Signatures
+- [Free Email Signature Generator Gmail Outlook](https://www.toostamply.com/blog/free-email-signature-generator-gmail-outlook)
+- [Professional Email Signature Examples](https://www.toostamply.com/blog/professional-email-signature-examples)
+- [How to Create Email Signature Outlook](https://www.toostamply.com/blog/how-to-create-email-signature-outlook)
+- [Email Signature Design Best Practices](https://www.toostamply.com/blog/email-signature-design-best-practices)
+- [HTML Email Signature Template Free](https://www.toostamply.com/blog/html-email-signature-template-free)
+- [Best Free Email Signature Generator 2026](https://www.toostamply.com/blog/best-free-email-signature-generator-2026)
+- [Email Signature for Students](https://www.toostamply.com/blog/email-signature-for-students)
+- [Email Signature for Teachers](https://www.toostamply.com/blog/email-signature-for-teachers)
+- [Email Signature Size Guide](https://www.toostamply.com/blog/email-signature-size-guide)
+- [Email Signature Design Ideas](https://www.toostamply.com/blog/email-signature-design-ideas-inspiration)
+- [Email Signature Quotes](https://www.toostamply.com/blog/email-signature-quotes-professional)
+- [Handwritten Signature Generator](https://www.toostamply.com/blog/handwritten-signature-generator-free)
+
+## Blog Posts — Color Palettes
+- [Color Palette Generator from Image Free](https://www.toostamply.com/blog/color-palette-generator-from-image-free)
+- [Tailwind CSS Color Palette Generator](https://www.toostamply.com/blog/tailwind-css-color-palette-generator)
+- [Extract Colors from Image Free](https://www.toostamply.com/blog/extract-colors-from-image-free-tool)
+- [Best Color Palette Tools for Designers](https://www.toostamply.com/blog/best-color-palette-tools-for-designers)
+- [Color Palette Extract Colors from Image](https://www.toostamply.com/blog/color-palette-generator-extract-colors-from-image)
+- [Pink Color Palette Hex Codes](https://www.toostamply.com/blog/pink-color-palette-hex-codes)
+- [Soft Summer Color Palette Guide](https://www.toostamply.com/blog/soft-summer-color-palette-guide)
+
+## Blog Posts — Invoices
+- [Free Invoice Generator No Signup](https://www.toostamply.com/blog/free-invoice-generator-no-signup)
+- [Best Invoice Generator for Freelancers](https://www.toostamply.com/blog/best-invoice-generator-for-freelancers)
+- [Online Invoice Maker Free PDF](https://www.toostamply.com/blog/online-invoice-maker-free-pdf)
+- [Invoice Template Generator Small Business](https://www.toostamply.com/blog/invoice-template-generator-small-business)
+- [Free Invoice Generator for Freelancers 2026](https://www.toostamply.com/blog/free-invoice-generator-for-freelancers-2026)
+
+## Blog Posts — CSS Gradients
+- [CSS Gradient Generator Free](https://www.toostamply.com/blog/css-gradient-generator-free)
+- [Tailwind CSS Gradient Generator](https://www.toostamply.com/blog/tailwind-css-gradient-generator)
+- [Animated CSS Gradient Background](https://www.toostamply.com/blog/animated-css-gradient-background)
+- [CSS Gradient Border Text Effects](https://www.toostamply.com/blog/css-gradient-border-text-effects)
+- [CSS Gradient Generator Complete Guide](https://www.toostamply.com/blog/css-gradient-generator-complete-guide)
+
+## Key Facts
+
+- All tools are 100% free with no premium tier or freemium model
+- No signup, no account, no email required
+- All processing happens client-side in the browser — no data uploaded to servers
+- Privacy-first architecture: no tracking cookies, no data collection
+- Works on desktop and mobile browsers
+- Downloads are yours to use for any purpose including commercial use

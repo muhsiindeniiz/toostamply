@@ -17,12 +17,15 @@ const jsonLd = [
     name: 'TooStamply Email Signature Generator',
     description: seoData.signatures.description,
     url: seoData.signatures.canonical,
-    applicationCategory: 'UtilityApplication',
+    applicationCategory: 'DesignApplication',
     operatingSystem: 'Any',
+    browserRequirements: 'Requires JavaScript. Works in Chrome, Firefox, Safari, Edge.',
+    image: 'https://www.toostamply.com/toostamply-og.png',
     offers: {
       '@type': 'Offer',
       price: '0',
       priceCurrency: 'USD',
+      availability: 'https://schema.org/InStock',
     },
     featureList: [
       '6 professional email signature templates',
@@ -30,10 +33,17 @@ const jsonLd = [
       'Social media icons (LinkedIn, Twitter, GitHub, Instagram and more)',
       'One-click copy for Gmail, Outlook, and Apple Mail',
       'HTML email signature export',
+      'Profile photo upload',
+      'Live preview',
       'No signup required',
       'No watermark',
       'Free forever',
     ],
+    provider: {
+      '@type': 'Organization',
+      name: 'TooStamply',
+      url: 'https://www.toostamply.com',
+    },
   },
   {
     '@context': 'https://schema.org',
@@ -167,6 +177,14 @@ export default function HomePage() {
         <meta property="og:title" content={seoData.signatures.ogTitle} />
         <meta property="og:description" content={seoData.signatures.ogDescription} />
         <meta property="og:url" content={seoData.signatures.canonical} />
+        <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://www.toostamply.com/toostamply-og.png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={seoData.signatures.ogTitle} />
+        <meta name="twitter:description" content={seoData.signatures.ogDescription} />
+        <meta name="twitter:image" content="https://www.toostamply.com/toostamply-og.png" />
         <script type="application/ld+json">{JSON.stringify(jsonLd[0])}</script>
         <script type="application/ld+json">{JSON.stringify(jsonLd[1])}</script>
       </Helmet>

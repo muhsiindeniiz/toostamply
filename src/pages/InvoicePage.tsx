@@ -18,7 +18,14 @@ const jsonLdApp = {
   url: 'https://www.toostamply.com/invoice',
   applicationCategory: 'BusinessApplication',
   operatingSystem: 'Any',
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  browserRequirements: 'Requires JavaScript. Works in Chrome, Firefox, Safari, Edge.',
+  image: 'https://www.toostamply.com/toostamply-og.png',
+  offers: {
+    '@type': 'Offer',
+    price: '0',
+    priceCurrency: 'USD',
+    availability: 'https://schema.org/InStock',
+  },
   featureList: [
     '12 professional invoice templates',
     'Multi-currency support (50+ currencies)',
@@ -31,6 +38,11 @@ const jsonLdApp = {
     'No watermark',
     'Free forever',
   ],
+  provider: {
+    '@type': 'Organization',
+    name: 'TooStamply',
+    url: 'https://www.toostamply.com',
+  },
 };
 
 const jsonLdFaq = {
@@ -168,6 +180,14 @@ export default function InvoicePage() {
         <meta property="og:title" content="Free Invoice Generator — No Signup, No Watermark | TooStamply" />
         <meta property="og:description" content="Create professional PDF invoices in minutes. 12 templates, multi-currency, tax calculator. Free forever, no signup, no watermark." />
         <meta property="og:url" content="https://www.toostamply.com/invoice" />
+        <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://www.toostamply.com/toostamply-og.png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Free Invoice Generator — No Signup, No Watermark | TooStamply" />
+        <meta name="twitter:description" content="Create professional PDF invoices in minutes. 12 templates, multi-currency, tax calculator. Free forever, no signup, no watermark." />
+        <meta name="twitter:image" content="https://www.toostamply.com/toostamply-og.png" />
         <script type="application/ld+json">{JSON.stringify(jsonLdApp)}</script>
         <script type="application/ld+json">{JSON.stringify(jsonLdFaq)}</script>
       </Helmet>

@@ -178,12 +178,32 @@ export default function PalettePage() {
     url: seo.canonical,
     applicationCategory: 'DesignApplication',
     operatingSystem: 'Any',
+    browserRequirements: 'Requires JavaScript. Works in Chrome, Firefox, Safari, Edge.',
+    image: 'https://www.toostamply.com/toostamply-og.png',
     offers: {
       '@type': 'Offer',
       price: '0',
       priceCurrency: 'USD',
+      availability: 'https://schema.org/InStock',
     },
     description: seo.description,
+    featureList: [
+      'Extract colors from any image (JPG, PNG, WebP, SVG)',
+      '4 extraction algorithms: Dominant, Vibrant, Muted, Balanced',
+      'Export to Tailwind CSS v3/v4, SCSS, CSS Variables, Bootstrap',
+      'Flutter MaterialColor, React Native, SwiftUI export',
+      'WCAG contrast checker',
+      'UI mockup preview',
+      'Color role assignment',
+      'Full shade scale generation (50-900)',
+      'No signup required',
+      'No watermark',
+    ],
+    provider: {
+      '@type': 'Organization',
+      name: 'TooStamply',
+      url: 'https://www.toostamply.com',
+    },
   };
 
   const sidebar = (
@@ -255,6 +275,13 @@ export default function PalettePage() {
         <meta property="og:description" content={seo.ogDescription} />
         <meta property="og:url" content={seo.canonical} />
         <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://www.toostamply.com/toostamply-og.png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={seo.ogTitle} />
+        <meta name="twitter:description" content={seo.ogDescription} />
+        <meta name="twitter:image" content="https://www.toostamply.com/toostamply-og.png" />
         <script type="application/ld+json">{JSON.stringify(appJsonLd)}</script>
         <script type="application/ld+json">{JSON.stringify(faqJsonLd)}</script>
       </Helmet>

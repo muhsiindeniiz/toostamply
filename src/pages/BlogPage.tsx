@@ -34,15 +34,27 @@ export default function BlogPage() {
 
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'Blog',
-    name: 'TooStamply Blog',
+    '@type': 'CollectionPage',
+    name: 'TooStamply Blog — Free Tool Guides & Tutorials',
     url: `${BASE}/blog`,
-    description: 'Guides, tutorials, and tips for QR codes, email signatures, color palettes, invoices, and CSS gradients.',
+    description: 'Guides, tutorials, and best practices for QR codes, email signatures, color palettes, invoices, and CSS gradients.',
+    isPartOf: {
+      '@type': 'WebSite',
+      name: 'TooStamply',
+      url: BASE,
+    },
     publisher: {
       '@type': 'Organization',
       name: 'TooStamply',
       url: BASE,
+      logo: {
+        '@type': 'ImageObject',
+        url: `${BASE}/logo.png`,
+        width: 512,
+        height: 512,
+      },
     },
+    inLanguage: 'en-US',
   };
 
   return (
@@ -62,6 +74,14 @@ export default function BlogPage() {
         )}
         <meta property="og:title" content="TooStamply Blog — Free Tool Guides" />
         <meta property="og:url" content={canonical} />
+        <meta property="og:type" content="website" />
+        <meta property="og:image" content={`${BASE}/toostamply-og.png`} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="TooStamply Blog — Free Tool Guides" />
+        <meta name="twitter:description" content="Guides, tutorials, and best practices for QR codes, email signatures, color palettes, invoices, and CSS gradients." />
+        <meta name="twitter:image" content={`${BASE}/toostamply-og.png`} />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Helmet>
 

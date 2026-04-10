@@ -102,14 +102,53 @@ const whyItems = [
   },
 ] as const;
 
+const BASE = 'https://www.toostamply.com';
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     {
-      '@type': 'WebSite',
+      '@type': 'Organization',
+      '@id': `${BASE}/#organization`,
       name: 'TooStamply',
-      url: 'https://www.toostamply.com',
+      url: BASE,
+      logo: {
+        '@type': 'ImageObject',
+        url: `${BASE}/logo.png`,
+        width: 512,
+        height: 512,
+      },
+      description: 'Free online tools for developers, designers, and freelancers. QR code generator, email signature generator, color palette generator, invoice generator, and CSS gradient generator. No signup required.',
+      sameAs: [
+        'https://www.linkedin.com/company/toostamply',
+        'https://x.com/toostamply',
+        'https://github.com/toostamply',
+      ],
+      contactPoint: {
+        '@type': 'ContactPoint',
+        contactType: 'customer support',
+        email: 'hello@toostamply.com',
+        availableLanguage: 'English',
+      },
+      knowsAbout: [
+        'QR Code Generation',
+        'Email Signature Design',
+        'Color Palette Generation',
+        'Invoice Generation',
+        'CSS Gradient Design',
+        'Web Development Tools',
+        'Design Tools',
+      ],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${BASE}/#website`,
+      name: 'TooStamply',
+      alternateName: 'TooStamply — Free Tools for Developers & Designers',
+      url: BASE,
       description: seoData.home.description,
+      publisher: { '@id': `${BASE}/#organization` },
+      inLanguage: 'en-US',
     },
     {
       '@type': 'ItemList',
@@ -118,31 +157,31 @@ const jsonLd = {
           '@type': 'ListItem',
           position: 1,
           name: 'Email Signature Generator',
-          url: 'https://www.toostamply.com/signatures',
+          url: `${BASE}/signatures`,
         },
         {
           '@type': 'ListItem',
           position: 2,
           name: 'QR Code Generator',
-          url: 'https://www.toostamply.com/qr',
+          url: `${BASE}/qr`,
         },
         {
           '@type': 'ListItem',
           position: 3,
           name: 'Color Palette Generator',
-          url: 'https://www.toostamply.com/palette',
+          url: `${BASE}/palette`,
         },
         {
           '@type': 'ListItem',
           position: 4,
           name: 'Invoice Generator',
-          url: 'https://www.toostamply.com/invoice',
+          url: `${BASE}/invoice`,
         },
         {
           '@type': 'ListItem',
           position: 5,
           name: 'CSS Gradient Generator',
-          url: 'https://www.toostamply.com/gradient',
+          url: `${BASE}/gradient`,
         },
       ],
     },
@@ -159,6 +198,14 @@ export default function LandingPage() {
         <meta property="og:title" content={seoData.home.ogTitle} />
         <meta property="og:description" content={seoData.home.ogDescription} />
         <meta property="og:url" content={seoData.home.canonical} />
+        <meta property="og:type" content="website" />
+        <meta property="og:image" content={`${BASE}/toostamply-og.png`} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={seoData.home.ogTitle} />
+        <meta name="twitter:description" content={seoData.home.ogDescription} />
+        <meta name="twitter:image" content={`${BASE}/toostamply-og.png`} />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Helmet>
 

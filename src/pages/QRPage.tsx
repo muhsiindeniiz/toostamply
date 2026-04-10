@@ -156,9 +156,36 @@ export default function QRPage() {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
     name: 'TooStamply QR Code Generator',
+    description: 'Free QR code generator with logo, custom colors, 10 shape presets, and 12 frame styles. Create QR codes for URL, WiFi, vCard, business cards, menus and more. Download PNG or SVG. No signup, no watermark.',
     url: 'https://www.toostamply.com/qr',
-    applicationCategory: 'UtilityApplication',
-    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    applicationCategory: 'DesignApplication',
+    operatingSystem: 'Any',
+    browserRequirements: 'Requires JavaScript. Works in Chrome, Firefox, Safari, Edge.',
+    image: 'https://www.toostamply.com/toostamply-og.png',
+    offers: {
+      '@type': 'Offer',
+      price: '0',
+      priceCurrency: 'USD',
+      availability: 'https://schema.org/InStock',
+    },
+    featureList: [
+      'Custom logo upload with auto error correction',
+      '12 QR types: URL, WiFi, vCard, WhatsApp, Email, SMS, Phone, Text, Event, Location, Crypto, MeCard',
+      '10 dot shape presets',
+      '12 frame styles',
+      'Custom colors and gradients',
+      'PNG export up to 2048px',
+      'SVG export for print',
+      'Batch QR code generation',
+      'URL parameter sharing',
+      'No signup required',
+      'No watermark',
+    ],
+    provider: {
+      '@type': 'Organization',
+      name: 'TooStamply',
+      url: 'https://www.toostamply.com',
+    },
   };
 
   const faqJsonLd = {
@@ -188,6 +215,13 @@ export default function QRPage() {
         <meta property="og:description" content="Create free custom QR codes with logo, colors, shapes & frames. QR maker for URL, WiFi, vCard. PNG & SVG export. No signup." />
         <meta property="og:url" content="https://www.toostamply.com/qr" />
         <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://www.toostamply.com/toostamply-og.png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Free QR Code Generator & Creator — Custom Logo, Colors & Shapes | TooStamply" />
+        <meta name="twitter:description" content="Create free custom QR codes with logo, colors, shapes & frames. QR maker for URL, WiFi, vCard. PNG & SVG export. No signup." />
+        <meta name="twitter:image" content="https://www.toostamply.com/toostamply-og.png" />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
         <script type="application/ld+json">{JSON.stringify(faqJsonLd)}</script>
       </Helmet>

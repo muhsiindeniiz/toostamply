@@ -33,9 +33,35 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: 'TooStamply CSS Gradient Generator',
+  description: 'Free CSS gradient generator — visual editor for linear, radial, conic, mesh, and animated gradients. 150+ curated presets. Export to CSS, Tailwind v3/v4, SCSS.',
   url: 'https://www.toostamply.com/gradient',
   applicationCategory: 'DeveloperApplication',
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  operatingSystem: 'Any',
+  browserRequirements: 'Requires JavaScript. Works in Chrome, Firefox, Safari, Edge.',
+  image: 'https://www.toostamply.com/toostamply-og.png',
+  offers: {
+    '@type': 'Offer',
+    price: '0',
+    priceCurrency: 'USD',
+    availability: 'https://schema.org/InStock',
+  },
+  featureList: [
+    'Linear, radial, conic, mesh, and animated gradient types',
+    'Visual editor with live preview',
+    'OKLCH and OKLab color interpolation',
+    'Custom color stops with precise positioning',
+    '150+ curated gradient presets',
+    'Export to CSS, Tailwind v3, Tailwind v4 @theme, SCSS',
+    'One-click copy to clipboard',
+    'Shareable gradient URLs',
+    'No signup required',
+    'No watermark',
+  ],
+  provider: {
+    '@type': 'Organization',
+    name: 'TooStamply',
+    url: 'https://www.toostamply.com',
+  },
 };
 
 export default function GradientPage() {
@@ -132,6 +158,14 @@ export default function GradientPage() {
         <meta property="og:title" content="Free CSS Gradient Generator — All Types, All Exports | TooStamply" />
         <meta property="og:description" content="Linear, radial, conic, and mesh gradients with OKLCH interpolation. Export to CSS, Tailwind v4, SCSS, SVG, PNG. Free, no signup." />
         <meta property="og:url" content="https://www.toostamply.com/gradient" />
+        <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://www.toostamply.com/toostamply-og.png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Free CSS Gradient Generator — All Types, All Exports | TooStamply" />
+        <meta name="twitter:description" content="Linear, radial, conic, and mesh gradients with OKLCH interpolation. Export to CSS, Tailwind v4, SCSS, SVG, PNG. Free, no signup." />
+        <meta name="twitter:image" content="https://www.toostamply.com/toostamply-og.png" />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Helmet>
 

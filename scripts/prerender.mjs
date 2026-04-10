@@ -648,7 +648,18 @@ function buildJsonLd(meta, route) {
       url,
       applicationCategory: 'DesignApplication',
       operatingSystem: 'Any',
-      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+      image: `${BASE}/toostamply-og.png`,
+      offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'USD',
+        availability: 'https://schema.org/InStock',
+      },
+      provider: {
+        '@type': 'Organization',
+        name: 'TooStamply',
+        url: BASE,
+      },
     };
   }
 
@@ -658,9 +669,37 @@ function buildJsonLd(meta, route) {
     '@type': route.startsWith('/blog/') ? 'BlogPosting' : 'Article',
     headline,
     description: meta.description,
-    author: { '@type': 'Organization', name: 'TooStamply', url: BASE },
-    publisher: { '@type': 'Organization', name: 'TooStamply', url: BASE },
+    datePublished: meta.datePublished || '2026-01-01T00:00:00+00:00',
+    dateModified: meta.dateModified || meta.datePublished || '2026-01-01T00:00:00+00:00',
+    image: {
+      '@type': 'ImageObject',
+      url: `${BASE}/toostamply-og.png`,
+      width: 1200,
+      height: 630,
+    },
+    author: {
+      '@type': 'Person',
+      name: 'TooStamply Team',
+      url: BASE,
+      worksFor: {
+        '@type': 'Organization',
+        name: 'TooStamply',
+        url: BASE,
+      },
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'TooStamply',
+      url: BASE,
+      logo: {
+        '@type': 'ImageObject',
+        url: `${BASE}/logo.png`,
+        width: 512,
+        height: 512,
+      },
+    },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    inLanguage: 'en-US',
   };
 }
 
@@ -709,6 +748,30 @@ function injectMeta(html, meta, route) {
     /<link rel="canonical" href="[^"]*"/,
     `<link rel="canonical" href="${BASE}${route}"`
   );
+
+  // Fix hreflang tags to point to the current route, not homepage
+  const routeUrl = `${BASE}${route}`;
+  out = out.replace(
+    /<link rel="alternate" hreflang="en" href="[^"]*"/,
+    `<link rel="alternate" hreflang="en" href="${routeUrl}"`
+  );
+  out = out.replace(
+    /<link rel="alternate" hreflang="en-US" href="[^"]*"/,
+    `<link rel="alternate" hreflang="en-US" href="${routeUrl}"`
+  );
+  out = out.replace(
+    /<link rel="alternate" hreflang="en-GB" href="[^"]*"/,
+    `<link rel="alternate" hreflang="en-GB" href="${routeUrl}"`
+  );
+  out = out.replace(
+    /<link rel="alternate" hreflang="en-AU" href="[^"]*"/,
+    `<link rel="alternate" hreflang="en-AU" href="${routeUrl}"`
+  );
+  out = out.replace(
+    /<link rel="alternate" hreflang="x-default" href="[^"]*"/,
+    `<link rel="alternate" hreflang="x-default" href="${routeUrl}"`
+  );
+
   return out;
 }
 
