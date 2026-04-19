@@ -1,0 +1,30 @@
+{
+  "protocol": {
+    "name": "acp",
+    "version": "2025-09-29"
+  },
+  "api_base_url": "https://www.toostamply.com",
+  "transports": ["https"],
+  "capabilities": {
+    "services": [
+      {
+        "name": "tools",
+        "description": "Free browser-based productivity tools. No checkout required.",
+        "paid": false,
+        "endpoints": {
+          "list": "https://www.toostamply.com/.well-known/api-catalog",
+          "docs": "https://www.toostamply.com/llms-full.txt"
+        }
+      }
+    ]
+  },
+  "provider": {
+    "name": "TooStamply",
+    "url": "https://www.toostamply.com",
+    "contact": "hello@toostamply.com"
+  },
+  "commerce": {
+    "enabled": false,
+    "reason": "TooStamply tools are free and require no checkout."
+  }
+}

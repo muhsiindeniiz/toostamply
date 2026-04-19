@@ -1,0 +1,97 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://www.toostamply.com/",
+      "service-desc": [
+        {
+          "href": "https://www.toostamply.com/.well-known/openapi.json",
+          "type": "application/json",
+          "title": "TooStamply OpenAPI specification"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://www.toostamply.com/llms-full.txt",
+          "type": "text/plain",
+          "title": "TooStamply documentation for LLMs"
+        },
+        {
+          "href": "https://www.toostamply.com/",
+          "type": "text/html",
+          "title": "TooStamply documentation"
+        }
+      ],
+      "service-meta": [
+        {
+          "href": "https://www.toostamply.com/.well-known/ai-plugin.json",
+          "type": "application/json",
+          "title": "TooStamply AI Plugin manifest"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://www.toostamply.com/",
+          "type": "text/html",
+          "title": "TooStamply service status"
+        }
+      ]
+    },
+    {
+      "anchor": "https://www.toostamply.com/qr",
+      "service-desc": [
+        {
+          "href": "https://www.toostamply.com/.well-known/openapi.json",
+          "type": "application/json",
+          "title": "QR Code Generator API"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://www.toostamply.com/qr",
+          "type": "text/html",
+          "title": "QR Code Generator"
+        }
+      ]
+    },
+    {
+      "anchor": "https://www.toostamply.com/signatures",
+      "service-doc": [
+        {
+          "href": "https://www.toostamply.com/signatures",
+          "type": "text/html",
+          "title": "Email Signature Generator"
+        }
+      ]
+    },
+    {
+      "anchor": "https://www.toostamply.com/colors",
+      "service-doc": [
+        {
+          "href": "https://www.toostamply.com/colors",
+          "type": "text/html",
+          "title": "Color Palette Generator"
+        }
+      ]
+    },
+    {
+      "anchor": "https://www.toostamply.com/invoice",
+      "service-doc": [
+        {
+          "href": "https://www.toostamply.com/invoice",
+          "type": "text/html",
+          "title": "Invoice Generator"
+        }
+      ]
+    },
+    {
+      "anchor": "https://www.toostamply.com/gradients",
+      "service-doc": [
+        {
+          "href": "https://www.toostamply.com/gradients",
+          "type": "text/html",
+          "title": "CSS Gradient Generator"
+        }
+      ]
+    }
+  ]
+}

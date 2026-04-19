@@ -1,0 +1,51 @@
+{
+  "$schema": "https://agentskills.io/schemas/v0.2.0/index.json",
+  "version": "0.2.0",
+  "name": "TooStamply Agent Skills",
+  "description": "Agent skill manifest for TooStamply's free browser-based tools.",
+  "homepage": "https://www.toostamply.com",
+  "skills": [
+    {
+      "name": "qr-generator",
+      "type": "skill",
+      "description": "Generate free, customizable QR codes with logo upload, 12 QR types, custom colors, shapes and frames.",
+      "url": "https://www.toostamply.com/.well-known/agent-skills/qr-generator/SKILL.md",
+      "sha256": "8f53377544c67e23a4b4fbdf501f3fffd5844353dc5e729e7ad0bcef1cde994f"
+    },
+    {
+      "name": "email-signature",
+      "type": "skill",
+      "description": "Generate professional HTML email signatures for Gmail, Outlook and Apple Mail.",
+      "url": "https://www.toostamply.com/.well-known/agent-skills/email-signature/SKILL.md",
+      "sha256": "4a0aac05cbdbd7c8701a7cc912eeffcb1acd0db3ac32fd4c0c4ec6313b25819b"
+    },
+    {
+      "name": "color-palette",
+      "type": "skill",
+      "description": "Extract color palettes from images and export to Tailwind CSS, SCSS, CSS variables and Bootstrap.",
+      "url": "https://www.toostamply.com/.well-known/agent-skills/color-palette/SKILL.md",
+      "sha256": "a4c08e7126c77d5ee38f610ccf0f13016b9faf0931cfcbae93d644806df286ab"
+    },
+    {
+      "name": "invoice",
+      "type": "skill",
+      "description": "Create professional invoices with 12 templates, 50+ currencies and PDF export.",
+      "url": "https://www.toostamply.com/.well-known/agent-skills/invoice/SKILL.md",
+      "sha256": "c7f6d931f6c27d49ed3a56877a3dfd0f4bd6d1f666dfca9bfb7f4d6e2aea0dbe"
+    },
+    {
+      "name": "css-gradient",
+      "type": "skill",
+      "description": "Generate linear, radial, conic, mesh and animated CSS gradients with code export.",
+      "url": "https://www.toostamply.com/.well-known/agent-skills/css-gradient/SKILL.md",
+      "sha256": "e084f1d748f7dc286608336bec4b10302b5cc38d99994996a452a5eb5410da33"
+    },
+    {
+      "name": "qr-scanner",
+      "type": "skill",
+      "description": "Scan QR codes from uploaded images or live camera stream, fully in the browser.",
+      "url": "https://www.toostamply.com/.well-known/agent-skills/qr-scanner/SKILL.md",
+      "sha256": "b3955f284e34aec6c91b7d19fb8dbeeedb9b17497b7843ffe16ecf4109256ae9"
+    }
+  ]
+}

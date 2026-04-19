@@ -46,6 +46,39 @@
     <meta name="twitter:title" content="TooStamply — 5 Free Tools for Developers & Designers" />
     <meta name="twitter:description" content="QR codes, email signatures, color palettes, invoices, CSS gradients — free forever, no signup." />
     <meta name="twitter:image" content="https://www.toostamply.com/toostamply-og.png" />
+    <!-- Agent discovery: Link relations (RFC 8288) — mirrored as HTTP headers -->
+    <link rel="api-catalog" href="/.well-known/api-catalog" type="application/linkset+json" />
+    <link rel="service-desc" href="/.well-known/openapi.json" type="application/json" />
+    <link rel="service-doc" href="/llms-full.txt" type="text/plain" />
+    <link rel="service-meta" href="/.well-known/ai-plugin.json" type="application/json" />
+    <link rel="mcp-server-card" href="/.well-known/mcp/server-card.json" type="application/json" />
+    <link rel="agent-skills" href="/.well-known/agent-skills/index.json" type="application/json" />
+    <link rel="openid-configuration" href="/.well-known/openid-configuration" type="application/json" />
+    <link rel="oauth-authorization-server" href="/.well-known/oauth-authorization-server" type="application/json" />
+    <link rel="oauth-protected-resource" href="/.well-known/oauth-protected-resource" type="application/json" />
+    <link rel="sitemap" href="/sitemap.xml" type="application/xml" />
+    <link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Markdown version" />
+
+    <!-- WebMCP early registration (experimental) -->
+    <script>
+      (function(){
+        try {
+          if (typeof navigator !== 'undefined' && navigator.modelContext && navigator.modelContext.provideContext) {
+            navigator.modelContext.provideContext({
+              tools: [
+                { name: 'open_qr_generator', description: 'Open TooStamply QR code generator (URL, vCard, Wi-Fi, email, phone, SMS, WhatsApp, Instagram, Spotify, YouTube, PayPal, text). Supports logo upload, custom colors, shapes, frames.', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, execute: function(){ window.location.assign('/qr'); return { ok: true, path: '/qr' }; } },
+                { name: 'open_qr_scanner', description: 'Open TooStamply QR code scanner to decode codes from image or camera.', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, execute: function(){ window.location.assign('/qr-scanner'); return { ok: true, path: '/qr-scanner' }; } },
+                { name: 'open_email_signature_generator', description: 'Open TooStamply email signature generator with 6 templates for Gmail, Outlook, Apple Mail.', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, execute: function(){ window.location.assign('/signatures'); return { ok: true, path: '/signatures' }; } },
+                { name: 'open_color_palette_generator', description: 'Open TooStamply color palette generator. Extract palettes from images and export to Tailwind, SCSS, CSS variables, Bootstrap.', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, execute: function(){ window.location.assign('/colors'); return { ok: true, path: '/colors' }; } },
+                { name: 'open_invoice_generator', description: 'Open TooStamply invoice generator with 12 templates, 50+ currencies and PDF export.', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, execute: function(){ window.location.assign('/invoice'); return { ok: true, path: '/invoice' }; } },
+                { name: 'open_css_gradient_generator', description: 'Open TooStamply CSS gradient generator (linear, radial, conic, mesh, animated).', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, execute: function(){ window.location.assign('/gradients'); return { ok: true, path: '/gradients' }; } }
+              ]
+            });
+          }
+        } catch (e) {}
+      })();
+    </script>
+
     <!-- Inline critical styles to avoid FOUC while CSS loads -->
     <style>
       body{margin:0;font-family:'Geist Variable',Arial,Helvetica,sans-serif;background:#fff;color:#1a1a1a}

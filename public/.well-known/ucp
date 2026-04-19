@@ -1,0 +1,34 @@
+{
+  "protocol": {
+    "name": "ucp",
+    "version": "0.1.0",
+    "specification": "https://ucp.dev/specification/overview/"
+  },
+  "provider": {
+    "name": "TooStamply",
+    "url": "https://www.toostamply.com",
+    "contact": "hello@toostamply.com"
+  },
+  "services": [
+    {
+      "id": "toostamply-tools",
+      "name": "TooStamply Free Tools",
+      "description": "Free browser-based tools (QR, signatures, palettes, invoices, gradients) available without payment.",
+      "pricing_model": "free",
+      "endpoint": "https://www.toostamply.com"
+    }
+  ],
+  "capabilities": {
+    "payments": false,
+    "subscriptions": false,
+    "content_licensing": {
+      "ai_train": false,
+      "ai_input": true,
+      "search": true
+    }
+  },
+  "endpoints": {
+    "catalog": "https://www.toostamply.com/.well-known/api-catalog",
+    "docs": "https://www.toostamply.com/llms-full.txt"
+  }
+}

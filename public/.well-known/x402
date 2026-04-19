@@ -1,0 +1,13 @@
+{
+  "protocol": "x402",
+  "version": "1.0",
+  "enabled": false,
+  "reason": "TooStamply tools are free; no paid endpoints are exposed. This manifest is published to declare x402 awareness.",
+  "provider": {
+    "name": "TooStamply",
+    "url": "https://www.toostamply.com",
+    "contact": "hello@toostamply.com"
+  },
+  "paid_endpoints": [],
+  "docs": "https://x402.org"
+}

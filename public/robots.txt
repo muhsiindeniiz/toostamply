@@ -1,7 +1,12 @@
 # TooStamply - AI & Search Engine Crawler Policy
-# Updated: 2026-04-10
+# Updated: 2026-04-19
+
+# Content Signals (https://contentsignals.org/)
+# Declares preferences for AI training, search, and AI input usage
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 Disallow: /assets/
 Disallow: /templates
