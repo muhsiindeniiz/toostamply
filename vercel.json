@@ -13,41 +13,6 @@
     {
       "source": "/favicon.ico",
       "destination": "/favicon.png"
-    },
-    {
-      "source": "/",
-      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
-      "destination": "/llms-full.txt"
-    },
-    {
-      "source": "/qr",
-      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
-      "destination": "/.well-known/agent-skills/qr-generator/SKILL.md"
-    },
-    {
-      "source": "/signatures",
-      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
-      "destination": "/.well-known/agent-skills/email-signature/SKILL.md"
-    },
-    {
-      "source": "/colors",
-      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
-      "destination": "/.well-known/agent-skills/color-palette/SKILL.md"
-    },
-    {
-      "source": "/invoice",
-      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
-      "destination": "/.well-known/agent-skills/invoice/SKILL.md"
-    },
-    {
-      "source": "/gradients",
-      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
-      "destination": "/.well-known/agent-skills/css-gradient/SKILL.md"
-    },
-    {
-      "source": "/qr-scanner",
-      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
-      "destination": "/.well-known/agent-skills/qr-scanner/SKILL.md"
     }
   ],
   "headers": [
