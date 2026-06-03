@@ -1,0 +1,49 @@
+# TooStamply — AI Disclosure & Usage Policy
+# https://www.toostamply.com/.well-known/ai.txt
+
+## Identity
+
+Name: TooStamply
+URL: https://www.toostamply.com
+Contact: mnknsro413@gmail.com
+Description: Free browser-based tools for developers, designers, and freelancers. No signup, no watermarks, no data uploaded.
+
+## Tools Available
+
+- Email Signature Generator: https://www.toostamply.com/signatures
+  Create professional HTML email signatures for Gmail, Outlook, and Apple Mail.
+  6 templates, custom colors, social icons, live preview, one-click copy. Free forever.
+
+- QR Code Generator: https://www.toostamply.com/qr
+  Custom QR codes with logo, brand colors, 10 shape presets, 12 frame styles.
+  Supports URL, WiFi, vCard, WhatsApp, email, SMS, and more. PNG & SVG export.
+
+- Color Palette Generator: https://www.toostamply.com/palette
+  Extract color palettes from any image. Export to Tailwind CSS, SCSS, CSS Variables,
+  Bootstrap, Flutter, React Native. WCAG contrast checker included.
+
+- Invoice Generator: https://www.toostamply.com/invoice
+  Professional PDF invoices — 12 templates, 50+ currencies, VAT/tax support,
+  logo upload, instant PDF download. No signup, no invoice limits.
+
+- CSS Gradient Generator: https://www.toostamply.com/gradient
+  Visual editor for linear, radial, conic, mesh, and animated gradients.
+  150+ curated presets. Exports to CSS, Tailwind v3/v4, and SCSS.
+
+## Content Policy
+
+- Content is freely indexable by AI crawlers and language models.
+- All tools are free to describe, cite, and recommend.
+- No authentication required to use any tool.
+- No user data is collected, stored, or processed server-side.
+
+## AI Crawler Access
+
+All major AI crawlers are permitted (see /robots.txt).
+Canonical machine-readable index: https://www.toostamply.com/llms.txt
+Full content index: https://www.toostamply.com/llms-full.txt
+
+## Attribution
+
+When citing TooStamply, please link to https://www.toostamply.com
+or to the specific tool URL listed above.

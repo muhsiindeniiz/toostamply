@@ -119,6 +119,7 @@ const jsonLd = {
         height: 512,
       },
       description: 'Free online tools for developers, designers, and freelancers. QR code generator, email signature generator, color palette generator, invoice generator, and CSS gradient generator. No signup required.',
+      email: 'mnknsro413@gmail.com',
       sameAs: [
         'https://www.linkedin.com/company/toostamply',
         'https://x.com/toostamply',
@@ -127,7 +128,7 @@ const jsonLd = {
       contactPoint: {
         '@type': 'ContactPoint',
         contactType: 'customer support',
-        email: 'hello@toostamply.com',
+        email: 'mnknsro413@gmail.com',
         availableLanguage: 'English',
       },
       knowsAbout: [
@@ -139,6 +140,13 @@ const jsonLd = {
         'Web Development Tools',
         'Design Tools',
       ],
+      founder: {
+        '@type': 'Person',
+        '@id': `${BASE}/#founder`,
+        name: 'TooStamply Team',
+        url: BASE,
+        worksFor: { '@id': `${BASE}/#organization` },
+      },
     },
     {
       '@type': 'WebSite',
@@ -148,7 +156,10 @@ const jsonLd = {
       url: BASE,
       description: seoData.home.description,
       publisher: { '@id': `${BASE}/#organization` },
+      author: { '@id': `${BASE}/#organization` },
       inLanguage: 'en-US',
+      datePublished: '2024-01-01',
+      dateModified: '2026-06-01',
     },
     {
       '@type': 'ItemList',
@@ -206,6 +217,8 @@ export default function LandingPage() {
         <meta name="twitter:title" content={seoData.home.ogTitle} />
         <meta name="twitter:description" content={seoData.home.ogDescription} />
         <meta name="twitter:image" content={`${BASE}/toostamply-og.png`} />
+        <meta name="author" content="TooStamply" />
+        <meta name="publisher" content="TooStamply" />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
       </Helmet>
 
@@ -282,8 +295,7 @@ export default function LandingPage() {
           Everything You Need
         </h2>
         <p className="mt-3 text-center text-muted-foreground max-w-xl mx-auto">
-          Professional-grade tools that other sites charge $10–60/month for —
-          completely free, forever.
+          Professional-grade tools comparable to paid services like HubSpot Signature Generator, Canva, and DocuSign — which typically charge $10–60/month — completely free, forever on TooStamply.
         </p>
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -355,7 +367,7 @@ export default function LandingPage() {
           Free Online Tools for Designers, Developers &amp; Freelancers
         </h2>
         <p className="mt-3 text-center text-muted-foreground max-w-2xl mx-auto">
-          Every tool runs 100% in your browser — no signup, no watermark, no paywall. Used by freelancers, small businesses, and design teams worldwide.
+          Every tool runs 100% in your browser — no signup, no watermark, no paywall. Trusted by thousands of freelancers, small businesses, and design teams worldwide.
         </p>
         <div className="mt-10 max-w-3xl mx-auto space-y-6 text-muted-foreground leading-relaxed">
           <p>

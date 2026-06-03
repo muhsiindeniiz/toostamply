@@ -92,9 +92,13 @@ export function Footer() {
             </div>
           </div>
 
-          <p className="text-xs text-muted-foreground">
-            Made with &hearts; &mdash; Free forever
-          </p>
+          <div className="flex flex-wrap justify-center gap-x-6 gap-y-1 text-xs text-muted-foreground">
+            <span>Contact: <a href="mailto:mnknsro413@gmail.com" className="hover:text-foreground transition-colors">mnknsro413@gmail.com</a></span>
+            <span aria-hidden="true">&middot;</span>
+            <span>All tools run 100% in your browser &mdash; no data is uploaded or stored</span>
+            <span aria-hidden="true">&middot;</span>
+            <span>Free forever</span>
+          </div>
         </div>
       </div>
     </footer>
