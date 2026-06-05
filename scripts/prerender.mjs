@@ -40,10 +40,10 @@ const routeMeta = {
     type: 'WebApplication',
   },
   '/email-signature-generator': {
-    title: 'Email Signature Generator — Free, No Signup | TooStamply',
-    description: 'The best free email signature generator. Create professional HTML email signatures for Gmail, Outlook, and Apple Mail in 60 seconds. 6 templates, custom colors, social media icons. No signup, no watermark, free forever.',
-    ogTitle: 'Email Signature Generator — Free, No Signup | TooStamply',
-    ogDescription: 'Create professional HTML email signatures for Gmail, Outlook & Apple Mail. Free, 6 templates, no signup.',
+    title: 'Free Email Signature Generator — Gmail, Outlook & Apple Mail (No Signup)',
+    description: 'Create a professional HTML email signature in 60 seconds. 6 templates, custom colors, social links, photo. Works with Gmail, Outlook, and Apple Mail. Free forever — no signup, no watermark.',
+    ogTitle: 'Free Email Signature Generator — Gmail, Outlook, Apple Mail | TooStamply',
+    ogDescription: 'Professional HTML email signatures in 60 seconds. 6 templates, social links, photo. Gmail & Outlook. Free, no signup.',
     type: 'WebApplication',
   },
   '/free-email-signature': {
@@ -54,24 +54,24 @@ const routeMeta = {
     type: 'WebApplication',
   },
   '/professional-email-signature-examples': {
-    title: 'Professional Email Signature Examples & Templates (2026) | TooStamply',
-    description: 'Browse 30+ professional email signature examples for business, students, freelancers, and executives. Copy-ready HTML templates for Gmail and Outlook. Free email signature generator included.',
-    ogTitle: 'Professional Email Signature Examples & Templates | TooStamply',
-    ogDescription: '30+ professional email signature examples for business, students, and freelancers. Free HTML templates for Gmail & Outlook.',
+    title: '30+ Professional Email Signature Examples — Copy & Paste (2026)',
+    description: 'Copy-ready professional email signature examples for business, students, teachers, and freelancers. HTML templates for Gmail and Outlook. See real examples with formatting tips. Free generator included.',
+    ogTitle: '30+ Professional Email Signature Examples — Copy & Paste | TooStamply',
+    ogDescription: 'Real professional email signature examples for business, students, teachers, freelancers. Copy HTML directly to Gmail & Outlook.',
     type: 'Article',
   },
   '/qr': {
-    title: 'Free QR Code Generator — Create Custom QR Codes with Logo | QR Code Maker | TooStamply',
-    description: 'Free QR code generator with logo, custom colors, 10 shape presets, and 12 frame styles. QR code creator for URL, WiFi, vCard, business cards, menus & more. Download PNG or SVG. No signup, no watermark.',
-    ogTitle: 'Free QR Code Generator & Creator — Custom Logo, Colors & Shapes | TooStamply',
-    ogDescription: 'Create free custom QR codes with logo, colors, shapes & frames. QR maker for URL, WiFi, vCard. PNG & SVG export. No signup.',
+    title: 'Free QR Code Generator — Custom Logo, Colors & Shapes (No Signup)',
+    description: 'Create custom QR codes for free. Add your logo, choose colors, pick shapes & frames. QR codes for URL, WiFi, vCard, WhatsApp, business cards, menus. Download PNG or SVG. No signup, no watermark, never expires.',
+    ogTitle: 'Free QR Code Generator — Logo, Colors & Shapes | TooStamply',
+    ogDescription: 'Custom QR codes with logo, colors, shapes & frames. URL, WiFi, vCard, WhatsApp. PNG & SVG. Free, no signup, never expires.',
     type: 'WebApplication',
   },
   '/qr-code-business-card': {
-    title: 'QR Code Business Card Generator — Free vCard & Contact QR | TooStamply',
-    description: 'Create a QR code for your business card that saves contact info directly to any phone. Free vCard QR generator with custom colors, logo, and shapes. No signup.',
-    ogTitle: 'Free QR Code Business Card Generator | TooStamply',
-    ogDescription: 'Generate a business card QR code with your contact info. Scan to save to phone. Free, no signup.',
+    title: 'QR Code for Business Card — Free Generator, Scan to Save Contact (2026)',
+    description: 'Create a business card QR code that saves your contact info directly to any phone. Free vCard QR generator — custom colors, logo, shapes. No signup. Works on iPhone and Android.',
+    ogTitle: 'Free QR Code Business Card Generator — Scan to Save Contact | TooStamply',
+    ogDescription: 'Business card QR code that saves contact info directly to phone. Custom design, free, no signup. iPhone & Android.',
     type: 'WebApplication',
   },
   '/qr-code-reader': {
@@ -194,10 +194,10 @@ const routeMeta = {
     type: 'Article',
   },
   '/pink-color-palette': {
-    title: 'Pink Color Palette — Every Shade of Pink with HEX Codes (2026) | TooStamply',
-    description: 'Complete pink color palette: hot pink #FF69B4, blush #FFADB0, baby pink #F4C2C2, dusty rose #DCAE96, magenta #FF00FF, rose gold. HEX codes, color schemes, and design tips for fashion, beauty, and branding.',
-    ogTitle: 'Pink Color Palette — Every Shade of Pink with HEX Codes (2026) | TooStamply',
-    ogDescription: 'Hot pink, blush, baby pink, dusty rose, magenta — every shade of pink with HEX codes. Free palette generator.',
+    title: 'Pink Color Palette — 50+ Shades with HEX Codes (Hot Pink, Blush, Rose Gold)',
+    description: 'Every shade of pink with HEX codes: hot pink #FF69B4, blush #FFADB0, baby pink, dusty rose, magenta, rose gold. Copy any pink color code instantly. Free interactive palette tool.',
+    ogTitle: 'Pink Color Palette — 50+ Shades with HEX Codes | TooStamply',
+    ogDescription: 'Hot pink #FF69B4, blush, baby pink, dusty rose, magenta, rose gold — copy any pink HEX code instantly.',
     type: 'Article',
   },
   '/color-wheel': {
@@ -264,10 +264,10 @@ const routeMeta = {
     type: 'Article',
   },
   '/how-to-add-to-outlook': {
-    title: 'How to Add an Email Signature in Outlook — Step-by-Step Guide (2026) | TooStamply',
-    description: 'Step-by-step guide to creating and adding a professional email signature in Outlook. Desktop, web, and mobile instructions. Free signature generator included. Works with all Outlook versions.',
-    ogTitle: 'How to Add an Email Signature in Outlook (2026 Guide) | TooStamply',
-    ogDescription: 'Add a professional signature to Outlook web, desktop, and mobile. Free generator included.',
+    title: 'How to Add Email Signature in Outlook — Desktop, Web & Mobile (2026)',
+    description: 'Step-by-step guide to creating an email signature in Outlook. Works for Outlook desktop (Windows/Mac), Outlook web app, and Outlook mobile. Screenshots included. Free signature generator.',
+    ogTitle: 'How to Create Email Signature in Outlook — All Versions (2026) | TooStamply',
+    ogDescription: 'Add a signature to Outlook desktop, web, and mobile. Screenshots + free generator. Works with Outlook 365, 2019, 2016.',
     type: 'Article',
   },
   '/how-to-add-to-apple-mail': {
@@ -351,10 +351,10 @@ const routeMeta = {
     type: 'Blog',
   },
   '/wifi-qr-code-generator': {
-    title: 'WiFi QR Code Generator — Share Your Password Instantly (Free) | TooStamply',
-    description: 'Create a WiFi QR code that connects devices to your network automatically. Free generator for restaurants, offices, Airbnbs. No signup required.',
-    ogTitle: 'Free WiFi QR Code Generator — No Signup | TooStamply',
-    ogDescription: 'Generate a WiFi QR code in seconds. Guests scan to connect — no typing needed. Free forever.',
+    title: 'WiFi QR Code Generator — Free, Instant, No App Needed (2026)',
+    description: 'Create a WiFi QR code in 10 seconds. Guests scan to connect automatically — no typing the password. Works for restaurants, hotels, Airbnb, offices. Free, no signup, no app required.',
+    ogTitle: 'Free WiFi QR Code Generator — Guests Scan to Connect Instantly | TooStamply',
+    ogDescription: 'Create a WiFi QR code in 10 seconds. Scan to connect — no password typing. Perfect for restaurants, Airbnbs, offices. Free.',
     type: 'WebApplication',
   },
 };
@@ -370,8 +370,8 @@ const blogMeta = {
     description: 'Looking for a QR code generator that is actually free? No account, no email, no limits.',
   },
   'how-to-create-custom-qr-code': {
-    title: 'How to Create a Custom QR Code — Colors, Logo, Shapes & Frames (Free) | TooStamply',
-    description: 'Step-by-step guide to creating custom QR codes with branded colors, your logo, and decorative frames.',
+    title: 'How to Create a Custom QR Code — Logo, Colors, Shapes & Frames (Free, 2026)',
+    description: 'Step-by-step guide to creating custom QR codes. Add your logo, choose branded colors, pick dot shapes, and add decorative frames. Free QR code generator — no signup, no watermark, PNG & SVG download.',
   },
   'qr-code-for-business-card-free': {
     title: 'QR Code for Business Card — Free Generator with vCard Support | TooStamply',
@@ -386,8 +386,8 @@ const blogMeta = {
     description: 'Turn any link into a scannable QR code in seconds. Free URL to QR code converter with custom colors, logo, and frames.',
   },
   'wifi-qr-code-generator-free': {
-    title: 'WiFi QR Code Generator — Share Your WiFi Password Instantly (Free) | TooStamply',
-    description: 'Create a WiFi QR code that connects devices to your network automatically. Free generator for restaurants, offices, Airbnbs.',
+    title: 'Free WiFi QR Code Generator — Share Password by Scan, No Typing (2026)',
+    description: 'Create a WiFi QR code that connects guests to your network automatically — no password typing. Free, instant, works for restaurants, cafes, hotels, Airbnb, offices. Download PNG or print.',
   },
   'qr-code-for-restaurant-menu-free': {
     title: 'QR Code for Restaurant Menu — Free Generator (No Monthly Fee) | TooStamply',
@@ -418,12 +418,12 @@ const blogMeta = {
     description: 'Create professional email signatures for Gmail, Outlook, and Apple Mail. 6 templates, free forever.',
   },
   'professional-email-signature-examples': {
-    title: '30+ Professional Email Signature Examples & Templates (2025) | TooStamply',
-    description: 'Browse professional email signature examples for business, students, freelancers, and executives.',
+    title: '30+ Professional Email Signature Examples — Copy & Paste for Gmail & Outlook (2026)',
+    description: 'Real professional email signature examples for business, students, teachers, freelancers, and executives. Copy-ready HTML templates. See what works and why. Free email signature generator included.',
   },
   'how-to-create-email-signature-outlook': {
-    title: 'How to Create & Add an Email Signature in Outlook (2025 Guide) | TooStamply',
-    description: 'Step-by-step guide to creating a professional email signature in Outlook.',
+    title: 'How to Create an Email Signature in Outlook — Step-by-Step 2026 (All Versions)',
+    description: 'Step-by-step guide to creating a professional email signature in Outlook. Covers Outlook 365, Outlook desktop (Windows & Mac), and Outlook web app. Free HTML signature generator included.',
   },
   'email-signature-design-best-practices': {
     title: 'Email Signature Design — Best Practices, Sizes, and Templates (2025) | TooStamply',
@@ -461,10 +461,6 @@ const blogMeta = {
     title: 'Online Invoice Maker — Free PDF Generator, No Account Needed | TooStamply',
     description: 'Make professional invoices online and download as PDF. Free invoice maker with templates.',
   },
-  'invoice-template-generator-small-business': {
-    title: 'Invoice Template Generator for Small Business — Free PDF Download | TooStamply',
-    description: 'Professional invoice templates for small businesses. Free generator with tax calculator.',
-  },
   'css-gradient-generator-free': {
     title: 'CSS Gradient Generator — Free Visual Editor with 150+ Presets (2025) | TooStamply',
     description: 'Create CSS gradients with a visual editor. Linear, radial, conic, mesh, animated.',
@@ -490,8 +486,8 @@ const blogMeta = {
     description: 'Complete guide to scanning QR codes on Android phones. Step-by-step instructions for Samsung Galaxy, Google Pixel, Xiaomi, OnePlus, and all Android devices running Android 8 and later.',
   },
   'qr-code-not-scanning-fixes': {
-    title: 'QR Code Not Scanning? 15 Fixes That Actually Work (2026) | TooStamply',
-    description: 'QR code not scanning on iPhone, Android, or PC? Here are 15 proven fixes — from lighting and distance to damaged codes and browser issues.',
+    title: 'QR Code Not Scanning? 15 Fixes That Work on iPhone & Android (2026)',
+    description: 'QR code not scanning on iPhone, Android, or PC? 15 proven fixes: lighting, distance, damaged codes, camera focus, browser issues, and more. Fix any QR scanner problem in minutes.',
   },
   'static-vs-dynamic-qr-code-complete-guide': {
     title: 'Static vs Dynamic QR Code: Complete Guide (2026) — Which Do You Need? | TooStamply',
@@ -530,8 +526,8 @@ const blogMeta = {
     description: 'Free invoice template generator for small businesses. VAT, multi-currency, custom branding. 12 templates, no signup, no watermark. Everything FreshBooks charges for.',
   },
   'pink-color-palette-hex-codes': {
-    title: 'Pink Color Palette — Every Shade of Pink with HEX Codes (2026) | TooStamply',
-    description: 'Complete pink color palette: hot pink #FF69B4, blush, baby pink, dusty rose, magenta, rose gold. HEX codes, combinations, and design tips for fashion, beauty, branding.',
+    title: 'Pink Color Palette & HEX Codes — Hot Pink, Blush, Rose Gold, Baby Pink (2026)',
+    description: 'Every shade of pink with HEX codes: hot pink #FF69B4, blush #FFADB0, baby pink #F4C2C2, dusty rose, magenta, rose gold. Copy any pink color code instantly. Color combinations for fashion, beauty, and branding.',
   },
   'soft-summer-color-palette-guide': {
     title: 'Soft Summer Color Palette — Complete Guide, HEX Codes & What Colors to Wear (2026) | TooStamply',
@@ -566,12 +562,12 @@ const blogMeta = {
     description: 'The complete guide to email signature size. Ideal dimensions in pixels, image sizes for logos and banners, and formatting rules for Outlook, Gmail, and Apple Mail.',
   },
   'email-signature-for-students': {
-    title: 'Email Signature for Students — Free Templates & Generator (2026) | TooStamply',
-    description: 'Create a professional email signature as a student. Free templates for college, graduate, and university students. Works with Gmail, Outlook, and university email.',
+    title: 'Email Signature for Students — Free Templates, Examples & Generator (2026)',
+    description: 'Professional email signature examples for college, graduate, and university students. See what to include, what to avoid, copy-ready templates. Works with Gmail, Outlook, and university email. Free generator.',
   },
   'email-signature-for-teachers': {
-    title: 'Email Signature for Teachers — Free Templates & Professional Examples (2026) | TooStamply',
-    description: 'Create a professional email signature for teachers and educators. Free templates for K-12, college, and university teachers.',
+    title: 'Email Signature for Teachers — Examples, Templates & Free Generator (2026)',
+    description: 'Professional email signature examples and templates for K-12, college, and university teachers. What to include, what to avoid, copy-ready HTML. Works with Gmail, Outlook, and school email. Free generator.',
   },
   'qr-code-landing-page-guide': {
     title: 'QR Code Landing Page — How to Create a Scannable Marketing Page (2026) | TooStamply',
@@ -813,5 +809,65 @@ fs.writeFileSync(path.join(distDir, '404.html'), notFoundHtml);
 
 // Also update the root index.html with the font preload (for / route served by Vercel)
 fs.writeFileSync(path.join(distDir, 'index.html'), indexHtml);
+
+// ── Auto-generate sitemap.xml from allRoutes ──
+const TODAY = new Date().toISOString().split('T')[0];
+
+const PRIORITY_MAP = {
+  '/': '1.0',
+  '/signatures': '0.9', '/qr': '0.9', '/palette': '0.9', '/invoice': '0.9', '/gradient': '0.9',
+  '/email-signature-generator': '0.9', '/free-email-signature': '0.9',
+  '/invoice-generator': '0.9', '/qr-scanner': '0.9', '/bulk-qr-code-generator': '0.9',
+};
+
+function routePriority(r) {
+  if (PRIORITY_MAP[r]) return PRIORITY_MAP[r];
+  if (r.startsWith('/blog/page/') || r === '/blog') return '0.6';
+  return '0.8';
+}
+
+function routeChangefreq(r) {
+  if (['/'].includes(r) || ['/qr', '/signatures', '/palette', '/invoice', '/gradient'].includes(r)) return 'weekly';
+  return 'monthly';
+}
+
+const sitemapUrls = [
+  // Root
+  '/',
+  // Static core routes (ordered for readability)
+  ...staticRoutes,
+  // Blog posts
+  ...blogRoutes,
+  // Paginated blog pages
+  ...blogPageRoutes,
+  // AI discovery files
+].filter((v, i, a) => a.indexOf(v) === i); // deduplicate
+
+const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${sitemapUrls.map(route => `  <url>
+    <loc>${BASE}${route}</loc>
+    <lastmod>${TODAY}</lastmod>
+    <changefreq>${routeChangefreq(route)}</changefreq>
+    <priority>${routePriority(route)}</priority>
+  </url>`).join('\n')}
+  <url>
+    <loc>${BASE}/llms.txt</loc>
+    <lastmod>${TODAY}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>${BASE}/llms-full.txt</loc>
+    <lastmod>${TODAY}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>`;
+
+fs.writeFileSync(path.join(distDir, 'sitemap.xml'), sitemapXml);
+// Also sync to public/ so it's committed alongside source
+fs.writeFileSync(path.resolve(__dirname, '../public/sitemap.xml'), sitemapXml);
+console.log(`✓ sitemap.xml generated with ${sitemapUrls.length + 2} URLs`);
 
 console.log(`✓ Prerendered ${created} routes + 404.html into dist/`);

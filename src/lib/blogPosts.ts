@@ -2017,69 +2017,6 @@ Unlike cloud-based invoice tools, TooStamply processes everything in your browse
 
 [Open the free Invoice Generator →](/invoice)`,
   },
-  {
-    slug: 'invoice-template-generator-small-business',
-    title: 'Invoice Template Generator for Small Business — Free PDF Download',
-    description: 'Professional invoice templates for small businesses. Free generator with logo, tax calculator, multi-currency. Download as PDF instantly.',
-    category: 'invoice',
-    date: '2025-03-05',
-    readTime: '5 min',
-    keywords: ['invoice template generator', 'small business invoice', 'invoice generator business', 'invoice template free', 'business invoice generator', 'invoice generator construction'],
-    content: `## Professional Invoices Build Trust
-
-For small businesses, every touchpoint with clients matters. A clean, well-designed invoice signals professionalism and attention to detail.
-
-## 12 Templates for Different Industries
-
-- **Clean & Minimal** — Consulting, coaching, digital services
-- **Corporate** — B2B services, professional firms
-- **Creative** — Design studios, photographers, artists
-- **Construction** — Contractors, trades, project-based work
-- **Retail** — Product sales, e-commerce
-- **Service** — Maintenance, cleaning, recurring services
-
-## Essential Invoice Elements
-
-Every small business invoice should include:
-
-1. **Your business info** — Name, address, contact, logo
-2. **Client info** — Name, address, contact person
-3. **Invoice number** — Unique, sequential identifier
-4. **Dates** — Issue date and due date
-5. **Line items** — Description, quantity, unit price, total
-6. **Totals** — Subtotal, tax, total due
-7. **Payment info** — How and where to pay
-8. **Terms** — Payment terms, late fee policy
-
-## Tax Handling
-
-The generator calculates tax automatically:
-- Enter your tax rate (e.g., 10%, 20%, GST 18%)
-- Tax is calculated on the subtotal
-- Total includes tax
-- Multiple tax rates supported
-
-## Multi-Currency for International Clients
-
-Working with international clients? Select from 50+ currencies with proper formatting. The currency symbol, decimal separator, and placement are handled automatically.
-
-## Tips for Getting Paid Faster
-
-1. Send invoices immediately after completing work
-2. Use specific due dates instead of "Net 30"
-3. Offer multiple payment methods
-4. Follow up on day 1 after the due date
-5. Include a "Thank you" note — it increases payment speed by 5%
-
-## Related Guides
-
-- [Free invoice generator no signup](/blog/free-invoice-generator-no-signup) — create invoices instantly, no account
-- [Best invoice generator for freelancers](/blog/best-invoice-generator-for-freelancers) — freelancer-specific guide
-- [Online invoice maker — PDF download](/blog/online-invoice-maker-free-pdf) — create and download in 3 steps
-- [Small business invoice guide](/invoice/guide-small-business) — complete guide for small businesses
-
-[Open the free Invoice Generator →](/invoice)`,
-  },
 
   // ── CSS Gradient Posts ──
   {
