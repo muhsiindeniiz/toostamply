@@ -220,6 +220,42 @@ export default function QRBusinessCardPage() {
           </div>
         </section>
 
+        {/* Print-ready checklist */}
+        <section className="mb-16">
+          <h2 className="text-xl font-bold mb-4">Before You Print — QR Code Checklist</h2>
+          <div className="rounded-xl border bg-card p-6">
+            <ul className="space-y-3">
+              {[
+                { done: true,  text: 'QR code is at least 2.5 × 2.5 cm (1 × 1 inch) on the printed card' },
+                { done: true,  text: 'Downloaded as SVG for sharp printing at any size' },
+                { done: true,  text: 'Tested with iPhone Camera app (iOS 11+)' },
+                { done: true,  text: 'Tested with Android Camera / Google Lens' },
+                { done: true,  text: 'High contrast between QR dots and background (dark on light or light on dark)' },
+                { done: false, text: 'Quiet zone (white border) is at least 4 modules wide around the QR code' },
+                { done: false, text: 'Not placed too close to card edges or fold lines' },
+                { done: false, text: 'All vCard fields verified: name, phone, email, website, company, title' },
+              ].map((item) => (
+                <li key={item.text} className="flex items-start gap-3 text-sm">
+                  <span className={`mt-0.5 shrink-0 text-base ${item.done ? 'text-green-500' : 'text-muted-foreground'}`}>
+                    {item.done ? '✓' : '○'}
+                  </span>
+                  <span className={item.done ? 'text-foreground' : 'text-muted-foreground'}>{item.text}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        {/* Visiting card note */}
+        <section className="mb-16 rounded-xl bg-muted/40 border p-6">
+          <h2 className="text-lg font-semibold mb-2">Name Card QR Code / Visiting Card QR Code</h2>
+          <p className="text-sm text-muted-foreground leading-relaxed">
+            A <strong className="text-foreground">name card QR code</strong> (also called a <strong className="text-foreground">visiting card QR code</strong>) is exactly the same as a business card QR code.
+            All three terms refer to a vCard QR code — the standard format for sharing contact details via QR scan.
+            The TooStamply generator creates all three: print it on a business card, name card, or visiting card and it works identically.
+          </p>
+        </section>
+
         {/* FAQ */}
         <section className="mb-16">
           <h2 className="text-xl font-bold mb-6">Frequently Asked Questions</h2>

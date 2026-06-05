@@ -177,6 +177,39 @@ export default function ProfessionalEmailSignatureExamplesPage() {
           </Link>
         </div>
 
+        {/* Quick reference table */}
+        <section className="mb-10 overflow-x-auto">
+          <table className="w-full text-sm border-collapse">
+            <thead>
+              <tr className="bg-muted">
+                <th className="border px-4 py-2 text-left font-semibold">Role</th>
+                <th className="border px-4 py-2 text-left font-semibold">Must Include</th>
+                <th className="border px-4 py-2 text-left font-semibold">Best Template</th>
+                <th className="border px-4 py-2 text-left font-semibold">Works in Gmail?</th>
+                <th className="border px-4 py-2 text-left font-semibold">Works in Outlook?</th>
+              </tr>
+            </thead>
+            <tbody className="text-muted-foreground">
+              {[
+                { role: 'Business / Corporate', must: 'Name, title, company, phone, website', template: 'Pillar or Summit', gmail: '✓', outlook: '✓' },
+                { role: 'Freelancer / Creative', must: 'Name, role, portfolio URL, 2–3 social icons', template: 'Studio or Prism', gmail: '✓', outlook: '✓' },
+                { role: 'Student', must: 'Name, degree & class year, university, LinkedIn', template: 'Thread or Horizon', gmail: '✓', outlook: '✓' },
+                { role: 'Teacher / Educator', must: 'Name, subject, school, office hours', template: 'Thread or Horizon', gmail: '✓', outlook: '✓' },
+                { role: 'Doctor / Healthcare', must: 'Name + credentials, department, hospital', template: 'Pillar', gmail: '✓', outlook: '✓' },
+                { role: 'Sales / BD', must: 'Name, title, phone, LinkedIn, booking link', template: 'Horizon or Summit', gmail: '✓', outlook: '✓' },
+              ].map(r => (
+                <tr key={r.role} className="even:bg-muted/30">
+                  <td className="border px-4 py-2 font-medium text-foreground">{r.role}</td>
+                  <td className="border px-4 py-2">{r.must}</td>
+                  <td className="border px-4 py-2">{r.template}</td>
+                  <td className="border px-4 py-2 text-center text-green-600">{r.gmail}</td>
+                  <td className="border px-4 py-2 text-center text-green-600">{r.outlook}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+
         {/* What makes a professional signature */}
         <section className="mb-14 rounded-xl border bg-card p-8">
           <h2 className="text-xl font-bold mb-4">What Makes a Professional Email Signature?</h2>
@@ -287,6 +320,47 @@ export default function ProfessionalEmailSignatureExamplesPage() {
                   </li>
                 ))}
               </ul>
+            </div>
+          </div>
+        </section>
+
+        {/* Platform-specific guide */}
+        <section className="mb-14">
+          <h2 className="text-2xl font-bold mb-6">How to Add Your Signature — Gmail & Outlook</h2>
+          <div className="grid gap-6 sm:grid-cols-2">
+            <div className="rounded-xl border bg-card p-6">
+              <div className="flex items-center gap-2 mb-4">
+                <span className="text-lg">📧</span>
+                <h3 className="font-semibold">Gmail</h3>
+              </div>
+              <ol className="space-y-2 text-sm text-muted-foreground list-decimal list-inside">
+                <li>Create your signature at <span className="font-medium text-foreground">/signatures</span> above</li>
+                <li>Click <strong className="text-foreground">Copy HTML</strong> in the generator</li>
+                <li>Open Gmail → Settings (⚙) → <strong className="text-foreground">See all settings</strong></li>
+                <li>Scroll to <strong className="text-foreground">Signature</strong> → click <strong className="text-foreground">Create new</strong></li>
+                <li>Click the <strong className="text-foreground">&lt;/&gt;</strong> source button in the text box</li>
+                <li>Paste your HTML → click <strong className="text-foreground">Save Changes</strong></li>
+              </ol>
+              <Link to="/how-to-add-to-gmail" className="inline-block mt-4 text-sm text-primary hover:underline">
+                Full Gmail guide with screenshots &rarr;
+              </Link>
+            </div>
+            <div className="rounded-xl border bg-card p-6">
+              <div className="flex items-center gap-2 mb-4">
+                <span className="text-lg">💼</span>
+                <h3 className="font-semibold">Outlook (Desktop & Web)</h3>
+              </div>
+              <ol className="space-y-2 text-sm text-muted-foreground list-decimal list-inside">
+                <li>Create your signature at <span className="font-medium text-foreground">/signatures</span> above</li>
+                <li>Click <strong className="text-foreground">Copy HTML</strong> in the generator</li>
+                <li>Open Outlook → <strong className="text-foreground">File → Options → Mail → Signatures</strong></li>
+                <li>Click <strong className="text-foreground">New</strong> → name your signature</li>
+                <li>In the editor click <strong className="text-foreground">Source</strong> and paste HTML</li>
+                <li>Set as default for New messages → click <strong className="text-foreground">OK</strong></li>
+              </ol>
+              <Link to="/how-to-add-to-outlook" className="inline-block mt-4 text-sm text-primary hover:underline">
+                Full Outlook guide (all versions) &rarr;
+              </Link>
             </div>
           </div>
         </section>

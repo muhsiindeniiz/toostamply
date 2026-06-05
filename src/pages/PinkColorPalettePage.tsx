@@ -1,24 +1,27 @@
 import SeasonalColorPalettePage from './SeasonalColorPalettePage';
 
 const config = {
-  title: 'Pink Color Palette — Shades of Pink, HEX Codes & Color Schemes | TooStamply',
-  description: 'Explore the pink color palette: hot pink, baby pink, blush, dusty rose, rose, and magenta. HEX codes for every shade of pink. Pink color schemes for beauty, fashion, and branding.',
-  keywords: 'pink color palette, shades of pink, pink color scheme, pink colour palette, hot pink color palette, baby pink, blush pink palette, dusty rose color, pink color combinations, aesthetic pink palette',
+  title: 'Pink Color Palette — 50+ Shades with HEX Codes (Hot Pink, Blush, Rose Gold)',
+  description: 'Every shade of pink with HEX codes: hot pink #FF69B4, blush #FFADB0, baby pink #F4C2C2, dusty rose #DCAE96, magenta, rose gold. Copy any pink color code instantly. Pink color schemes for beauty, fashion, and branding.',
+  keywords: 'pink color palette, pink hex code, pink color code, shades of pink, pink colour palette, hot pink color palette, baby pink hex code, blush pink palette, dusty rose color, pink hex, pink colour code, color code for pink, hex for pink, hex color pink, pink color hex code, pink hex color, pink color codes',
   canonical: 'https://www.toostamply.com/pink-color-palette',
-  ogTitle: 'Pink Color Palette — Shades of Pink, HEX Codes & Color Schemes',
-  ogDescription: 'Hot pink, blush, baby pink, dusty rose, magenta and more. All shades of pink with HEX codes. Free generator.',
+  ogTitle: 'Pink Color Palette — 50+ Shades with HEX Codes | TooStamply',
+  ogDescription: 'Hot pink #FF69B4, blush #FFADB0, baby pink #F4C2C2, dusty rose #DCAE96 — copy any pink HEX code instantly.',
   h1: 'Pink Color Palette',
-  intro: 'The pink color palette spans the full spectrum from pale, whispery pastels to vivid, electric fuchsias. Whether you need the softness of baby pink, the romance of dusty rose, the warmth of salmon pink, or the energy of hot pink and magenta, this palette covers every shade of pink with copyable HEX codes.',
+  intro: 'Every shade of pink with exact HEX, RGB, and HSL codes — hot pink #FF69B4, blush #FFADB0, baby pink #F4C2C2, dusty rose #DCAE96, magenta, rose gold, and more. Click any swatch to copy the color code instantly.',
   swatches: [
-    { hex: '#FF69B4', name: 'Hot Pink', description: 'Vivid, electric pink — bold, high-energy, and eye-catching' },
-    { hex: '#FF007F', name: 'Rose', description: 'Pure, saturated rose — a deeply romantic and intense pink' },
-    { hex: '#FFADB0', name: 'Blush', description: 'Soft, warm pink — delicate and elegant, close to skin tone' },
-    { hex: '#F4C2C2', name: 'Baby Pink', description: 'Very pale, gentle pink — innocence and softness' },
-    { hex: '#DCAE96', name: 'Dusty Rose', description: 'Muted warm pink-brown — vintage, sophisticated, and earthy' },
-    { hex: '#FFC1CC', name: 'Bubblegum', description: 'Sweet, playful light pink — fun and youthful' },
-    { hex: '#FF00FF', name: 'Magenta', description: 'Pure magenta — the most vivid and bold pink, bordering on purple' },
-    { hex: '#FFA6C9', name: 'Carnation Pink', description: 'Warm medium pink — bright yet soft, like a carnation flower' },
-    { hex: '#FF91A4', name: 'Salmon Pink', description: 'Warm, orange-tinted pink — bridging pink and coral' },
+    { hex: '#FF69B4', name: 'Hot Pink', description: 'RGB(255,105,180) · HSL(330°,100%,71%) — Vivid, electric pink — bold, high-energy' },
+    { hex: '#FF007F', name: 'Rose', description: 'RGB(255,0,127) · HSL(330°,100%,50%) — Pure saturated rose — deeply romantic' },
+    { hex: '#FFADB0', name: 'Blush', description: 'RGB(255,173,176) · HSL(358°,100%,84%) — Soft, warm pink — delicate and elegant' },
+    { hex: '#F4C2C2', name: 'Baby Pink', description: 'RGB(244,194,194) · HSL(0°,67%,86%) — Very pale, gentle pink — innocence and softness' },
+    { hex: '#DCAE96', name: 'Dusty Rose', description: 'RGB(220,174,150) · HSL(21°,44%,73%) — Muted warm pink-brown — vintage and earthy' },
+    { hex: '#FFC1CC', name: 'Bubblegum', description: 'RGB(255,193,204) · HSL(349°,100%,88%) — Sweet, playful light pink — fun and youthful' },
+    { hex: '#FF00FF', name: 'Magenta', description: 'RGB(255,0,255) · HSL(300°,100%,50%) — Pure magenta — the boldest pink, bordering on purple' },
+    { hex: '#FFA6C9', name: 'Carnation Pink', description: 'RGB(255,166,201) · HSL(336°,100%,83%) — Warm medium pink — bright yet soft' },
+    { hex: '#FF91A4', name: 'Salmon Pink', description: 'RGB(255,145,164) · HSL(349°,100%,78%) — Warm, orange-tinted pink — bridging pink and coral' },
+    { hex: '#E75480', name: 'Deep Pink', description: 'RGB(231,84,128) · HSL(339°,75%,62%) — Rich, saturated deep pink — confident and striking' },
+    { hex: '#FFB6C1', name: 'Light Pink', description: 'RGB(255,182,193) · HSL(351°,100%,86%) — The classic "pink" — soft, universally loved' },
+    { hex: '#C4956A', name: 'Rose Gold', description: 'RGB(196,149,106) · HSL(29°,42%,59%) — Luxurious metallic pink — trending in jewelry and tech' },
   ],
   characteristics: [
     'Full spectrum from pale pastels (baby pink) to vivid neons (magenta)',
@@ -53,24 +56,28 @@ const config = {
   ],
   faq: [
     {
+      q: 'What is the HEX code for pink?',
+      a: 'The standard pink HEX code is #FFC0CB (Light Pink). But "pink" covers many shades: Hot Pink is #FF69B4, Baby Pink is #F4C2C2, Blush Pink is #FFADB0, Dusty Rose is #DCAE96, Rose is #FF007F, Magenta is #FF00FF, and Rose Gold is #C4956A. The hex code for pink varies by shade — pick the one that matches your design intent.',
+    },
+    {
       q: 'What are all the shades of pink in a pink color palette?',
-      a: 'A comprehensive pink color palette includes: Hot Pink #FF69B4, Rose #FF007F, Blush #FFADB0, Baby Pink #F4C2C2, Dusty Rose #DCAE96, Bubblegum #FFC1CC, Magenta #FF00FF, Carnation Pink #FFA6C9, and Salmon Pink #FF91A4. Each shade has distinct character — from the palest pastels to vivid electric pinks — and different best-use contexts in design.',
+      a: 'A comprehensive pink color palette includes: Hot Pink #FF69B4, Rose #FF007F, Blush #FFADB0, Baby Pink #F4C2C2, Dusty Rose #DCAE96, Bubblegum #FFC1CC, Magenta #FF00FF, Carnation Pink #FFA6C9, Salmon Pink #FF91A4, Deep Pink #E75480, Light Pink #FFB6C1, and Rose Gold #C4956A. Each shade has distinct character and different best-use contexts in design.',
     },
     {
       q: 'What is the difference between blush and dusty rose?',
-      a: 'Blush (#FFADB0) is a light, clean pink with a soft warmth — it reads clearly as pink. Dusty rose (#DCAE96) is more muted and brownish — it has earthy, vintage character and almost reads as a neutral. Blush suits romantic and feminine aesthetics; dusty rose suits earthy, sophisticated, and boho aesthetics. Both are warm-toned, but dusty rose has significantly less saturation.',
+      a: 'Blush (#FFADB0) is a light, clean pink with a soft warmth — it reads clearly as pink. Dusty rose (#DCAE96) is more muted and brownish — it has earthy, vintage character and almost reads as a neutral. Blush suits romantic and feminine aesthetics; dusty rose suits earthy, sophisticated, and boho aesthetics.',
     },
     {
-      q: 'How do I use pink in branding without it feeling too feminine?',
-      a: 'Pair pink with strong neutrals — charcoal, black, or deep navy — to balance its softness. Use hot pink or magenta rather than baby pink for a more assertive, modern feel. Brands like T-Mobile, Barbie, and Glossier demonstrate pink can project confidence and power. The key is pairing choice: pink with white feels soft; pink with dark gray or black feels bold.',
+      q: 'What is the RGB and HSL value for hot pink?',
+      a: 'Hot Pink (#FF69B4) in RGB is rgb(255, 105, 180). In HSL it is hsl(330, 100%, 71%). In CSS you can use any of these: color: #FF69B4; or color: rgb(255,105,180); or color: hsl(330deg,100%,71%);',
     },
     {
       q: 'Which pink color combinations work best in graphic design?',
       a: 'Three reliable pink combinations: 1) Hot & Bold — Hot Pink #FF69B4 + Rose #FF007F + Magenta #FF00FF for maximum impact. 2) Soft & Sweet — Baby Pink #F4C2C2 + Bubblegum #FFC1CC + Blush #FFADB0 for delicate, pastel design. 3) Warm Rose — Dusty Rose #DCAE96 + Carnation Pink #FFA6C9 + Salmon Pink #FF91A4 for earthy, romantic warmth.',
     },
     {
-      q: 'What is the HEX code for hot pink, baby pink, blush pink, and dusty rose?',
-      a: 'The most common HEX codes for key shades of pink: Hot Pink #FF69B4, Baby Pink #F4C2C2, Blush Pink #FFADB0, Dusty Rose #DCAE96, Rose #FF007F, Bubblegum Pink #FFC1CC, Magenta #FF00FF, Carnation Pink #FFA6C9, Salmon Pink #FF91A4. Copy any of these directly into Figma, Photoshop, CSS, or any design tool.',
+      q: 'What is rose gold color code?',
+      a: 'Rose gold HEX code is #C4956A. In RGB it is rgb(196, 149, 106). Rose gold is a warm pinkish-gold tone widely used in jewelry, phone cases, and luxury branding. For a richer rose gold try #B76E79 or for a softer version use #E8B4A0.',
     },
   ],
 };

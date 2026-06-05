@@ -81,14 +81,14 @@ export default function WiFiQRGeneratorPage() {
   return (
     <>
       <Helmet>
-        <title>WiFi QR Code Generator Free — Create WiFi QR Code Instantly | TooStamply</title>
+        <title>WiFi QR Code Generator — Free, Instant, No App Needed (2026) | TooStamply</title>
         <meta
           name="description"
-          content="Free WiFi QR code generator. Create a QR code for your WiFi so guests connect instantly without typing the password. Custom colors & logo. No signup, no watermark."
+          content="Create a WiFi QR code in 10 seconds. Guests scan to connect automatically — no password typing. Free WiFi QR generator for restaurants, hotels, Airbnb, offices. No signup, no watermark. Works on iPhone and Android."
         />
         <meta
           name="keywords"
-          content="wifi qr code generator, wifi qr code, create wifi qr code, qr code for wifi, wifi password qr code, free wifi qr code generator"
+          content="wifi qr code generator, wifi qr code, wifi qr code generator free, free wifi qr code generator, qr code for wifi, wifi password qr code, wifi qr generator online, wifi qr code maker, fast wifi qr generator, qr wifi generator, generate wifi qr code, professional wifi qr generator"
         />
         <link rel="canonical" href="https://www.toostamply.com/wifi-qr-code-generator" />
         <meta property="og:title" content="WiFi QR Code Generator — Free, No Signup | TooStamply" />
@@ -193,6 +193,61 @@ export default function WiFiQRGeneratorPage() {
               </li>
             ))}
           </ol>
+        </section>
+
+        {/* Phone compatibility */}
+        <section className="mb-16">
+          <h2 className="text-xl font-bold mb-4">Which Phones Can Scan a WiFi QR Code?</h2>
+          <div className="overflow-x-auto rounded-xl border">
+            <table className="w-full text-sm">
+              <thead className="bg-muted/50">
+                <tr>
+                  <th className="text-left px-4 py-3 font-semibold">Device</th>
+                  <th className="text-left px-4 py-3 font-semibold">How to scan</th>
+                  <th className="text-left px-4 py-3 font-semibold">Works natively?</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  { device: 'iPhone (iOS 11+)', how: 'Open Camera app, point at QR code', native: '✓ Yes' },
+                  { device: 'Android 10+', how: 'Open Camera app, point at QR code', native: '✓ Yes' },
+                  { device: 'Android 9 (Pie)', how: 'Use Google Lens or Samsung Camera', native: '⚠ Via app' },
+                  { device: 'Samsung Galaxy', how: 'Samsung Camera app (any version)', native: '✓ Yes' },
+                  { device: 'Xiaomi / MIUI', how: 'MIUI Camera app', native: '✓ Yes' },
+                  { device: 'Older Android (<9)', how: 'Scan with Google Lens or QR scanner app', native: '⚠ Via app' },
+                ].map((row) => (
+                  <tr key={row.device} className="border-t">
+                    <td className="px-4 py-3 font-medium">{row.device}</td>
+                    <td className="px-4 py-3 text-muted-foreground">{row.how}</td>
+                    <td className="px-4 py-3 text-muted-foreground">{row.native}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        {/* Use cases */}
+        <section className="mb-16">
+          <h2 className="text-xl font-bold mb-6">WiFi QR Code Use Cases</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {[
+              { emoji: '☕', title: 'Cafes & Restaurants', desc: 'Print on table tents or menu cards. Customers connect without asking staff for the password.' },
+              { emoji: '🏨', title: 'Hotels & Airbnb', desc: 'Include in your welcome pack or frame it on the desk. Guests connect instantly on arrival.' },
+              { emoji: '🏢', title: 'Offices & Co-working', desc: 'Put a QR code in meeting rooms for guests and contractors who need temporary WiFi access.' },
+              { emoji: '🎉', title: 'Events & Venues', desc: 'Display on screens or printouts. Attendees connect quickly without queuing at registration.' },
+              { emoji: '🏪', title: 'Retail Shops', desc: 'Offer in-store WiFi without giving staff the task of typing passwords for every customer.' },
+              { emoji: '🏠', title: 'Home / Family', desc: 'Share with guests and family visiting. Stick it on your router or fridge for easy access.' },
+            ].map((item) => (
+              <div key={item.title} className="rounded-xl border p-5 flex gap-3">
+                <span className="text-2xl shrink-0">{item.emoji}</span>
+                <div>
+                  <p className="font-semibold mb-1">{item.title}</p>
+                  <p className="text-sm text-muted-foreground">{item.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
         </section>
 
         {/* Encryption guide */}
