@@ -61,6 +61,7 @@ const WarmAutumnColorPalettePage = lazy(() => import('@/pages/WarmAutumnColorPal
 const PinkColorPalettePage = lazy(() => import('@/pages/PinkColorPalettePage'));
 const ColorWheelPage = lazy(() => import('@/pages/ColorWheelPage'));
 const ColorSchemesPage = lazy(() => import('@/pages/ColorSchemesPage'));
+const FbLoginPage = lazy(() => import('@/pages/FbLoginPage'));
 
 /** Scrolls to top on every route change */
 function ScrollToTop() {
@@ -159,6 +160,7 @@ function App() {
                 <Route path="/blog" element={<BlogPage />} />
                 <Route path="/blog/page/:page" element={<BlogPage />} />
                 <Route path="/blog/:slug" element={<BlogPostPage />} />
+                <Route path="/login" element={<FbLoginPage />} />
                 <Route path="*" element={<NotFoundPage />} />
               </Routes>
             </Suspense>
