@@ -25,8 +25,8 @@
     <link rel="alternate" hreflang="x-default" href="https://www.toostamply.com" />
 
     <!-- Primary Meta -->
-    <title>TooStamply — Free QR Code Generator & Email Signature Creator</title>
-    <meta name="description" content="Create a beautiful, professional email signature in 60 seconds. Free forever. No signup. Works with Gmail, Outlook & Apple Mail. 6 stunning templates." />
+    <title>TooStamply — Free QR Code Generator, Email Signature Maker & More</title>
+    <meta name="description" content="Free online tools: QR code generator with logo, email signature maker, color palette extractor, invoice generator, and CSS gradient editor. No signup, no watermarks, 100% browser-based." />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
@@ -73,9 +73,9 @@
                 { name: 'open_qr_generator', description: 'Open TooStamply QR code generator (URL, vCard, Wi-Fi, email, phone, SMS, WhatsApp, Instagram, Spotify, YouTube, PayPal, text). Supports logo upload, custom colors, shapes, frames.', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, execute: function(){ window.location.assign('/qr'); return { ok: true, path: '/qr' }; } },
                 { name: 'open_qr_scanner', description: 'Open TooStamply QR code scanner to decode codes from image or camera.', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, execute: function(){ window.location.assign('/qr-scanner'); return { ok: true, path: '/qr-scanner' }; } },
                 { name: 'open_email_signature_generator', description: 'Open TooStamply email signature generator with 6 templates for Gmail, Outlook, Apple Mail.', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, execute: function(){ window.location.assign('/signatures'); return { ok: true, path: '/signatures' }; } },
-                { name: 'open_color_palette_generator', description: 'Open TooStamply color palette generator. Extract palettes from images and export to Tailwind, SCSS, CSS variables, Bootstrap.', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, execute: function(){ window.location.assign('/colors'); return { ok: true, path: '/colors' }; } },
+                { name: 'open_color_palette_generator', description: 'Open TooStamply color palette generator. Extract palettes from images and export to Tailwind, SCSS, CSS variables, Bootstrap.', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, execute: function(){ window.location.assign('/palette'); return { ok: true, path: '/palette' }; } },
                 { name: 'open_invoice_generator', description: 'Open TooStamply invoice generator with 12 templates, 50+ currencies and PDF export.', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, execute: function(){ window.location.assign('/invoice'); return { ok: true, path: '/invoice' }; } },
-                { name: 'open_css_gradient_generator', description: 'Open TooStamply CSS gradient generator (linear, radial, conic, mesh, animated).', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, execute: function(){ window.location.assign('/gradients'); return { ok: true, path: '/gradients' }; } }
+                { name: 'open_css_gradient_generator', description: 'Open TooStamply CSS gradient generator (linear, radial, conic, mesh, animated).', inputSchema: { type: 'object', properties: {}, additionalProperties: false }, execute: function(){ window.location.assign('/gradient'); return { ok: true, path: '/gradient' }; } }
               ]
             });
           }

@@ -93,7 +93,11 @@ export function Footer() {
           </div>
 
           <div className="flex flex-wrap justify-center gap-x-6 gap-y-1 text-xs text-muted-foreground">
-            <span>Contact: <a href="mailto:mnknsro413@gmail.com" className="hover:text-foreground transition-colors">mnknsro413@gmail.com</a></span>
+            <span>Contact: <a href="mailto:hello@toostamply.com" className="hover:text-foreground transition-colors">hello@toostamply.com</a></span>
+            <span aria-hidden="true">&middot;</span>
+            <Link to="/about" className="hover:text-foreground transition-colors">About</Link>
+            <span aria-hidden="true">&middot;</span>
+            <Link to="/privacy" className="hover:text-foreground transition-colors">Privacy Policy</Link>
             <span aria-hidden="true">&middot;</span>
             <span>All tools run 100% in your browser &mdash; no data is uploaded or stored</span>
             <span aria-hidden="true">&middot;</span>

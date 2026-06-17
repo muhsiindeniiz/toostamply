@@ -357,6 +357,16 @@ const routeMeta = {
     ogDescription: 'Create a WiFi QR code in 10 seconds. Scan to connect — no password typing. Perfect for restaurants, Airbnbs, offices. Free.',
     type: 'WebApplication',
   },
+  '/about': {
+    title: 'About TooStamply — Free Online Tools for Developers & Designers',
+    description: 'TooStamply is a suite of free browser-based tools — QR code generator, email signature maker, color palette extractor, invoice generator, and CSS gradient editor. Built to be free, private, and fast.',
+    type: 'WebPage',
+  },
+  '/privacy': {
+    title: 'Privacy Policy | TooStamply',
+    description: 'TooStamply privacy policy. All tools run entirely in your browser — no personal data is collected or uploaded to our servers.',
+    type: 'WebPage',
+  },
 };
 
 // ── Blog post meta ──
@@ -616,6 +626,8 @@ const staticRoutes = [
   '/qr-code-reader',
   '/qr-scanner',
   '/bulk-qr-code-generator',
+  '/about',
+  '/privacy',
 ];
 
 const blogRoutes = Object.keys(blogMeta).map((slug) => `/blog/${slug}`);
@@ -631,9 +643,94 @@ for (let p = 2; p <= totalBlogPages; p++) {
 const allRoutes = [...staticRoutes, ...blogRoutes, ...blogPageRoutes];
 
 // ── JSON-LD generators ──
+const routeFaqs = {
+  '/email-signature-generator': [
+    { q: 'What is an email signature generator?', a: 'An email signature generator is an online tool that creates professional HTML email signatures without coding. You fill in your details, pick a template, and the tool generates copy-paste HTML for Gmail, Outlook, or Apple Mail.' },
+    { q: 'What is the best free email signature generator?', a: 'TooStamply is one of the top free email signature generators because it requires no signup, adds no watermark, offers 6 professional templates, and generates both Gmail-optimized and Outlook-optimized HTML automatically.' },
+    { q: 'Does this work with Gmail?', a: 'Yes. Click "Copy for Gmail" to copy a rich-text version that pastes directly into Gmail\'s signature editor with full formatting preserved.' },
+    { q: 'Does this work with Outlook?', a: 'Yes. Click "Copy for Outlook" to get an Outlook-specific version with MSO conditional styles that ensure correct rendering across all Outlook desktop and web versions.' },
+    { q: 'What is the ideal email signature size?', a: 'A professional email signature should be no wider than 600px. Keep file size under 10KB. All TooStamply templates follow these best practices.' },
+  ],
+  '/free-email-signature': [
+    { q: 'Is this email signature generator really free?', a: 'Yes. TooStamply is free forever with no limits, no premium tier, and no watermark. No account or credit card is required.' },
+    { q: 'Can I use this without creating an account?', a: 'Yes. TooStamply requires no signup. Open the tool and start creating immediately.' },
+    { q: 'What makes a good professional email signature?', a: 'A good email signature includes your full name, job title, company, phone, and website. Add a LinkedIn link for credibility. Keep it under 600px wide and 150px tall.' },
+  ],
+  '/qr': [
+    { q: 'Do QR codes created here expire?', a: 'No. Static QR codes created with TooStamply never expire. The data is encoded directly in the pattern — there is no server and nothing to shut down.' },
+    { q: 'Can I add my logo to a QR code?', a: 'Yes. Upload any PNG or JPG logo and it will be centered in the QR code automatically. Error correction is set to H-level so the code remains scannable.' },
+    { q: 'What is the best QR code format — PNG or SVG?', a: 'SVG is best for print (posters, business cards) as it scales to any size without pixelation. PNG is best for digital use (email, websites, social media).' },
+    { q: 'How small can a QR code be printed?', a: 'QR codes should be at least 2cm × 2cm (0.8 inches) for reliable scanning. For business cards, 2.5cm × 2.5cm is recommended.' },
+    { q: 'Is this QR code generator really free with no watermark?', a: 'Yes. Every QR code you create with TooStamply is completely free and downloads without any watermark, even with custom logos, colors, and shapes.' },
+  ],
+  '/invoice-generator': [
+    { q: 'Is this invoice generator really free?', a: 'Yes. TooStamply\'s invoice generator is completely free with no limits. Create unlimited invoices, use any template, and download PDFs at no cost. No signup or credit card required.' },
+    { q: 'What currencies are supported?', a: 'TooStamply supports 50+ currencies including USD, EUR, GBP, CAD, AUD, JPY, CHF, INR, and more.' },
+    { q: 'What information should an invoice include?', a: 'A professional invoice must include: your business name and address, client name and address, invoice number, date, payment due date, itemized services or products, subtotal, tax, and total amount due.' },
+    { q: 'Can I use this for freelance invoicing?', a: 'Yes. The generator is ideal for freelancers and consultants. Add your logo, set custom payment terms, and create professionally formatted invoices in minutes.' },
+  ],
+  '/color-palette-generator': [
+    { q: 'How do I extract a color palette from an image?', a: 'Upload your image to TooStamply\'s color palette generator. The tool identifies dominant colors using quantization algorithms and generates a matching palette. Adjust how many colors to extract.' },
+    { q: 'How do I export a color palette to Tailwind CSS?', a: 'After generating your palette, click the "Tailwind" export button. TooStamply generates a complete tailwind.config.js color block you can paste directly into your project.' },
+    { q: 'What color formats are supported?', a: 'TooStamply supports HEX (#FF5733), RGB (rgb(255,87,51)), HSL (hsl(11,100%,60%)), and OKLCH color formats. Switch between formats with one click.' },
+  ],
+  '/gradient': [
+    { q: 'What is a CSS gradient?', a: 'A CSS gradient is a smooth transition between two or more colors created in CSS without images. Types include linear-gradient(), radial-gradient(), conic-gradient(), and OKLCH-based gradients.' },
+    { q: 'What is an OKLCH gradient and why use it?', a: 'OKLCH is a perceptually uniform color space. Unlike RGB gradients, OKLCH gradients stay vivid throughout the transition — no dull grey midpoint.' },
+    { q: 'What is a mesh gradient?', a: 'A mesh gradient uses multiple color control points across a 2D surface to create complex, soft color blends. Popular in modern SaaS landing pages and hero sections.' },
+    { q: 'Does this gradient generator support Tailwind CSS v4?', a: 'Yes. TooStamply exports Tailwind v4 @theme syntax using CSS custom properties and oklch() color values.' },
+  ],
+  '/wifi-qr-code-generator': [
+    { q: 'How does a WiFi QR code work?', a: 'A WiFi QR code encodes your network SSID, password, and security type. When scanned with a phone camera, the device automatically connects without typing the password.' },
+    { q: 'Does a WiFi QR code work on iPhone?', a: 'Yes. iPhone (iOS 11+) natively scans WiFi QR codes with the built-in Camera app. No third-party app needed.' },
+    { q: 'Is it safe to share my WiFi password via QR code?', a: 'A WiFi QR code is as secure as writing your password on paper. Only share printed QR codes with trusted guests. Never post your WiFi QR code publicly online.' },
+    { q: 'What security type should I select?', a: 'Select WPA/WPA2 for routers made after 2004, WPA3 for newer routers (2018+). Avoid WEP — it is insecure.' },
+  ],
+};
+
+function buildFaqSchema(route) {
+  const faqs = routeFaqs[route];
+  if (!faqs) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map(({ q, a }) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a },
+    })),
+  };
+}
+
 function buildJsonLd(meta, route) {
   const url = `${BASE}${route}`;
   const headline = meta.title.replace(/ \| TooStamply$/, '');
+
+  if (meta.type === 'WebSite') {
+    return {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: 'TooStamply',
+      url: BASE,
+      description: meta.description,
+      potentialAction: {
+        '@type': 'SearchAction',
+        target: { '@type': 'EntryPoint', urlTemplate: `${BASE}/blog?q={search_term_string}` },
+        'query-input': 'required name=search_term_string',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'TooStamply',
+        url: BASE,
+        logo: { '@type': 'ImageObject', url: `${BASE}/logo.png`, width: 512, height: 512 },
+        sameAs: [
+          'https://www.linkedin.com/company/toostamply',
+          'https://twitter.com/toostamply',
+          'https://github.com/toostamply',
+        ],
+      },
+    };
+  }
 
   if (meta.type === 'WebApplication') {
     return {
@@ -699,6 +796,386 @@ function buildJsonLd(meta, route) {
   };
 }
 
+// ── Static body HTML for key pages ──
+// This ensures Google and AI crawlers see real content without JS execution.
+const staticBodyContent = {
+  '/email-signature-generator': `
+<main style="max-width:900px;margin:0 auto;padding:48px 24px;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a">
+  <h1 style="font-size:2.25rem;font-weight:700;margin-bottom:16px">Free Email Signature Generator</h1>
+  <p style="font-size:1.1rem;color:#555;margin-bottom:32px">Create a professional HTML email signature in 60 seconds. Free, no signup, no watermark. Works with Gmail, Outlook, and Apple Mail.</p>
+  <a href="https://www.toostamply.com/signatures" style="display:inline-block;background:#7c3aed;color:#fff;padding:12px 32px;border-radius:9999px;text-decoration:none;font-weight:600;margin-bottom:48px">Create Your Free Email Signature →</a>
+  <section>
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">6 Professional Email Signature Templates</h2>
+    <ul style="list-style:disc;padding-left:24px;color:#555;line-height:1.8">
+      <li><strong>Horizon</strong> — Modern minimal with vertical accent bar</li>
+      <li><strong>Pillar</strong> — Classic professional with clean dividers</li>
+      <li><strong>Summit</strong> — Bold executive with color header block</li>
+      <li><strong>Studio</strong> — Creative split with accent sidebar</li>
+      <li><strong>Thread</strong> — Ultra minimal single-column</li>
+      <li><strong>Prism</strong> — Rounded card with structured layout</li>
+    </ul>
+  </section>
+  <section style="margin-top:48px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">How to Create an Email Signature</h2>
+    <ol style="padding-left:24px;color:#555;line-height:2">
+      <li>Enter your name, job title, company, and contact details</li>
+      <li>Choose one of 6 professional templates</li>
+      <li>Customize colors and fonts to match your brand</li>
+      <li>Add social media icons (LinkedIn, Twitter, GitHub, and more)</li>
+      <li>Click "Copy for Gmail" or "Copy for Outlook" and paste into your email client</li>
+    </ol>
+  </section>
+  <section style="margin-top:48px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">Why Use TooStamply Email Signature Generator?</h2>
+    <ul style="list-style:disc;padding-left:24px;color:#555;line-height:1.8">
+      <li><strong>Truly free, no signup required</strong> — No account, no credit card</li>
+      <li><strong>No watermarks ever</strong> — 100% yours, clean HTML</li>
+      <li><strong>Gmail &amp; Outlook optimized</strong> — Table-based inline-styled HTML renders correctly everywhere</li>
+      <li><strong>Works in your browser</strong> — Your data never leaves your device</li>
+      <li><strong>Instant live preview</strong> — See exactly how it looks as you type</li>
+    </ul>
+  </section>
+  <section style="margin-top:48px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:24px">Email Signature Generator FAQ</h2>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">What is an email signature generator?</h3><p style="color:#555">An email signature generator is an online tool that creates professional HTML email signatures without coding. You fill in your details, pick a template, and the tool generates copy-paste HTML for Gmail, Outlook, or Apple Mail.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">Does this work with Gmail?</h3><p style="color:#555">Yes. Click "Copy for Gmail" to copy a rich-text version that pastes directly into Gmail's signature editor with full formatting preserved.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">Does this work with Outlook?</h3><p style="color:#555">Yes. Click "Copy for Outlook" to get an Outlook-specific version with MSO conditional styles that ensure correct rendering across all Outlook versions.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">Is it really free with no watermark?</h3><p style="color:#555">Yes. TooStamply is free forever. Unlike other tools, we never add a watermark or branding to your signature.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">What is the ideal email signature size?</h3><p style="color:#555">A professional email signature should be no wider than 600px. Keep file size under 10KB. All TooStamply templates follow these best practices.</p></div>
+  </section>
+  <nav style="margin-top:48px">
+    <p style="font-weight:600;margin-bottom:12px">Related guides:</p>
+    <ul style="list-style:none;padding:0;display:flex;gap:16px;flex-wrap:wrap">
+      <li><a href="/how-to-add-to-gmail" style="color:#7c3aed;text-decoration:none">How to Add Signature to Gmail</a></li>
+      <li><a href="/how-to-add-to-outlook" style="color:#7c3aed;text-decoration:none">How to Add Signature to Outlook</a></li>
+      <li><a href="/how-to-add-to-apple-mail" style="color:#7c3aed;text-decoration:none">How to Add Signature to Apple Mail</a></li>
+      <li><a href="/professional-email-signature-examples" style="color:#7c3aed;text-decoration:none">Professional Email Signature Examples</a></li>
+      <li><a href="/free-email-signature" style="color:#7c3aed;text-decoration:none">Free Email Signature</a></li>
+    </ul>
+  </nav>
+</main>`,
+
+  '/free-email-signature': `
+<main style="max-width:900px;margin:0 auto;padding:48px 24px;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a">
+  <h1 style="font-size:2.25rem;font-weight:700;margin-bottom:16px">Free Email Signature — No Watermark, No Signup</h1>
+  <p style="font-size:1.1rem;color:#555;margin-bottom:32px">Create a free email signature with no limits, no watermark, and no signup. Professional HTML templates for Gmail, Outlook, and Apple Mail. Custom colors, fonts, and social media icons. 100% free forever.</p>
+  <a href="https://www.toostamply.com/signatures" style="display:inline-block;background:#7c3aed;color:#fff;padding:12px 32px;border-radius:9999px;text-decoration:none;font-weight:600;margin-bottom:48px">Create Your Free Email Signature →</a>
+  <section>
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">What Makes a Good Free Email Signature?</h2>
+    <p style="color:#555;line-height:1.7">A professional free email signature includes your full name, job title, company name, phone number, and website link. It uses your brand color and is optimized for all email clients. TooStamply provides all of this with zero cost and zero restrictions.</p>
+  </section>
+  <section style="margin-top:40px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">Free Email Signature Features</h2>
+    <ul style="list-style:disc;padding-left:24px;color:#555;line-height:1.8">
+      <li>6 free professional email signature templates</li>
+      <li>Custom brand color picker</li>
+      <li>11 font options (Inter, Roboto, Montserrat, Georgia, Playfair Display)</li>
+      <li>Social media icons: LinkedIn, Twitter/X, GitHub, Instagram, YouTube</li>
+      <li>Photo/avatar upload support</li>
+      <li>One-click copy for Gmail, Outlook, and Apple Mail</li>
+      <li>No signup, no account, no credit card</li>
+      <li>No watermark, no TooStamply branding in output</li>
+    </ul>
+  </section>
+  <section style="margin-top:40px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">Best Free Email Signature Tools Compared</h2>
+    <p style="color:#555;line-height:1.7">Most free email signature generators either add a watermark (like HubSpot), require creating an account (like Canva), or limit the number of signatures you can create. TooStamply has none of these restrictions — it is genuinely free with no limits.</p>
+  </section>
+  <nav style="margin-top:48px">
+    <ul style="list-style:none;padding:0;display:flex;gap:16px;flex-wrap:wrap">
+      <li><a href="/email-signature-generator" style="color:#7c3aed;text-decoration:none">Email Signature Generator</a></li>
+      <li><a href="/professional-email-signature-examples" style="color:#7c3aed;text-decoration:none">Professional Email Signature Examples</a></li>
+      <li><a href="/how-to-add-to-gmail" style="color:#7c3aed;text-decoration:none">Gmail Signature Guide</a></li>
+    </ul>
+  </nav>
+</main>`,
+
+  '/qr': `
+<main style="max-width:900px;margin:0 auto;padding:48px 24px;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a">
+  <h1 style="font-size:2.25rem;font-weight:700;margin-bottom:16px">Free QR Code Generator — Custom Logo, Colors &amp; Shapes</h1>
+  <p style="font-size:1.1rem;color:#555;margin-bottom:32px">Create custom QR codes for free. Add your logo, choose colors, pick shapes and frames. QR codes for URL, WiFi, vCard, WhatsApp, business cards, menus. Download PNG or SVG. No signup, no watermark, never expires.</p>
+  <a href="https://www.toostamply.com/qr" style="display:inline-block;background:#7c3aed;color:#fff;padding:12px 32px;border-radius:9999px;text-decoration:none;font-weight:600;margin-bottom:48px">Create Free QR Code →</a>
+  <section>
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">QR Code Types Supported</h2>
+    <ul style="list-style:disc;padding-left:24px;color:#555;line-height:1.8">
+      <li><strong>URL QR Code</strong> — Link to any website or landing page</li>
+      <li><strong>WiFi QR Code</strong> — Let guests connect to WiFi by scanning</li>
+      <li><strong>vCard QR Code</strong> — Share contact info, saves directly to phone contacts</li>
+      <li><strong>WhatsApp QR Code</strong> — Open a WhatsApp chat instantly</li>
+      <li><strong>Instagram QR Code</strong> — Link to your Instagram profile</li>
+      <li><strong>Email QR Code</strong> — Open a pre-filled email composition</li>
+      <li><strong>Phone QR Code</strong> — Dial a phone number directly</li>
+      <li><strong>SMS QR Code</strong> — Open a pre-filled SMS</li>
+      <li><strong>Spotify QR Code</strong> — Link to songs, albums, or playlists</li>
+      <li><strong>YouTube QR Code</strong> — Link to videos or channels</li>
+      <li><strong>PayPal QR Code</strong> — Accept payments via QR</li>
+      <li><strong>Text QR Code</strong> — Display any plain text message</li>
+    </ul>
+  </section>
+  <section style="margin-top:40px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">How to Create a Custom QR Code</h2>
+    <ol style="padding-left:24px;color:#555;line-height:2">
+      <li>Select your QR code type (URL, WiFi, vCard, etc.)</li>
+      <li>Enter your content (URL, network name, contact details)</li>
+      <li>Upload your logo to add to the center of the QR code</li>
+      <li>Choose foreground and background colors</li>
+      <li>Pick a dot shape (square, rounded, dots, extra-rounded)</li>
+      <li>Add a corner frame with optional label text</li>
+      <li>Download as PNG or SVG — free, no watermark</li>
+    </ol>
+  </section>
+  <section style="margin-top:40px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">QR Code Generator FAQ</h2>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">Do QR codes created here expire?</h3><p style="color:#555">No. Static QR codes created with TooStamply never expire. The QR code encodes the content directly and works as long as the destination URL is active.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">Can I add my logo to a QR code?</h3><p style="color:#555">Yes. Upload any PNG or JPG logo and it will be centered in the QR code automatically. The error correction level is set to high to ensure the code remains scannable.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">What is the best QR code format — PNG or SVG?</h3><p style="color:#555">SVG is best for print materials (posters, business cards) as it scales to any size without pixelation. PNG is best for digital use (email, websites, social media).</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">How small can a QR code be printed?</h3><p style="color:#555">QR codes should be at least 2cm x 2cm (0.8 inches) for reliable scanning. For business cards, 2.5cm x 2.5cm is recommended.</p></div>
+  </section>
+  <nav style="margin-top:48px">
+    <p style="font-weight:600;margin-bottom:12px">Related QR code tools:</p>
+    <ul style="list-style:none;padding:0;display:flex;gap:16px;flex-wrap:wrap">
+      <li><a href="/qr-scanner" style="color:#7c3aed;text-decoration:none">QR Code Scanner</a></li>
+      <li><a href="/wifi-qr-code-generator" style="color:#7c3aed;text-decoration:none">WiFi QR Code Generator</a></li>
+      <li><a href="/qr-code-business-card" style="color:#7c3aed;text-decoration:none">QR Code Business Card</a></li>
+      <li><a href="/bulk-qr-code-generator" style="color:#7c3aed;text-decoration:none">Bulk QR Code Generator</a></li>
+      <li><a href="/qr-code-reader" style="color:#7c3aed;text-decoration:none">QR Code Reader</a></li>
+    </ul>
+  </nav>
+</main>`,
+
+  '/invoice-generator': `
+<main style="max-width:900px;margin:0 auto;padding:48px 24px;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a">
+  <h1 style="font-size:2.25rem;font-weight:700;margin-bottom:16px">Free Invoice Generator — Create PDF Invoices Online</h1>
+  <p style="font-size:1.1rem;color:#555;margin-bottom:32px">Create professional PDF invoices online in under 60 seconds. 12 templates, 50+ currencies, tax calculator, logo upload. No signup, no watermark, unlimited invoices.</p>
+  <a href="https://www.toostamply.com/invoice" style="display:inline-block;background:#7c3aed;color:#fff;padding:12px 32px;border-radius:9999px;text-decoration:none;font-weight:600;margin-bottom:48px">Create Free Invoice →</a>
+  <section>
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">Invoice Generator Features</h2>
+    <ul style="list-style:disc;padding-left:24px;color:#555;line-height:1.8">
+      <li>12 professional invoice templates</li>
+      <li>50+ currencies with automatic formatting</li>
+      <li>Tax rate calculator (percentage and fixed)</li>
+      <li>Logo upload and positioning</li>
+      <li>Line items with quantity, unit price, and totals</li>
+      <li>Payment terms and due date</li>
+      <li>Notes and payment instructions field</li>
+      <li>Instant PDF download — no account required</li>
+    </ul>
+  </section>
+  <section style="margin-top:40px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">How to Create a Professional Invoice</h2>
+    <ol style="padding-left:24px;color:#555;line-height:2">
+      <li>Enter your business name and contact information</li>
+      <li>Add your client's name and billing address</li>
+      <li>Set the invoice number, date, and due date</li>
+      <li>Add line items with descriptions, quantities, and prices</li>
+      <li>Set tax rate if applicable</li>
+      <li>Choose a template and download as PDF</li>
+    </ol>
+  </section>
+  <section style="margin-top:40px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">Invoice Generator FAQ</h2>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">Is this invoice generator really free?</h3><p style="color:#555">Yes. TooStamply's invoice generator is completely free with no limits. You can create unlimited invoices, use any template, and download PDFs at no cost. No signup or credit card required.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">What currencies are supported?</h3><p style="color:#555">TooStamply supports 50+ currencies including USD, EUR, GBP, CAD, AUD, JPY, CHF, INR, and more. Currency symbols and formatting adjust automatically.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">Can I use this for my freelance business?</h3><p style="color:#555">Yes. The invoice generator is ideal for freelancers, consultants, and small businesses. Add your logo, set custom payment terms, and create legally-valid invoices in minutes.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">What information should an invoice include?</h3><p style="color:#555">A professional invoice must include: your business name and address, client name and address, invoice number, invoice date, payment due date, itemized list of services or products, subtotal, tax, and total amount due.</p></div>
+  </section>
+  <nav style="margin-top:48px">
+    <ul style="list-style:none;padding:0;display:flex;gap:16px;flex-wrap:wrap">
+      <li><a href="/free-invoice-template" style="color:#7c3aed;text-decoration:none">Free Invoice Template</a></li>
+      <li><a href="/invoice-template" style="color:#7c3aed;text-decoration:none">Invoice Template</a></li>
+      <li><a href="/how-to-make-an-invoice" style="color:#7c3aed;text-decoration:none">How to Make an Invoice</a></li>
+      <li><a href="/invoice/guide-freelancer" style="color:#7c3aed;text-decoration:none">Invoice Guide for Freelancers</a></li>
+    </ul>
+  </nav>
+</main>`,
+
+  '/color-palette-generator': `
+<main style="max-width:900px;margin:0 auto;padding:48px 24px;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a">
+  <h1 style="font-size:2.25rem;font-weight:700;margin-bottom:16px">Color Palette Generator — Extract &amp; Create Palettes Free</h1>
+  <p style="font-size:1.1rem;color:#555;margin-bottom:32px">Generate beautiful color palettes from any image. Export to Tailwind CSS, SCSS variables, CSS custom properties, Bootstrap, or copy HEX codes directly. Free, no signup.</p>
+  <a href="https://www.toostamply.com/palette" style="display:inline-block;background:#7c3aed;color:#fff;padding:12px 32px;border-radius:9999px;text-decoration:none;font-weight:600;margin-bottom:48px">Open Color Palette Generator →</a>
+  <section>
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">Color Palette Generator Features</h2>
+    <ul style="list-style:disc;padding-left:24px;color:#555;line-height:1.8">
+      <li>Extract color palettes from any uploaded image</li>
+      <li>Export to Tailwind CSS, SCSS, CSS variables, Bootstrap 5</li>
+      <li>Copy individual HEX, RGB, or HSL values</li>
+      <li>Adjust number of colors extracted (4, 8, 16, or more)</li>
+      <li>View colors in HEX, RGB, HSL, and OKLCH formats</li>
+      <li>One-click copy for any color format</li>
+    </ul>
+  </section>
+  <section style="margin-top:40px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">Popular Color Palettes</h2>
+    <ul style="list-style:none;padding:0;color:#555;line-height:1.8">
+      <li>→ <a href="/autumn-color-palette" style="color:#7c3aed;text-decoration:none">Autumn Color Palette</a> — Rust, golden yellow, pumpkin</li>
+      <li>→ <a href="/summer-color-palette" style="color:#7c3aed;text-decoration:none">Summer Color Palette</a> — Ocean blue, coral, turquoise</li>
+      <li>→ <a href="/spring-color-palette" style="color:#7c3aed;text-decoration:none">Spring Color Palette</a> — Cherry blossom, mint, sky blue</li>
+      <li>→ <a href="/winter-color-palette" style="color:#7c3aed;text-decoration:none">Winter Color Palette</a> — Icy blue, navy, snow white</li>
+      <li>→ <a href="/pink-color-palette" style="color:#7c3aed;text-decoration:none">Pink Color Palette</a> — Hot pink, blush, rose gold</li>
+      <li>→ <a href="/blue-color-palette" style="color:#7c3aed;text-decoration:none">Blue Color Palette</a> — Navy, sky blue, cobalt, teal</li>
+    </ul>
+  </section>
+  <section style="margin-top:40px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">Color Palette Generator FAQ</h2>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">How do I extract a color palette from an image?</h3><p style="color:#555">Upload your image to TooStamply's color palette generator. The tool uses quantization algorithms to identify the dominant colors and generates a matching palette automatically. You can adjust how many colors to extract.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">How do I export a color palette to Tailwind CSS?</h3><p style="color:#555">After generating your palette, click the "Tailwind" export button. TooStamply generates a complete Tailwind CSS config block with all color values that you can paste directly into your tailwind.config.js.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">What color formats are supported?</h3><p style="color:#555">TooStamply supports HEX (#FF5733), RGB (rgb(255,87,51)), HSL (hsl(11,100%,60%)), and OKLCH color formats. Switch between formats with one click.</p></div>
+  </section>
+</main>`,
+
+  '/gradient': `
+<main style="max-width:900px;margin:0 auto;padding:48px 24px;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a">
+  <h1 style="font-size:2.25rem;font-weight:700;margin-bottom:16px">CSS Gradient Generator — Linear, Radial, Conic &amp; Mesh</h1>
+  <p style="font-size:1.1rem;color:#555;margin-bottom:32px">Create beautiful CSS gradients for free. Generate linear, radial, conic, mesh, and animated gradients. Copy CSS code instantly. No signup required.</p>
+  <a href="https://www.toostamply.com/gradient" style="display:inline-block;background:#7c3aed;color:#fff;padding:12px 32px;border-radius:9999px;text-decoration:none;font-weight:600;margin-bottom:48px">Open CSS Gradient Generator →</a>
+  <section>
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">CSS Gradient Types</h2>
+    <ul style="list-style:disc;padding-left:24px;color:#555;line-height:1.8">
+      <li><strong>Linear Gradient</strong> — Smooth color transitions in any direction</li>
+      <li><strong>Radial Gradient</strong> — Circular or elliptical gradients from center</li>
+      <li><strong>Conic Gradient</strong> — Angular gradients around a center point</li>
+      <li><strong>Mesh Gradient</strong> — Multi-point gradients for depth and complexity</li>
+      <li><strong>Animated Gradient</strong> — CSS keyframe-animated color transitions</li>
+    </ul>
+  </section>
+  <section style="margin-top:40px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">CSS Gradient Generator FAQ</h2>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">What is a CSS gradient?</h3><p style="color:#555">A CSS gradient is a smooth transition between two or more colors created entirely in CSS without images. Types include linear-gradient(), radial-gradient(), conic-gradient(), and the newer OKLCH-based gradients.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">What is an OKLCH gradient?</h3><p style="color:#555">OKLCH is a perceptually uniform color space that produces more natural-looking gradients without the "gray muddy middle" problem common in RGB gradients. Use it for vibrant, smooth color transitions.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">What is a mesh gradient?</h3><p style="color:#555">A mesh gradient uses multiple color points across a surface to create complex, organic-looking color blends. Popular in modern UI design for hero backgrounds and cards.</p></div>
+  </section>
+  <nav style="margin-top:48px">
+    <ul style="list-style:none;padding:0;display:flex;gap:16px;flex-wrap:wrap">
+      <li><a href="/gradient/guide-oklch" style="color:#7c3aed;text-decoration:none">OKLCH Gradient Guide</a></li>
+      <li><a href="/gradient/guide-mesh" style="color:#7c3aed;text-decoration:none">Mesh Gradient Guide</a></li>
+      <li><a href="/gradient/guide-animated" style="color:#7c3aed;text-decoration:none">Animated Gradient Guide</a></li>
+      <li><a href="/gradient/buttons" style="color:#7c3aed;text-decoration:none">Gradient Buttons</a></li>
+    </ul>
+  </nav>
+</main>`,
+
+  '/professional-email-signature-examples': `
+<main style="max-width:900px;margin:0 auto;padding:48px 24px;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a">
+  <h1 style="font-size:2.25rem;font-weight:700;margin-bottom:16px">30+ Professional Email Signature Examples — Copy &amp; Paste (2026)</h1>
+  <p style="font-size:1.1rem;color:#555;margin-bottom:32px">Copy-ready professional email signature examples for business, students, teachers, and freelancers. HTML templates for Gmail and Outlook. See real examples with formatting tips.</p>
+  <section>
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">Professional Email Signature Examples by Role</h2>
+    <ul style="list-style:disc;padding-left:24px;color:#555;line-height:1.8">
+      <li><strong>Business professional</strong> — Name, title, company, phone, LinkedIn</li>
+      <li><strong>Freelancer</strong> — Name, services offered, portfolio link, Calendly booking link</li>
+      <li><strong>Student</strong> — Name, university, graduation year, LinkedIn, GitHub</li>
+      <li><strong>Teacher</strong> — Name, subject, school, office hours, Google Classroom link</li>
+      <li><strong>Executive/CEO</strong> — Minimal name and title with company logo</li>
+      <li><strong>Real estate agent</strong> — Photo, license number, phone, property listing link</li>
+      <li><strong>Doctor/Healthcare</strong> — Credentials, hospital, HIPAA compliance notice</li>
+      <li><strong>Attorney</strong> — Name, bar number, confidentiality disclaimer</li>
+    </ul>
+  </section>
+  <section style="margin-top:40px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">What Should a Professional Email Signature Include?</h2>
+    <p style="color:#555;line-height:1.7;margin-bottom:16px">A professional email signature should include your full name, job title, company name, phone number, and website. For most professionals, adding a LinkedIn profile link increases credibility and connection rates. Keep the signature under 600px wide and avoid excessive images.</p>
+    <p style="color:#555;line-height:1.7"><strong>Required:</strong> Full name, Job title, Company name</p>
+    <p style="color:#555;line-height:1.7"><strong>Recommended:</strong> Phone, Website, LinkedIn</p>
+    <p style="color:#555;line-height:1.7"><strong>Optional:</strong> Photo, social icons, calendar booking link, promotional banner</p>
+  </section>
+  <section style="margin-top:40px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">Email Signature Examples FAQ</h2>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">What is a professional email signature?</h3><p style="color:#555">A professional email signature is a standardized block of text and HTML at the bottom of every email that identifies the sender, provides contact information, and reinforces brand credibility.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">Should I include my photo in my email signature?</h3><p style="color:#555">Yes, for client-facing roles, a professional headshot in your email signature increases trust and recognition by up to 30%. Keep the photo small (50-80px height) and use a recent, professional image.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">How long should an email signature be?</h3><p style="color:#555">An email signature should be concise — ideally 3-4 lines of text. Keep it under 150px tall to avoid overwhelming the email. Include only the most important contact information.</p></div>
+  </section>
+  <div style="margin-top:40px;padding:24px;background:#f9fafb;border-radius:12px;text-align:center">
+    <h2 style="font-weight:700;margin-bottom:12px">Create Your Professional Email Signature</h2>
+    <p style="color:#555;margin-bottom:20px">Use one of TooStamply's 6 templates to create your own professional signature in 60 seconds.</p>
+    <a href="https://www.toostamply.com/signatures" style="display:inline-block;background:#7c3aed;color:#fff;padding:12px 32px;border-radius:9999px;text-decoration:none;font-weight:600">Open Free Email Signature Generator →</a>
+  </div>
+</main>`,
+
+  '/': `
+<main style="max-width:1100px;margin:0 auto;padding:48px 24px;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a">
+  <h1 style="font-size:2.5rem;font-weight:700;margin-bottom:16px;text-align:center">Free Online Tools — QR Code Generator, Email Signature Maker &amp; More</h1>
+  <p style="font-size:1.1rem;color:#555;text-align:center;max-width:700px;margin:0 auto 48px">TooStamply offers free browser-based tools for developers, designers, and freelancers. No signup, no watermarks, no limits.</p>
+  <section>
+    <h2 style="font-size:1.75rem;font-weight:700;margin-bottom:24px">Free Tools</h2>
+    <ul style="list-style:none;padding:0;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+      <li style="border:1px solid #e5e7eb;border-radius:12px;padding:24px">
+        <h3 style="font-weight:700;margin-bottom:8px"><a href="/qr" style="color:#7c3aed;text-decoration:none">Free QR Code Generator</a></h3>
+        <p style="color:#555;font-size:0.95rem">Create custom QR codes with your logo, custom colors, and shapes. Download as PNG or SVG. URL, WiFi, vCard, WhatsApp, and 8 more types. Free, no signup, never expires.</p>
+      </li>
+      <li style="border:1px solid #e5e7eb;border-radius:12px;padding:24px">
+        <h3 style="font-weight:700;margin-bottom:8px"><a href="/email-signature-generator" style="color:#7c3aed;text-decoration:none">Free Email Signature Generator</a></h3>
+        <p style="color:#555;font-size:0.95rem">Create professional HTML email signatures in 60 seconds. 6 templates, custom colors, social links. Works with Gmail, Outlook, and Apple Mail. Free, no watermark.</p>
+      </li>
+      <li style="border:1px solid #e5e7eb;border-radius:12px;padding:24px">
+        <h3 style="font-weight:700;margin-bottom:8px"><a href="/color-palette-generator" style="color:#7c3aed;text-decoration:none">Color Palette Generator</a></h3>
+        <p style="color:#555;font-size:0.95rem">Extract color palettes from any image. Export to Tailwind CSS, SCSS, CSS variables. Copy HEX, RGB, or HSL codes instantly.</p>
+      </li>
+      <li style="border:1px solid #e5e7eb;border-radius:12px;padding:24px">
+        <h3 style="font-weight:700;margin-bottom:8px"><a href="/invoice-generator" style="color:#7c3aed;text-decoration:none">Free Invoice Generator</a></h3>
+        <p style="color:#555;font-size:0.95rem">Create professional PDF invoices in minutes. 12 templates, 50+ currencies, tax calculator, logo upload. No signup, no watermark, unlimited invoices.</p>
+      </li>
+      <li style="border:1px solid #e5e7eb;border-radius:12px;padding:24px">
+        <h3 style="font-weight:700;margin-bottom:8px"><a href="/gradient" style="color:#7c3aed;text-decoration:none">CSS Gradient Generator</a></h3>
+        <p style="color:#555;font-size:0.95rem">Generate linear, radial, conic, mesh, and animated CSS gradients. Copy CSS code with one click. OKLCH color support included.</p>
+      </li>
+    </ul>
+  </section>
+  <section style="margin-top:56px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">Why Use TooStamply?</h2>
+    <ul style="list-style:disc;padding-left:24px;color:#555;line-height:1.8">
+      <li><strong>100% Free</strong> — No freemium tiers, no usage limits, no credit card</li>
+      <li><strong>No Signup</strong> — Open any tool and start immediately</li>
+      <li><strong>No Watermarks</strong> — All downloads are clean and ready to use</li>
+      <li><strong>Browser-Based</strong> — Nothing is uploaded to our servers; your data stays private</li>
+      <li><strong>Works Everywhere</strong> — Any device, any browser, no installation required</li>
+    </ul>
+  </section>
+  <section style="margin-top:56px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">Popular Guides &amp; Resources</h2>
+    <ul style="list-style:none;padding:0;display:flex;gap:12px;flex-wrap:wrap">
+      <li><a href="/professional-email-signature-examples" style="color:#7c3aed;text-decoration:none">Professional Email Signature Examples</a></li>
+      <li><a href="/how-to-add-to-gmail" style="color:#7c3aed;text-decoration:none">How to Add Signature to Gmail</a></li>
+      <li><a href="/wifi-qr-code-generator" style="color:#7c3aed;text-decoration:none">WiFi QR Code Generator</a></li>
+      <li><a href="/qr-code-business-card" style="color:#7c3aed;text-decoration:none">QR Code for Business Card</a></li>
+      <li><a href="/free-invoice-template" style="color:#7c3aed;text-decoration:none">Free Invoice Template</a></li>
+      <li><a href="/autumn-color-palette" style="color:#7c3aed;text-decoration:none">Autumn Color Palette</a></li>
+      <li><a href="/pink-color-palette" style="color:#7c3aed;text-decoration:none">Pink Color Palette</a></li>
+      <li><a href="/blue-color-palette" style="color:#7c3aed;text-decoration:none">Blue Color Palette</a></li>
+      <li><a href="/gradient/guide-oklch" style="color:#7c3aed;text-decoration:none">OKLCH Gradient Guide</a></li>
+      <li><a href="/invoice/guide-freelancer" style="color:#7c3aed;text-decoration:none">Invoice Guide for Freelancers</a></li>
+    </ul>
+  </section>
+</main>`,
+
+  '/wifi-qr-code-generator': `
+<main style="max-width:900px;margin:0 auto;padding:48px 24px;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a">
+  <h1 style="font-size:2.25rem;font-weight:700;margin-bottom:16px">Free WiFi QR Code Generator — Share Your Network Instantly</h1>
+  <p style="font-size:1.1rem;color:#555;margin-bottom:32px">Create a WiFi QR code that lets guests connect to your network by scanning — no password typing required. Free, custom colors, logo support. Works on iPhone and Android.</p>
+  <a href="https://www.toostamply.com/wifi-qr-code-generator" style="display:inline-block;background:#7c3aed;color:#fff;padding:12px 32px;border-radius:9999px;text-decoration:none;font-weight:600;margin-bottom:48px">Create WiFi QR Code →</a>
+  <section>
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">How Does a WiFi QR Code Work?</h2>
+    <p style="color:#555;line-height:1.7">A WiFi QR code encodes your network's SSID (name), password, and security type (WPA2, WPA3, WEP, or open). When a visitor scans it with their phone camera, their device automatically connects to the network without typing any password.</p>
+  </section>
+  <section style="margin-top:40px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">How to Create a WiFi QR Code</h2>
+    <ol style="padding-left:24px;color:#555;line-height:2">
+      <li>Enter your WiFi network name (SSID)</li>
+      <li>Enter your WiFi password</li>
+      <li>Select security type (WPA/WPA2 for most modern routers)</li>
+      <li>Optionally add your logo and customize colors</li>
+      <li>Download as PNG or SVG</li>
+    </ol>
+  </section>
+  <section style="margin-top:40px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">WiFi QR Code FAQ</h2>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">Is it safe to share my WiFi password via QR code?</h3><p style="color:#555">A WiFi QR code stores your password encoded in the QR data. It is as secure as writing your password on a piece of paper. Only share printed QR codes with trusted guests. Never post your WiFi QR code publicly online.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">Does a WiFi QR code work on iPhone?</h3><p style="color:#555">Yes. iPhone (iOS 11 and later) natively scans WiFi QR codes using the built-in Camera app. No third-party app is needed.</p></div>
+    <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">What security type should I select?</h3><p style="color:#555">Select WPA/WPA2 for most home and business routers made after 2004. Select WPA3 for newer routers (2018+). Only use WEP for very old routers — it is insecure and should be avoided if possible.</p></div>
+  </section>
+</main>`,
+};
+
 // ── Generate ──
 function injectMeta(html, meta, route) {
   let out = html;
@@ -734,11 +1211,25 @@ function injectMeta(html, meta, route) {
 
     // Inject JSON-LD before </head>
     const jsonLd = buildJsonLd(meta, route);
+    let jsonLdBlock = `    <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>\n`;
+
+    // Inject FAQPage schema for tool pages that have FAQ content
+    const faqSchema = buildFaqSchema(route);
+    if (faqSchema) {
+      jsonLdBlock += `    <script type="application/ld+json">${JSON.stringify(faqSchema)}</script>\n`;
+    }
+
+    out = out.replace('</head>', `${jsonLdBlock}  </head>`);
+  }
+  // Inject static body content for AI crawlers and Googlebot first-pass
+  const bodyHtml = staticBodyContent[route];
+  if (bodyHtml) {
     out = out.replace(
-      '</head>',
-      `    <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>\n  </head>`
+      '<div id="root"></div>',
+      `<div id="root">${bodyHtml}</div>`
     );
   }
+
   // Always set correct canonical
   out = out.replace(
     /<link rel="canonical" href="[^"]*"/,
@@ -807,8 +1298,26 @@ const notFoundHtml = injectMeta(indexHtml, {
 }, '/404');
 fs.writeFileSync(path.join(distDir, '404.html'), notFoundHtml);
 
-// Also update the root index.html with the font preload (for / route served by Vercel)
-fs.writeFileSync(path.join(distDir, 'index.html'), indexHtml);
+// Also generate homepage (/) with proper JSON-LD and body content
+const homepageMeta = {
+  title: 'TooStamply — Free QR Code Generator, Email Signature Maker & More',
+  description: 'Free online tools: QR code generator with logo, email signature maker, color palette extractor, invoice generator, and CSS gradient editor. No signup, no watermarks, 100% browser-based.',
+  ogTitle: 'TooStamply — Free Online Tools for Developers & Designers',
+  ogDescription: 'Free QR code generator, email signature maker, color palette extractor, invoice generator, and CSS gradient tool — no signup, no watermarks, 100% browser-based.',
+  type: 'WebSite',
+};
+// Pass '/' so staticBodyContent['/'] is found; canonical is handled as special case below
+const homepageHtml = injectMeta(indexHtml, homepageMeta, '/')
+  // Homepage canonical should be without trailing slash
+  .replace(
+    `<link rel="canonical" href="${BASE}/"`,
+    `<link rel="canonical" href="${BASE}"`
+  )
+  .replace(
+    `<meta property="og:url" content="${BASE}/"`,
+    `<meta property="og:url" content="${BASE}"`
+  );
+fs.writeFileSync(path.join(distDir, 'index.html'), homepageHtml);
 
 // ── Auto-generate sitemap.xml from allRoutes ──
 const TODAY = new Date().toISOString().split('T')[0];

@@ -1,6 +1,6 @@
 {
   "$schema": "https://modelcontextprotocol.io/schemas/server-card.json",
-  "protocolVersion": "2025-06-18",
+  "protocolVersion": "2025-03-26",
   "serverInfo": {
     "name": "toostamply",
     "title": "TooStamply Tools",
@@ -11,7 +11,7 @@
     "documentation": "https://www.toostamply.com/llms-full.txt",
     "contact": {
       "name": "TooStamply",
-      "email": "mnknsro413@gmail.com",
+      "email": "contact@toostamply.com",
       "url": "https://www.toostamply.com"
     }
   },
@@ -47,7 +47,7 @@
     {
       "name": "extract_color_palette",
       "description": "Extract a color palette from an image and export to Tailwind CSS, SCSS, CSS variables, Bootstrap and more.",
-      "url": "https://www.toostamply.com/colors"
+      "url": "https://www.toostamply.com/palette"
     },
     {
       "name": "generate_invoice",
@@ -57,7 +57,7 @@
     {
       "name": "generate_css_gradient",
       "description": "Generate linear, radial, conic, mesh and animated CSS gradients with code export.",
-      "url": "https://www.toostamply.com/gradients"
+      "url": "https://www.toostamply.com/gradient"
     },
     {
       "name": "scan_qr_code",
@@ -70,6 +70,6 @@
   },
   "license": {
     "name": "Proprietary",
-    "url": "https://www.toostamply.com"
+    "url": "https://www.toostamply.com/privacy"
   }
 }

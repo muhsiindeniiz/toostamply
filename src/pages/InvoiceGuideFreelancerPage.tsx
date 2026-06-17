@@ -39,6 +39,37 @@ export default function InvoiceGuideFreelancerPage() {
             { '@type': 'HowToStep', position: 7, name: 'Download PDF', text: 'Download a clean PDF invoice with no watermarks. Send it to your client immediately.' },
           ],
         })}</script>
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: 'What should a freelance invoice include?',
+              acceptedAnswer: { '@type': 'Answer', text: 'A professional freelance invoice must include: your name or business name and contact details, your client\'s name and billing address, a unique invoice number, invoice date and payment due date, an itemized list of services with quantities and rates, subtotal, any taxes or discounts, the total amount due, and payment instructions (bank details, PayPal, etc.).' },
+            },
+            {
+              '@type': 'Question',
+              name: 'What payment terms should freelancers use?',
+              acceptedAnswer: { '@type': 'Answer', text: 'The most common payment terms for freelancers are Net 14 (payment due within 14 days) and Net 30 (payment due within 30 days). For new clients or large projects, consider requesting a 25–50% upfront deposit before starting work. Always include a late payment fee clause — typically 1.5% per month — to discourage delays.' },
+            },
+            {
+              '@type': 'Question',
+              name: 'How do I follow up on an unpaid freelance invoice?',
+              acceptedAnswer: { '@type': 'Answer', text: 'Send a polite payment reminder on the due date if payment has not arrived. Wait 3–5 business days, then send a firmer follow-up referencing the invoice number and amount. If still unpaid after 14 days, call or email directly. After 30 days overdue, send a formal notice of intent to charge late fees. Always remain professional — most late payments are due to oversight, not bad faith.' },
+            },
+            {
+              '@type': 'Question',
+              name: 'How should freelancers number their invoices?',
+              acceptedAnswer: { '@type': 'Answer', text: 'Use a consistent, sequential numbering system such as INV-001, INV-002, or INV-2026-001. Never reuse invoice numbers. You can include the year (2026-001) or client code (ACME-001) for easier tracking. Sequential numbering also creates a professional paper trail that is useful for tax purposes.' },
+            },
+            {
+              '@type': 'Question',
+              name: 'Can I create a free freelance invoice without signing up?',
+              acceptedAnswer: { '@type': 'Answer', text: 'Yes. TooStamply\'s free invoice generator requires no signup, no account, and no subscription. You can create unlimited professional PDF invoices with your logo, custom colors, and 12 templates — completely free, with no watermarks.' },
+            },
+          ],
+        })}</script>
       </Helmet>
 
       <article className="max-w-3xl mx-auto px-4 py-12 sm:py-16">

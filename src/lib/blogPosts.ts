@@ -4,6 +4,7 @@ export interface BlogPost {
   description: string;
   category: 'qr' | 'signature' | 'palette' | 'invoice' | 'gradient';
   date: string;
+  updatedAt?: string;
   readTime: string;
   keywords: string[];
   content: string;

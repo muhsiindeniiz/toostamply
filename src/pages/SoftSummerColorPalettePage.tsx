@@ -78,10 +78,12 @@ export default function SoftSummerColorPalettePage() {
       '@type': 'Article',
       headline: 'Soft Summer Color Palette',
       description,
+      image: 'https://www.toostamply.com/toostamply-og.png',
+      datePublished: '2026-04-05',
+      dateModified: '2026-04-05',
       author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
       publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
       mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
-      dateModified: '2026-04-05',
     },
     {
       '@context': 'https://schema.org',

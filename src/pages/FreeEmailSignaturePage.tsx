@@ -13,6 +13,43 @@ const jsonLd = {
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
 };
 
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Are the free email signature templates really free?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Yes. All 6 templates are completely free. There is no premium tier, no upgrade required, and no hidden cost. You get the same full-featured experience regardless of which template you use.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'Do I need to create an account for a free email signature?',
+      acceptedAnswer: { '@type': 'Answer', text: 'No. TooStamply requires no account, no email address, and no signup of any kind. Open the tool and start building your signature immediately.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'Will there be a watermark on my free email signature?',
+      acceptedAnswer: { '@type': 'Answer', text: 'No. TooStamply never adds any watermark, logo, or branding to your email signatures. The HTML you copy contains only your information.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can I create multiple free email signatures?',
+      acceptedAnswer: { '@type': 'Answer', text: "Yes. There are no limits. You can create different signatures for different email accounts, roles, or campaigns. Each signature is saved in your browser's local storage independently." },
+    },
+    {
+      '@type': 'Question',
+      name: 'What is the best free email signature template?',
+      acceptedAnswer: { '@type': 'Answer', text: 'It depends on your industry and personal style. For corporate and business use, Pillar and Summit work well. For creative professionals, Studio and Prism stand out. For a clean, minimal look, Horizon and Thread are excellent choices.' },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can I use a free email signature on my iPhone or Android?',
+      acceptedAnswer: { '@type': 'Answer', text: 'You can create your signature on any device including mobile. However, HTML signatures on mobile apps (Gmail app, Outlook app) work differently — you typically need to set them up on desktop first and they sync to mobile automatically.' },
+    },
+  ],
+};
+
 export default function FreeEmailSignaturePage() {
   return (
     <>
@@ -25,6 +62,7 @@ export default function FreeEmailSignaturePage() {
         <meta property="og:description" content={seoData.freeEmailSignature.ogDescription} />
         <meta property="og:url" content={seoData.freeEmailSignature.canonical} />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
+        <script type="application/ld+json">{JSON.stringify(faqJsonLd)}</script>
       </Helmet>
 
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-12">

@@ -13,6 +13,27 @@ const jsonLdApp = {
   applicationCategory: 'DesignApplication',
   operatingSystem: 'Any',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  featureList: [
+    '6 color scheme types explained with examples',
+    '8 ready-made color palettes with HEX codes',
+    'How to choose a color scheme guide',
+    'Dedicated monochromatic and analogous scheme sections',
+    'No signup required',
+  ],
+  provider: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+};
+
+const jsonLdArticle = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Color Schemes — Complete Guide to Color Combinations',
+  description: 'Complete guide to color schemes — complementary, analogous, monochromatic, triadic, split-complementary and tetradic. Browse 8 ready-made color combinations with HEX codes. Learn how to choose the right color scheme for any project.',
+  image: 'https://www.toostamply.com/toostamply-og.png',
+  datePublished: '2025-01-01',
+  dateModified: '2026-04-05',
+  author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+  publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/color-schemes' },
 };
 
 const jsonLdFaq = {
@@ -148,6 +169,7 @@ export default function ColorSchemesPage() {
         <meta property="og:url" content="https://www.toostamply.com/color-schemes" />
         <meta property="og:type" content="website" />
         <script type="application/ld+json">{JSON.stringify(jsonLdApp)}</script>
+        <script type="application/ld+json">{JSON.stringify(jsonLdArticle)}</script>
         <script type="application/ld+json">{JSON.stringify(jsonLdFaq)}</script>
       </Helmet>
 

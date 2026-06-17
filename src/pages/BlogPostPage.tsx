@@ -31,7 +31,7 @@ export default function BlogPostPage() {
     headline: post.title,
     description: post.description,
     datePublished: `${post.date}T00:00:00+00:00`,
-    dateModified: `${post.date}T00:00:00+00:00`,
+    dateModified: `${post.updatedAt ?? post.date}T00:00:00+00:00`,
     image: {
       '@type': 'ImageObject',
       url: `${BASE}/toostamply-og.png`,

@@ -4,31 +4,55 @@
 
 ## Core Tools
 
-- [Email Signature Generator](https://www.toostamply.com/signatures): Create professional HTML email signatures for Gmail, Outlook, and Apple Mail. 6 templates, custom colors, social media icons, live preview, one-click copy. Free forever.
-- [QR Code Generator](https://www.toostamply.com/qr): Generate custom QR codes with logo, brand colors, 10 shape presets, 12 frame styles. Supports URL, WiFi, vCard, WhatsApp, email, SMS, and more. PNG & SVG export.
-- [Color Palette Generator](https://www.toostamply.com/palette): Extract beautiful color palettes from any image. Export to Tailwind CSS, SCSS, CSS Variables, Bootstrap, Flutter, React Native, Swift. Built-in WCAG contrast checker.
-- [Invoice Generator](https://www.toostamply.com/invoice): Create professional PDF invoices with 12 templates, 50+ currencies, VAT & tax support, logo upload. Instant PDF download, no signup.
+- [Email Signature Generator](https://www.toostamply.com/signatures): Create professional HTML email signatures for Gmail, Outlook, and Apple Mail. 6 templates (Pillar, Summit, Studio, Prism, Horizon, Thread), custom colors, social media icons, live preview, one-click copy. Free forever, no watermark.
+- [QR Code Generator](https://www.toostamply.com/qr): Generate custom QR codes with logo, brand colors, 10 shape presets, 12 frame styles. Supports 12 QR types: URL, WiFi, vCard, WhatsApp, Email, SMS, Phone, Text, Event, Location, Crypto, MeCard. PNG export up to 2048px, SVG export for print. No watermark.
+- [Color Palette Generator](https://www.toostamply.com/palette): Extract beautiful color palettes from any image. Export to Tailwind CSS (v3 + v4), SCSS, CSS Variables, Bootstrap, Flutter, React Native, Swift. Built-in WCAG contrast checker. HEX, RGB, HSL values.
+- [Invoice Generator](https://www.toostamply.com/invoice): Create professional PDF invoices with 12 templates, 50+ currencies, VAT & tax support, logo upload. Instant PDF download, no signup, no watermark, unlimited invoices.
 - [CSS Gradient Generator](https://www.toostamply.com/gradient): Visual editor for linear, radial, conic, mesh, and animated gradients. 150+ curated presets. Export CSS, Tailwind v3/v4, SCSS.
+- [QR Code Scanner](https://www.toostamply.com/qr-scanner): Free online QR code scanner. Scan from camera or upload an image. Decodes URLs, WiFi passwords, vCards, and more. No app, no signup.
 
 ## Guides
 
-- [How to Add Signature to Gmail](https://www.toostamply.com/how-to-add-to-gmail): Step-by-step Gmail signature setup guide
-- [How to Add Signature to Outlook](https://www.toostamply.com/how-to-add-to-outlook): Outlook signature setup for desktop, web, and mobile
-- [How to Add Signature to Apple Mail](https://www.toostamply.com/how-to-add-to-apple-mail): Apple Mail HTML signature guide for macOS
-- [Professional Email Signature Examples](https://www.toostamply.com/professional-email-signature-examples): 30+ professional signature examples and templates
-- [WiFi QR Code Generator](https://www.toostamply.com/wifi-qr-code-generator): Create WiFi QR codes for homes, offices, and events
-- [QR Code for Business Cards](https://www.toostamply.com/qr-code-business-card): Add QR codes to business cards with vCard data
-- [Bulk QR Code Generator](https://www.toostamply.com/bulk-qr-code-generator): Generate multiple QR codes at once from CSV/text
-- [Free Invoice Templates](https://www.toostamply.com/free-invoice-template): Professional invoice templates for freelancers and small businesses
-- [Color Palette from Image](https://www.toostamply.com/color-palette-from-image): Extract dominant colors from any photo
+- [How to Add Signature to Gmail](https://www.toostamply.com/how-to-add-to-gmail): Step-by-step Gmail signature setup guide — copy HTML, paste in Gmail Settings, save
+- [How to Add Signature to Outlook](https://www.toostamply.com/how-to-add-to-outlook): Outlook signature setup for desktop, web (Outlook.com), and Outlook mobile
+- [How to Add Signature to Apple Mail](https://www.toostamply.com/how-to-add-to-apple-mail): Apple Mail HTML signature guide for macOS including file path method
+- [Professional Email Signature Examples](https://www.toostamply.com/professional-email-signature-examples): 30+ professional signature examples for business, students, freelancers, executives
+- [WiFi QR Code Generator](https://www.toostamply.com/wifi-qr-code-generator): Create WiFi QR codes for homes, offices, and events — supports WPA2, WPA3, no-password networks
+- [QR Code for Business Cards](https://www.toostamply.com/qr-code-business-card): Add vCard QR codes to business cards — encodes name, phone, email, website, address
+- [Bulk QR Code Generator](https://www.toostamply.com/bulk-qr-code-generator): Generate multiple QR codes at once from CSV or text list, download as ZIP
+- [Free Invoice Templates](https://www.toostamply.com/free-invoice-template): 12 professional invoice templates for freelancers and small businesses — PDF download
+- [Color Palette from Image](https://www.toostamply.com/color-palette-from-image): Extract dominant colors from any photo, logo, or artwork — HEX, RGB, HSL export
+- [Tailwind Color Palette Generator](https://www.toostamply.com/tailwind-color-palette-generator): Generate custom Tailwind CSS color palettes with full 50–900 shade scales from images
+- [How to Make an Invoice](https://www.toostamply.com/how-to-make-an-invoice): Step-by-step guide: what to include, invoice numbering, payment terms, follow-up
+- [Color Wheel](https://www.toostamply.com/color-wheel): Interactive color wheel with complementary, analogous, triadic, and monochromatic schemes
+- [Color Schemes Guide](https://www.toostamply.com/color-schemes): All color scheme types explained with 8 ready-made palettes and HEX codes
+
+## Color Palette Reference Pages
+
+- [Soft Autumn Color Palette](https://www.toostamply.com/soft-autumn-color-palette): Warm muted earth tones — terracotta, sage green, dusty rose, warm beige with HEX codes
+- [Deep Autumn Color Palette](https://www.toostamply.com/deep-autumn-color-palette): Rich earthy tones — burnt sienna, olive green, chocolate brown with HEX codes
+- [Warm Autumn Color Palette](https://www.toostamply.com/warm-autumn-color-palette): Richest golden autumn — terracotta, burnt orange, copper, amber with HEX codes
+- [Soft Summer Color Palette](https://www.toostamply.com/soft-summer-color-palette): Cool muted tones — soft lavender, dusty blue, blush pink, sage with HEX codes
+- [Deep Winter Color Palette](https://www.toostamply.com/deep-winter-color-palette): Bold cool tones — true red, deep navy, emerald, royal purple with HEX codes
+- [Winter Color Palette](https://www.toostamply.com/winter-color-palette): High-contrast cool tones — icy blue, snow white, deep navy, crimson with HEX codes
+- [Pastel Color Palette](https://www.toostamply.com/pastel-color-palette): Soft pastel colors — pink, blue, green, yellow, lavender, mint with HEX codes
+- [Blue Color Palette](https://www.toostamply.com/blue-color-palette): All shades of blue — navy, sky blue, cobalt, teal, baby blue with HEX codes
+- [Green Color Palette](https://www.toostamply.com/green-color-palette): All shades of green — sage, forest, emerald, olive, mint with HEX codes
+- [Pink Color Palette](https://www.toostamply.com/pink-color-palette): All shades of pink — hot pink, blush, baby pink, dusty rose, magenta with HEX codes
+- [Spring Color Palette](https://www.toostamply.com/spring-color-palette): Fresh spring tones — cherry blossom pink, mint, sky blue, daffodil yellow with HEX codes
+- [Summer Color Palette](https://www.toostamply.com/summer-color-palette): Vibrant summer tones — ocean blue, coral, turquoise, sunshine yellow with HEX codes
+- [Autumn Color Palette](https://www.toostamply.com/autumn-color-palette): Warm fall tones — rust orange, golden yellow, forest green, burgundy with HEX codes
 
 ## Blog
 
-- [Blog](https://www.toostamply.com/blog): 50+ guides and tutorials on QR codes, email signatures, color palettes, invoices, and CSS gradients
+- [Blog](https://www.toostamply.com/blog): 100+ guides and tutorials on QR codes, email signatures, color palettes, invoices, and CSS gradients
 
 ## Key Facts
 
 - All tools are 100% free with no premium tier
-- No signup or account required
+- No signup or account required for any tool
 - All processing happens in the browser — no data uploaded to servers
-- Privacy-first: no tracking, no data collection
+- Privacy-first: no tracking, no personal data collection
+- Works on desktop and mobile browsers (Chrome, Firefox, Safari, Edge)
+- No file size limits, no usage limits, no watermarks on any export
+- Languages supported: English (US, GB, AU)

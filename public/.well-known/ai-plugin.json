@@ -3,15 +3,14 @@
   "name_for_human": "TooStamply",
   "name_for_model": "toostamply",
   "description_for_human": "Free online tools: QR code generator, email signature generator, color palette generator, invoice generator, CSS gradient generator. No signup required.",
-  "description_for_model": "TooStamply provides 5 free browser-based tools for developers and designers: (1) Email Signature Generator with 6 templates for Gmail, Outlook, Apple Mail; (2) QR Code Generator with logo upload, 12 types, custom shapes and frames; (3) Color Palette Generator from image with export to Tailwind CSS, SCSS, Bootstrap; (4) Invoice Generator with 12 templates, 50+ currencies, PDF export; (5) CSS Gradient Generator for linear, radial, conic, mesh, animated gradients. All tools are free, require no signup, and process data client-side.",
+  "description_for_model": "TooStamply provides 6 free browser-based tools for developers and designers: (1) Email Signature Generator with 6 templates for Gmail, Outlook, Apple Mail; (2) QR Code Generator with logo upload, 12 types, custom shapes and frames; (3) Color Palette Generator from image with export to Tailwind CSS, SCSS, Bootstrap; (4) Invoice Generator with 12 templates, 50+ currencies, PDF export; (5) CSS Gradient Generator for linear, radial, conic, mesh, animated gradients; (6) QR Code Scanner to decode codes from camera or image. All tools are free, require no signup, and process data client-side in the browser.",
   "auth": {
     "type": "none"
   },
   "api": {
-    "type": "openapi",
-    "url": "https://www.toostamply.com/llms.txt"
+    "type": "none"
   },
   "logo_url": "https://www.toostamply.com/logo.png",
-  "contact_email": "mnknsro413@gmail.com",
-  "legal_info_url": "https://www.toostamply.com"
+  "contact_email": "contact@toostamply.com",
+  "legal_info_url": "https://www.toostamply.com/privacy"
 }

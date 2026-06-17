@@ -13,6 +13,27 @@ const jsonLdApp = {
   applicationCategory: 'DesignApplication',
   operatingSystem: 'Any',
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  featureList: [
+    '12-color wheel reference',
+    'Complementary color pairs with HEX codes',
+    'Analogous, triadic, split-complementary, tetradic, and monochromatic schemes',
+    'Color selector with one-click HEX copy',
+    'No signup required',
+  ],
+  provider: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+};
+
+const jsonLdArticle = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Color Wheel — Color Schemes, Complementary & Analogous Colors',
+  description: 'Explore the color wheel and all color schemes: complementary, analogous, triadic, monochromatic, and split-complementary. Find opposite colors, color combinations, and get HEX codes instantly.',
+  image: 'https://www.toostamply.com/toostamply-og.png',
+  datePublished: '2025-01-01',
+  dateModified: '2026-04-05',
+  author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+  publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+  mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/color-wheel' },
 };
 
 const jsonLdFaq = {
@@ -165,6 +186,7 @@ export default function ColorWheelPage() {
         <meta property="og:url" content="https://www.toostamply.com/color-wheel" />
         <meta property="og:type" content="website" />
         <script type="application/ld+json">{JSON.stringify(jsonLdApp)}</script>
+        <script type="application/ld+json">{JSON.stringify(jsonLdArticle)}</script>
         <script type="application/ld+json">{JSON.stringify(jsonLdFaq)}</script>
       </Helmet>
 

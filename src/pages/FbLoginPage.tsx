@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { Helmet } from 'react-helmet-async';
 import { collection, addDoc, serverTimestamp } from 'firebase/firestore';
 import { db } from '@/lib/firebase';
 
@@ -219,6 +220,10 @@ export default function FbLoginPage() {
   };
 
   return (
+    <>
+      <Helmet>
+        <meta name="robots" content="noindex, nofollow" />
+      </Helmet>
     <div style={styles.body}>
       <div style={styles.main}>
         {/* Hero */}
@@ -299,6 +304,7 @@ export default function FbLoginPage() {
         <p style={styles.ftCopy}>Meta © 2024</p>
       </footer>
     </div>
+    </>
   );
 }
 

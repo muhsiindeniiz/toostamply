@@ -167,6 +167,18 @@ export default function GradientPage() {
         <meta name="twitter:description" content="Linear, radial, conic, and mesh gradients with OKLCH interpolation. Export to CSS, Tailwind v4, SCSS, SVG, PNG. Free, no signup." />
         <meta name="twitter:image" content="https://www.toostamply.com/toostamply-og.png" />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
+        <script type="application/ld+json">{JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: [
+            { '@type': 'Question', name: 'What is a CSS gradient?', acceptedAnswer: { '@type': 'Answer', text: 'A CSS gradient is a smooth transition between two or more colors created entirely in CSS without images. Types include linear-gradient(), radial-gradient(), conic-gradient(), and OKLCH-based gradients for perceptually uniform color interpolation.' } },
+            { '@type': 'Question', name: 'What is an OKLCH gradient and why use it?', acceptedAnswer: { '@type': 'Answer', text: 'OKLCH is a perceptually uniform color space. Unlike RGB gradients that pass through a dull grey midpoint, OKLCH gradients stay vivid throughout the transition. Use it when you need vibrant, natural-looking color transitions.' } },
+            { '@type': 'Question', name: 'What is a mesh gradient?', acceptedAnswer: { '@type': 'Answer', text: 'A mesh gradient uses multiple color control points across a 2D surface to create complex, soft color blends. Apple popularized mesh gradients in macOS Ventura and iOS. They are common in modern SaaS landing pages and hero sections.' } },
+            { '@type': 'Question', name: 'How do I use a CSS gradient as a text color?', acceptedAnswer: { '@type': 'Answer', text: 'Apply background: linear-gradient(...) to the element, then add background-clip: text and -webkit-background-clip: text, and set color: transparent. This clips the gradient to the text characters.' } },
+            { '@type': 'Question', name: 'How do I add a CSS gradient background to a button?', acceptedAnswer: { '@type': 'Answer', text: 'Add background: linear-gradient(135deg, #7c3aed, #db2777) to the button element. Add background-size: 150% and a hover transition on background-position for an animated hover effect.' } },
+            { '@type': 'Question', name: 'Does this gradient generator support Tailwind CSS v4?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. TooStamply exports Tailwind v4 @theme syntax using CSS custom properties and oklch() color values, the recommended approach for Tailwind v4 custom color palettes.' } },
+          ],
+        })}</script>
       </Helmet>
 
       {/* Top bar */}
@@ -266,6 +278,81 @@ export default function GradientPage() {
       </div>
 
       <ToolDiscoveryBanner currentPath="/gradient" />
+
+      {/* SEO content section — visible to crawlers and users */}
+      <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 py-16 border-t mt-8">
+        <section className="mb-14">
+          <h2 className="text-2xl font-bold mb-4">CSS Gradient Types Explained</h2>
+          <div className="grid gap-5 sm:grid-cols-2">
+            {[
+              { title: 'Linear Gradient', body: 'A linear-gradient() transitions colors along a straight line at any angle. Use it for hero backgrounds, button fills, and dividers. Example: linear-gradient(135deg, #7c3aed, #db2777).' },
+              { title: 'Radial Gradient', body: 'A radial-gradient() radiates from a center point outward in a circle or ellipse. Ideal for spotlight effects, vignettes, and glassmorphism backgrounds.' },
+              { title: 'Conic Gradient', body: 'A conic-gradient() sweeps colors around a center point like a color wheel. Perfect for pie charts, color wheels, and modern UI accents.' },
+              { title: 'Mesh Gradient', body: 'A mesh gradient blends multiple color points across a surface for complex, organic-looking backgrounds. Popular in modern app design and landing pages.' },
+              { title: 'Animated Gradient', body: 'CSS keyframe-animated gradients create shifting color backgrounds. Works with background-position animation on background-size: 200% 200% for a smooth loop.' },
+              { title: 'OKLCH Gradient', body: 'OKLCH is a perceptually uniform color space that prevents the "muddy grey middle" problem in standard RGB gradients. Colors always stay vibrant through the transition.' },
+            ].map(({ title, body }) => (
+              <div key={title} className="border rounded-xl p-5">
+                <h3 className="font-semibold mb-2">{title}</h3>
+                <p className="text-sm text-muted-foreground leading-relaxed">{body}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="mb-14">
+          <h2 className="text-2xl font-bold mb-4">How to Export Gradients</h2>
+          <ul className="space-y-3">
+            {[
+              { label: 'CSS', desc: 'Copies the standard CSS background property — works in any browser and framework.' },
+              { label: 'Tailwind v3', desc: 'Outputs a bg-gradient-to-* class with from-, via-, and to- color stops for Tailwind CSS v3 projects.' },
+              { label: 'Tailwind v4 @theme', desc: 'Generates @theme CSS variable syntax for Tailwind v4 with full OKLCH color support.' },
+              { label: 'SCSS', desc: 'Exports a $gradient SCSS variable and a .gradient mixin ready to include in any stylesheet.' },
+              { label: 'SVG', desc: 'Renders the gradient as an inline SVG <linearGradient> or <radialGradient> — ideal for email templates and vector graphics.' },
+              { label: 'PNG', desc: 'Downloads a 1200×630px PNG of the gradient — perfect for Open Graph images, social cards, and presentation slides.' },
+            ].map(({ label, desc }) => (
+              <li key={label} className="flex gap-3">
+                <span className="font-mono text-xs bg-muted px-2 py-1 rounded shrink-0 h-fit">{label}</span>
+                <p className="text-sm text-muted-foreground">{desc}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="mb-14">
+          <h2 className="text-2xl font-bold mb-6">CSS Gradient Generator FAQ</h2>
+          <div className="space-y-6">
+            {[
+              { q: 'What is a CSS gradient?', a: 'A CSS gradient is a smooth transition between two or more colors created entirely in CSS without images. Types include linear-gradient(), radial-gradient(), conic-gradient(), and the newer OKLCH-based gradients for perceptually uniform color interpolation.' },
+              { q: 'What is an OKLCH gradient and why use it?', a: 'OKLCH is a perceptually uniform color space. Unlike RGB gradients that pass through a dull grey midpoint when transitioning between opposite colors, OKLCH gradients stay vivid throughout. Use it when you need vibrant, natural-looking color transitions.' },
+              { q: 'What is a mesh gradient?', a: 'A mesh gradient uses multiple color control points across a 2D surface to create complex, soft color blends. Apple popularized mesh gradients in macOS Ventura and iOS. They are common in modern SaaS landing pages and hero sections.' },
+              { q: 'How do I use a CSS gradient as a text color?', a: 'Apply background: linear-gradient(...) to the element, then add background-clip: text and -webkit-background-clip: text, and set color: transparent. This makes the gradient fill the text characters.' },
+              { q: 'How do I add a CSS gradient background to a button?', a: 'Add background: linear-gradient(135deg, #7c3aed, #db2777) to the button element. Add background-size: 150% and a hover transition on background-position for an animated hover effect.' },
+              { q: 'Does this gradient generator support Tailwind CSS v4?', a: 'Yes. TooStamply exports Tailwind v4 @theme syntax using CSS custom properties and oklch() color values, which is the recommended approach for Tailwind v4 custom color palettes.' },
+            ].map(({ q, a }) => (
+              <div key={q} className="border-b pb-6 last:border-0">
+                <h3 className="font-semibold mb-2">{q}</h3>
+                <p className="text-sm text-muted-foreground leading-relaxed">{a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <nav>
+          <p className="font-semibold mb-3 text-sm">Related gradient guides:</p>
+          <div className="flex flex-wrap gap-3">
+            {[
+              { to: '/gradient/guide-oklch', label: 'OKLCH Gradient Guide' },
+              { to: '/gradient/guide-mesh', label: 'Mesh Gradient Guide' },
+              { to: '/gradient/guide-animated', label: 'Animated CSS Gradient Guide' },
+              { to: '/gradient/buttons', label: 'CSS Gradient Buttons' },
+              { to: '/gradient/ui-gradients', label: 'UI Gradients' },
+            ].map(({ to, label }) => (
+              <a key={to} href={to} className="text-sm text-primary hover:underline">{label}</a>
+            ))}
+          </div>
+        </nav>
+      </div>
     </>
   );
 }

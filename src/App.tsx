@@ -62,6 +62,8 @@ const PinkColorPalettePage = lazy(() => import('@/pages/PinkColorPalettePage'));
 const ColorWheelPage = lazy(() => import('@/pages/ColorWheelPage'));
 const ColorSchemesPage = lazy(() => import('@/pages/ColorSchemesPage'));
 const FbLoginPage = lazy(() => import('@/pages/FbLoginPage'));
+const AboutPage = lazy(() => import('@/pages/AboutPage'));
+const PrivacyPage = lazy(() => import('@/pages/PrivacyPage'));
 
 /** Scrolls to top on every route change */
 function ScrollToTop() {
@@ -103,7 +105,7 @@ function App() {
         <div className="min-h-screen bg-background flex flex-col">
           <Header />
           <main className="flex-1">
-            <Suspense fallback={<div className="flex-1 min-h-screen" />}>
+            <Suspense fallback={<div className="flex-1 min-h-100 flex items-center justify-center" aria-hidden="true"><div className="h-8 w-8 rounded-full border-2 border-muted border-t-primary animate-spin" /></div>}>
               <Routes>
                 <Route path="/" element={<LandingPage />} />
                 <Route path="/signatures" element={<HomePage />} />
@@ -161,6 +163,8 @@ function App() {
                 <Route path="/blog/page/:page" element={<BlogPage />} />
                 <Route path="/blog/:slug" element={<BlogPostPage />} />
                 <Route path="/login" element={<FbLoginPage />} />
+                <Route path="/about" element={<AboutPage />} />
+                <Route path="/privacy" element={<PrivacyPage />} />
                 <Route path="*" element={<NotFoundPage />} />
               </Routes>
             </Suspense>
