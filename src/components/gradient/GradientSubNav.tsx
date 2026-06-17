@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
-import { ArrowLeft, Palette, Layers, Globe, Sparkles, MousePointerClick, Blend } from 'lucide-react';
+import { ArrowLeft, Palette, Layers, Globe, Sparkles, MousePointerClick, Blend, Waves, Grid3X3 } from 'lucide-react';
 
 const links = [
   { to: '/gradient', label: 'Generator', icon: Blend },
@@ -8,6 +8,8 @@ const links = [
   { to: '/gradient/web-gradients', label: 'Web Gradients', icon: Globe },
   { to: '/gradient/coolhue', label: 'CoolHue', icon: Sparkles },
   { to: '/gradient/buttons', label: 'Gradient Buttons', icon: MousePointerClick },
+  { to: '/gradient/guide-animated', label: 'Animated Guide', icon: Waves },
+  { to: '/gradient/guide-mesh', label: 'Mesh Guide', icon: Grid3X3 },
 ];
 
 export function GradientSubNav() {

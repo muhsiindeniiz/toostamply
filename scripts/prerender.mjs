@@ -851,23 +851,11 @@ ${sitemapUrls.map(route => `  <url>
     <changefreq>${routeChangefreq(route)}</changefreq>
     <priority>${routePriority(route)}</priority>
   </url>`).join('\n')}
-  <url>
-    <loc>${BASE}/llms.txt</loc>
-    <lastmod>${TODAY}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>${BASE}/llms-full.txt</loc>
-    <lastmod>${TODAY}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
 </urlset>`;
 
 fs.writeFileSync(path.join(distDir, 'sitemap.xml'), sitemapXml);
 // Also sync to public/ so it's committed alongside source
 fs.writeFileSync(path.resolve(__dirname, '../public/sitemap.xml'), sitemapXml);
-console.log(`✓ sitemap.xml generated with ${sitemapUrls.length + 2} URLs`);
+console.log(`✓ sitemap.xml generated with ${sitemapUrls.length} URLs`);
 
 console.log(`✓ Prerendered ${created} routes + 404.html into dist/`);
