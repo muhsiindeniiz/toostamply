@@ -13,6 +13,8 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
+const TODAY = new Date().toISOString().split('T')[0];
+
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.resolve(__dirname, '../dist');
 let indexHtml = fs.readFileSync(path.join(distDir, 'index.html'), 'utf-8');
@@ -1372,8 +1374,6 @@ const homepageHtml = injectMeta(indexHtml, homepageMeta, '/')
 fs.writeFileSync(path.join(distDir, 'index.html'), homepageHtml);
 
 // ── Auto-generate sitemap.xml from allRoutes ──
-const TODAY = new Date().toISOString().split('T')[0];
-
 const PRIORITY_MAP = {
   '/': '1.0',
   '/signatures': '0.9', '/qr': '0.9', '/palette': '0.9', '/invoice': '0.9', '/gradient': '0.9',
