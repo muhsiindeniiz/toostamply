@@ -24,9 +24,12 @@
     <link rel="alternate" hreflang="en-AU" href="https://www.toostamply.com" />
     <link rel="alternate" hreflang="x-default" href="https://www.toostamply.com" />
 
+    <!-- Robots meta — allow indexing & following on all public pages -->
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
     <!-- Primary Meta -->
     <title>TooStamply — Free QR Code Generator, Email Signature Maker & More</title>
-    <meta name="description" content="Free online tools: QR code generator with logo, email signature maker, color palette extractor, invoice generator, and CSS gradient editor. No signup, no watermarks, 100% browser-based." />
+    <meta name="description" content="Free online tools: QR code generator, email signature maker, color palette extractor, invoice generator, CSS gradient editor. No signup, no watermarks." />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
@@ -87,6 +90,13 @@
     <style>
       body{margin:0;font-family:'Geist Variable',Arial,Helvetica,sans-serif;background:#fff;color:#1a1a1a}
       #root{min-height:100vh;display:flex;flex-direction:column}
+      /* SSR/prerender body styles — used by static HTML before JS hydrates */
+      main{box-sizing:border-box;width:100%}
+      @media(max-width:640px){
+        main{padding-left:16px;padding-right:16px}
+        h1{font-size:1.75rem!important}
+        ul[style*="grid"]{grid-template-columns:1fr!important}
+      }
     </style>
   </head>
   <body>

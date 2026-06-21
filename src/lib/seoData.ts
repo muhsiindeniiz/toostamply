@@ -1,7 +1,7 @@
 export const seoData = {
   home: {
     title: 'TooStamply — Free QR Code Generator & Email Signature Creator',
-    description: 'Free online tools: QR code generator with logo, email signature generator for Gmail & Outlook, color palette extractor, invoice maker, CSS gradient generator. No signup, no watermarks, 100% browser-based.',
+    description: 'Free tools: QR code generator, email signature maker for Gmail & Outlook, color palette extractor, invoice generator, CSS gradient editor. No signup, no watermarks.',
     canonical: 'https://www.toostamply.com',
     ogTitle: 'TooStamply — Free Tools for Developers & Designers',
     ogDescription: 'Free QR code generator, email signature maker, color palette extractor, invoice generator, and CSS gradient tool — no signup, no watermarks, 100% browser-based. Trusted by thousands of freelancers and design teams.',

@@ -7,6 +7,12 @@
       "has": [{ "type": "host", "value": "toostamply.com" }],
       "destination": "https://www.toostamply.com/:path",
       "permanent": true
+    },
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "216.198.79.1" }],
+      "destination": "https://www.toostamply.com/:path",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -30,8 +36,8 @@
         { "key": "X-DNS-Prefetch-Control", "value": "on" },
         { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net data:; img-src 'self' data: blob: https:; connect-src 'self' https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://www.googleapis.com https://ipwho.is https://freeipapi.com https://ipapi.co https://api.ipify.org https://www.google-analytics.com https://analytics.google.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" },
         { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" },
-        { "key": "Vary", "value": "Accept" },
-        { "key": "Link", "value": "</.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\", </.well-known/openapi.json>; rel=\"service-desc\"; type=\"application/json\", </llms-full.txt>; rel=\"service-doc\"; type=\"text/plain\", </.well-known/ai-plugin.json>; rel=\"service-meta\"; type=\"application/json\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\"; type=\"application/json\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\"; type=\"application/json\", </.well-known/oauth-authorization-server>; rel=\"oauth-authorization-server\"; type=\"application/json\", </.well-known/oauth-protected-resource>; rel=\"oauth-protected-resource\"; type=\"application/json\", </.well-known/openid-configuration>; rel=\"openid-configuration\"; type=\"application/json\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", </llms.txt>; rel=\"llms\"; type=\"text/plain\"" }
+        { "key": "Vary", "value": "Accept, Accept-Encoding" },
+        { "key": "Link", "value": "</.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\", </.well-known/openapi.json>; rel=\"service-desc\"; type=\"application/json\", </llms-full.txt>; rel=\"service-doc\"; type=\"text/plain\", </.well-known/ai-plugin.json>; rel=\"service-meta\"; type=\"application/json\", </.well-known/mcp.json>; rel=\"mcp-server-card\"; type=\"application/json\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\"; type=\"application/json\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\"; type=\"application/json\", </.well-known/oauth-authorization-server>; rel=\"oauth-authorization-server\"; type=\"application/json\", </.well-known/oauth-protected-resource>; rel=\"oauth-protected-resource\"; type=\"application/json\", </.well-known/openid-configuration>; rel=\"openid-configuration\"; type=\"application/json\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", </llms.txt>; rel=\"llms\"; type=\"text/plain\"" }
       ]
     },
     {
@@ -130,6 +136,14 @@
       "source": "/.well-known/http-message-signatures-directory",
       "headers": [
         { "key": "Content-Type", "value": "application/jwk-set+json" },
+        { "key": "Cache-Control", "value": "public, max-age=86400" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    },
+    {
+      "source": "/.well-known/mcp.json",
+      "headers": [
+        { "key": "Content-Type", "value": "application/json" },
         { "key": "Cache-Control", "value": "public, max-age=86400" },
         { "key": "Access-Control-Allow-Origin", "value": "*" }
       ]

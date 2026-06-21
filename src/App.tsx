@@ -102,6 +102,10 @@ function App() {
     <HelmetProvider>
       <BrowserRouter>
         <ScrollToTop />
+        {/* Default robots meta for all pages — individual pages can override */}
+        <Helmet defaultTitle="TooStamply — Free Online Tools">
+          <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+        </Helmet>
         <div className="min-h-screen bg-background flex flex-col">
           <Header />
           <main className="flex-1">
