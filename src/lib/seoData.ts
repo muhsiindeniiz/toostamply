@@ -44,9 +44,9 @@ export const seoData = {
     canonical: 'https://www.toostamply.com/signatures',
   },
   gmail: {
-    title: 'How to Add an Email Signature in Gmail — Step-by-Step Guide (2026) | TooStamply',
-    description: 'Add a professional HTML email signature to Gmail in 3 steps. Free signature generator included. Works with Gmail web and mobile. Complete step-by-step instructions for Gmail signatures.',
-    keywords: 'gmail email signature, email signature gmail, how to add email signature in gmail, gmail signature generator, how to change email signature in gmail, add email signature gmail, how to create email signature in gmail, google email signature',
+    title: 'How to Add a Signature to Gmail (2026) — Free Step-by-Step Guide | TooStamply',
+    description: 'Learn how to add a signature to Gmail in under 2 minutes. Step-by-step guide with screenshots. Create a free professional Gmail signature — no signup needed.',
+    keywords: 'how to add a signature to gmail, add signature to gmail, how to add signature in gmail, gmail signature, create gmail signature, add email signature gmail, gmail email signature, how to insert signature in gmail, gmail signature generator',
     canonical: 'https://www.toostamply.com/how-to-add-to-gmail',
   },
   outlook: {

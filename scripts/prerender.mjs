@@ -259,10 +259,10 @@ const routeMeta = {
     type: 'WebApplication',
   },
   '/how-to-add-to-gmail': {
-    title: 'How to Add an Email Signature in Gmail — Step-by-Step Guide (2026) | TooStamply',
-    description: 'Add a professional HTML email signature to Gmail in 3 steps. Free signature generator included. Works with Gmail web and mobile. Complete step-by-step instructions for Gmail signatures.',
-    ogTitle: 'How to Add an Email Signature in Gmail (2026 Guide) | TooStamply',
-    ogDescription: 'Add a professional HTML signature to Gmail in 3 steps. Free signature generator included.',
+    title: 'How to Add a Signature to Gmail (2026) — Free Step-by-Step Guide | TooStamply',
+    description: 'Learn how to add a signature to Gmail in under 2 minutes. Step-by-step guide with screenshots. Create a free professional Gmail signature — no signup needed.',
+    ogTitle: 'How to Add a Signature to Gmail — Free Guide (2026) | TooStamply',
+    ogDescription: 'Step-by-step guide to adding a signature in Gmail. Free HTML signature generator included. Works on desktop and mobile.',
     type: 'Article',
   },
   '/how-to-add-to-outlook': {

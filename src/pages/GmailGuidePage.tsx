@@ -6,18 +6,20 @@ const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: 'How to Add an Email Signature in Gmail — Step-by-Step Guide (2026)',
+    headline: 'How to Add a Signature to Gmail — Step-by-Step Guide (2026)',
     description: seoData.gmail.description,
     author: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
     publisher: { '@type': 'Organization', name: 'TooStamply', url: 'https://www.toostamply.com' },
+    datePublished: '2026-01-01',
+    dateModified: '2026-06-01',
     mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://www.toostamply.com/how-to-add-to-gmail' },
   },
   {
     '@context': 'https://schema.org',
     '@type': 'HowTo',
-    name: 'How to Add an Email Signature in Gmail',
+    name: 'How to Add a Signature to Gmail',
     description: 'Step-by-step guide to adding a professional HTML email signature in Gmail.',
-    totalTime: 'PT5M',
+    totalTime: 'PT2M',
     step: [
       { '@type': 'HowToStep', name: 'Create your signature', text: 'Use TooStamply to design your signature. Click "Copy for Gmail" when done.' },
       { '@type': 'HowToStep', name: 'Open Gmail Settings', text: 'Click the gear icon in Gmail → See all settings.' },
@@ -27,6 +29,52 @@ const jsonLd = [
       { '@type': 'HowToStep', name: 'Set signature defaults', text: 'Select your signature in the "For new emails" and "On reply/forward" dropdowns.' },
       { '@type': 'HowToStep', name: 'Save your changes', text: 'Scroll to the bottom of Settings and click Save Changes.' },
       { '@type': 'HowToStep', name: 'Test your signature', text: 'Compose a new email to yourself to verify the formatting.' },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'How do I add a signature to Gmail?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Open Gmail, click the gear icon → See all settings → General tab → scroll to Signature section → click Create new → paste your signature → set it as default for new emails and replies → click Save Changes.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'How do I add a signature in Gmail on mobile?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Open the Gmail app → tap the menu (three lines) → Settings → select your account → Mobile Signature → type or paste your signature text → tap OK to save.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Can I add an HTML signature to Gmail?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes. Create your HTML signature with TooStamply, click "Copy for Gmail", then paste directly into Gmail\'s signature editor. The rich formatting, colors, and links are preserved.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Why is my Gmail signature not showing?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Make sure you selected your signature in the "For new emails use" and "On reply/forward use" dropdowns in Gmail Settings, then clicked Save Changes at the bottom of the page.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'How do I create a professional Gmail signature for free?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Use TooStamply\'s free Gmail signature generator. Fill in your name, title, and contact details, choose a template, then click "Copy for Gmail" to paste it directly into your Gmail settings. No signup required.',
+        },
+      },
     ],
   },
 ];
@@ -41,11 +89,12 @@ export default function GmailGuidePage() {
         <link rel="canonical" href={seoData.gmail.canonical} />
         <script type="application/ld+json">{JSON.stringify(jsonLd[0])}</script>
         <script type="application/ld+json">{JSON.stringify(jsonLd[1])}</script>
+        <script type="application/ld+json">{JSON.stringify(jsonLd[2])}</script>
       </Helmet>
 
       <article className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-12">
         <h1 className="text-3xl font-bold tracking-tight sm:text-4xl mb-8">
-          How to Add an Email Signature in Gmail (2025 Guide)
+          How to Add a Signature to Gmail (2026 Guide)
         </h1>
 
         {/* Section 1 */}
@@ -182,6 +231,71 @@ export default function GmailGuidePage() {
           </p>
         </section>
 
+        {/* Mobile section */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-semibold mb-4">
+            How to Add a Signature in Gmail on Mobile
+          </h2>
+          <p className="text-muted-foreground leading-relaxed mb-4">
+            The Gmail mobile app has a separate signature setting from the desktop version. Here is how to add or change your Gmail signature on iPhone and Android:
+          </p>
+          <ol className="list-decimal list-inside space-y-3 text-muted-foreground">
+            <li>Open the <strong>Gmail app</strong> on your phone.</li>
+            <li>Tap the <strong>menu icon</strong> (three horizontal lines) in the top-left corner.</li>
+            <li>Scroll down and tap <strong>Settings</strong>.</li>
+            <li>Select the <strong>Google account</strong> you want to add a signature to.</li>
+            <li>Tap <strong>Mobile Signature</strong>.</li>
+            <li>Type or paste your signature text and tap <strong>OK</strong>.</li>
+          </ol>
+          <p className="text-muted-foreground leading-relaxed mt-4">
+            Note: mobile signatures on Gmail are plain text only. For a fully formatted HTML signature with images and links, use Gmail on desktop.
+          </p>
+        </section>
+
+        {/* FAQ */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-semibold mb-6">
+            Frequently Asked Questions
+          </h2>
+
+          <div className="space-y-6">
+            <div>
+              <h3 className="text-lg font-medium mb-2">How do I add a signature to Gmail?</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                In Gmail, click the gear icon → <strong>See all settings</strong> → stay on the <strong>General</strong> tab → scroll to <strong>Signature</strong> → click <strong>Create new</strong> → paste your signature → select it in the "For new emails" and "On reply/forward" dropdowns → click <strong>Save Changes</strong>.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="text-lg font-medium mb-2">Why is my Gmail signature not showing up?</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                The most common reason is forgetting to set the signature as the default. In Gmail Settings → Signature section, make sure your signature is selected in both the <strong>"For new emails use"</strong> and <strong>"On reply/forward use"</strong> dropdowns. Then scroll to the bottom and click <strong>Save Changes</strong>.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="text-lg font-medium mb-2">Can I add an HTML email signature in Gmail?</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Yes. Gmail supports rich HTML signatures. Use <Link to="/" className="text-primary hover:underline">TooStamply's free signature generator</Link>, click "Copy for Gmail", and paste it directly into the Gmail signature editor. Your formatting, colors, and links will be preserved.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="text-lg font-medium mb-2">How do I create a professional Gmail signature for free?</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Use TooStamply — it is completely free with no signup required. Fill in your name, title, and contact details, choose a template, pick your brand colors, then click "Copy for Gmail". The whole process takes under 2 minutes.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="text-lg font-medium mb-2">How do I add a footer to Gmail?</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Gmail does not have a separate "footer" setting, but your email signature acts as a footer automatically added to every email. Follow the steps above to set up a signature that appears at the bottom of all your outgoing messages.
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* CTA */}
         <section className="rounded-xl bg-muted/50 p-8 text-center">
           <h2 className="text-xl font-semibold mb-2">Ready to create yours?</h2>
@@ -190,7 +304,7 @@ export default function GmailGuidePage() {
             required.
           </p>
           <Link
-            to="/signatures"
+            to="/"
             className="inline-flex items-center justify-center rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-primary-foreground hover:bg-primary/90 transition-colors"
           >
             Create your free Gmail signature &rarr;
