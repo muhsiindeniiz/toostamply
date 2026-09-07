@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rtk npm *)",
+      "mcp__gsc__list_properties",
+      "Bash(~/.local/bin/uvx run:*)",
+      "Bash(~/.local/bin/uvx:*)",
+      "Bash(GSC_CREDENTIALS_PATH='/Users/muhsin/Desktop/toostamply/toostamply-3608381b7728.json' GSC_SKIP_OAUTH=true ~/.local/bin/uvx mcp-gsc)",
+      "Bash(rtk ps:*)",
+      "Bash(GSC_SKIP_OAUTH=true GSC_CREDENTIALS_PATH='/Users/muhsin/Desktop/toostamply/toostamply-3608381b7728.json' ~/.local/bin/uvx run:*)",
+      "Bash('~/.local/bin/uvx' mcp-gsc:*)",
+      "Bash(~/.local/bin/uv tool:*)"
+    ]
+  }
+}

@@ -336,6 +336,26 @@ export default function QRPage() {
           </section>
 
           <section>
+            <h2 className="text-lg font-bold mb-4">Popular QR Code Use Cases</h2>
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              {[
+                { to: '/qr-code-for/restaurant-menu', label: 'Restaurant Menu' },
+                { to: '/qr-code-for/wifi', label: 'WiFi' },
+                { to: '/qr-code-for/business-card', label: 'Business Card' },
+                { to: '/qr-code-for/google-review', label: 'Google Reviews' },
+                { to: '/qr-code-for/wedding', label: 'Wedding' },
+                { to: '/qr-code-for/social-media', label: 'Social Media' },
+                { to: '/qr-code-for/whatsapp', label: 'WhatsApp' },
+                { to: '/qr-code-for/event', label: 'Events' },
+              ].map((link) => (
+                <Link key={link.to} to={link.to} className="rounded-lg border p-3 text-center hover:border-primary/40 hover:text-primary transition-colors text-sm font-medium">
+                  {link.label}
+                </Link>
+              ))}
+            </div>
+          </section>
+
+          <section>
             <h2 className="text-lg font-bold mb-4">Related QR Tools & Guides</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {[

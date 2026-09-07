@@ -42,6 +42,8 @@ const QRCodeReaderPage = lazy(() => import('@/pages/QRCodeReaderPage'));
 const WiFiQRGeneratorPage = lazy(() => import('@/pages/WiFiQRGeneratorPage'));
 const QRBusinessCardPage = lazy(() => import('@/pages/QRBusinessCardPage'));
 const BulkQRGeneratorPage = lazy(() => import('@/pages/BulkQRGeneratorPage'));
+const QRUseCasePage = lazy(() => import('@/pages/QRUseCasePage'));
+const ColorPage = lazy(() => import('@/pages/ColorPage'));
 const EmailSignatureGeneratorPage = lazy(() => import('@/pages/EmailSignatureGeneratorPage'));
 const FreeEmailSignaturePage = lazy(() => import('@/pages/FreeEmailSignaturePage'));
 const ProfessionalEmailSignatureExamplesPage = lazy(() => import('@/pages/ProfessionalEmailSignatureExamplesPage'));
@@ -140,12 +142,14 @@ function App() {
                 <Route path="/pink-color-palette" element={<PinkColorPalettePage />} />
                 <Route path="/color-wheel" element={<ColorWheelPage />} />
                 <Route path="/color-schemes" element={<ColorSchemesPage />} />
+                <Route path="/color/:hex" element={<ColorPage />} />
                 <Route path="/qr" element={<QRPage />} />
                 <Route path="/qr-scanner" element={<QRScannerPage />} />
                 <Route path="/qr-code-reader" element={<QRCodeReaderPage />} />
                 <Route path="/wifi-qr-code-generator" element={<WiFiQRGeneratorPage />} />
                 <Route path="/qr-code-business-card" element={<QRBusinessCardPage />} />
                 <Route path="/bulk-qr-code-generator" element={<BulkQRGeneratorPage />} />
+                <Route path="/qr-code-for/:useCase" element={<QRUseCasePage />} />
                 <Route path="/invoice" element={<InvoicePage />} />
                 <Route path="/invoice-generator" element={<InvoiceGeneratorPage />} />
                 <Route path="/invoice-template" element={<InvoiceTemplatePage />} />

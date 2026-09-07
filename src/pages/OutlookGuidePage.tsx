@@ -28,6 +28,52 @@ const jsonLd = [
       { '@type': 'HowToStep', name: 'Save', text: 'Click the Save button to apply your changes.' },
     ],
   },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'How do I add an email signature in Outlook?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'In Outlook on the web or New Outlook, open Settings → Accounts → Signatures, click New signature, paste your signature, set it as the default for new messages and replies, then Save. In Classic Outlook for Windows, go to File → Options → Mail → Signatures.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'How do I add an email signature in Outlook 365?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Outlook 365 uses the same steps as Classic Outlook: File → Options → Mail → Signatures. If you use the web version of Microsoft 365, open Settings → Mail → Compose and reply instead.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Why does my Outlook signature look broken or add extra spaces?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Outlook renders HTML with Microsoft Word\'s engine, which adds spacing around block elements. Use the "Copy for Outlook" version, which outputs flat table layouts with MSO conditional styles designed for Outlook.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'How do I change my existing signature in Outlook?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Open the Signatures settings, select the signature you want to edit, replace its contents, and save. To swap in a new design, paste your updated signature over the old one.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Is there a free Outlook signature generator?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes. TooStamply\'s email signature generator is free with no signup and no watermark. Fill in your details, pick a template, and click "Copy for Outlook".',
+        },
+      },
+    ],
+  },
 ];
 
 export default function OutlookGuidePage() {
@@ -40,11 +86,12 @@ export default function OutlookGuidePage() {
         <link rel="canonical" href={seoData.outlook.canonical} />
         <script type="application/ld+json">{JSON.stringify(jsonLd[0])}</script>
         <script type="application/ld+json">{JSON.stringify(jsonLd[1])}</script>
+        <script type="application/ld+json">{JSON.stringify(jsonLd[2])}</script>
       </Helmet>
 
       <article className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-12">
         <h1 className="text-3xl font-bold tracking-tight sm:text-4xl mb-8">
-          How to Add an Email Signature in Outlook (2025 Guide)
+          How to Add an Email Signature in Outlook (2026 Guide)
         </h1>
 
         {/* Section 1 */}
@@ -178,6 +225,105 @@ export default function OutlookGuidePage() {
           </ol>
         </section>
 
+        {/* Section: New Outlook vs Classic Outlook */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-semibold mb-4">
+            New Outlook vs Classic Outlook: Which Version Do You Have?
+          </h2>
+          <p className="text-muted-foreground leading-relaxed mb-4">
+            In 2026 there are two very different Windows desktop apps that are both
+            called &quot;Outlook&quot;, and the signature steps differ between them. Knowing
+            which one you have saves a lot of confusion.
+          </p>
+          <ul className="list-disc list-inside space-y-2 text-muted-foreground mb-4">
+            <li>
+              <strong>New Outlook for Windows.</strong> A rebuilt app that shares its
+              engine with Outlook on the web. If your app has a &quot;New Outlook&quot; toggle in
+              the top-right corner, you are using it. Signatures live under
+              <strong> Settings (gear) → Accounts → Signatures</strong>, exactly like the web
+              version. Paste your TooStamply signature there.
+            </li>
+            <li>
+              <strong>Classic Outlook (Outlook 365, 2021, 2019, 2016).</strong> The
+              traditional desktop app with the File menu ribbon. Signatures live under
+              <strong> File → Options → Mail → Signatures</strong>, as described in the
+              Windows steps above.
+            </li>
+          </ul>
+          <p className="text-muted-foreground leading-relaxed">
+            A quick test: if you see a <strong>File</strong> tab in the top-left, you have
+            Classic Outlook. If there is no File menu and the layout looks like the web app,
+            you have New Outlook. The good news is that TooStamply&apos;s
+            &quot;Copy for Outlook&quot; output works in both — only the location of the
+            signature setting changes.
+          </p>
+        </section>
+
+        {/* Section: Mac + Mobile */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-semibold mb-4">
+            Adding a Signature in Outlook for Mac and Mobile
+          </h2>
+
+          <h3 className="text-lg font-medium mb-2 mt-6">Outlook for Mac</h3>
+          <p className="text-muted-foreground leading-relaxed mb-4">
+            Open Outlook, then go to <strong>Outlook → Settings → Signatures</strong> (in
+            newer versions) or <strong>Preferences → Signatures</strong>. Click the plus
+            button to add a signature, click into the editor, and paste your TooStamply
+            signature with <strong>Cmd+V</strong>. Assign it as the default signature for
+            your account in the dropdowns below the editor.
+          </p>
+
+          <h3 className="text-lg font-medium mb-2 mt-6">Outlook mobile (iPhone and Android)</h3>
+          <p className="text-muted-foreground leading-relaxed mb-4">
+            In the Outlook mobile app, tap your profile icon, then the gear icon to open
+            Settings, and choose <strong>Signature</strong>. Mobile signatures are plain
+            text only — the app does not support rich HTML. The practical approach is to set
+            a short text signature on mobile (for example your name and title) and rely on
+            your full HTML signature on desktop and web, where most business email is
+            written.
+          </p>
+        </section>
+
+        {/* Section: Troubleshooting */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-semibold mb-4">
+            Troubleshooting: Why Your Outlook Signature Looks Broken
+          </h2>
+          <p className="text-muted-foreground leading-relaxed mb-4">
+            Outlook is the strictest major email client for HTML rendering because it uses
+            Microsoft Word&apos;s engine on Windows desktop. Here are the most common problems
+            and how to fix them.
+          </p>
+          <ul className="list-disc list-inside space-y-3 text-muted-foreground">
+            <li>
+              <strong>Extra gaps or line breaks appear.</strong> Word adds spacing around
+              block elements. Use TooStamply&apos;s &quot;Copy for Outlook&quot; version, which uses
+              flat table layouts and MSO conditional styles that Outlook respects.
+            </li>
+            <li>
+              <strong>The signature pastes as plain text.</strong> Make sure you are pasting
+              into the signature editor with formatting preserved (Ctrl+V, not Ctrl+Shift+V).
+              In New Outlook and the web app, paste directly into the signature box.
+            </li>
+            <li>
+              <strong>Images do not show.</strong> Recipients often block external images.
+              TooStamply templates avoid relying on external images and use text and solid
+              colors, so the signature stays readable even when images are blocked.
+            </li>
+            <li>
+              <strong>Colors or fonts change.</strong> Outlook falls back to safe fonts.
+              TooStamply templates specify web-safe font stacks and inline styles so the
+              rendering stays consistent across Outlook versions.
+            </li>
+            <li>
+              <strong>The signature is not added automatically.</strong> Confirm you selected
+              your signature in the &quot;For new messages&quot; and &quot;For replies/forwards&quot;
+              dropdowns for the correct account, then save.
+            </li>
+          </ul>
+        </section>
+
         {/* Section 4: Tips */}
         <section className="mb-10">
           <h2 className="text-2xl font-semibold mb-4">
@@ -214,6 +360,65 @@ export default function OutlookGuidePage() {
             signature that looks perfect in the web version might need minor tweaks for the
             desktop client, though TooStamply templates are designed to work across all of them.
           </p>
+        </section>
+
+        {/* FAQ */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-semibold mb-6">
+            Outlook Email Signature FAQ
+          </h2>
+          <div className="space-y-6">
+            <div>
+              <h3 className="text-lg font-medium mb-2">How do I add an email signature in Outlook?</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                In Outlook on the web or New Outlook, open <strong>Settings → Accounts → Signatures</strong>,
+                click <strong>New signature</strong>, paste your signature, set it as the default for new
+                messages and replies, then Save. In Classic Outlook for Windows, go to
+                <strong> File → Options → Mail → Signatures</strong>.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-lg font-medium mb-2">How do I add an email signature in Outlook 365?</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Outlook 365 uses the same steps as Classic Outlook: <strong>File → Options → Mail →
+                Signatures</strong>. If you use the web version of Microsoft 365, open
+                <strong> Settings → Mail → Compose and reply</strong> instead. Both accept a pasted
+                TooStamply signature with full formatting.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-lg font-medium mb-2">Why does my Outlook signature look broken or add extra spaces?</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Outlook renders HTML with Microsoft Word&apos;s engine, which adds spacing around block
+                elements and ignores modern CSS. Use TooStamply&apos;s <strong>&quot;Copy for Outlook&quot;</strong> button,
+                which outputs flat table layouts with MSO conditional styles designed for Outlook.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-lg font-medium mb-2">How do I change my existing signature in Outlook?</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Open the same Signatures settings, select the signature you want to edit, replace its
+                contents, and save. To swap in a new design, paste your updated TooStamply signature over
+                the old one.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-lg font-medium mb-2">Can I add an image or logo to my Outlook signature?</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Yes, but many recipients block external images. For reliability, TooStamply templates use
+                text and solid colors so the signature reads correctly even when images are blocked. If you
+                do add a logo, host it on a public URL and keep it small.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-lg font-medium mb-2">Is there a free Outlook signature generator?</h3>
+              <p className="text-muted-foreground leading-relaxed">
+                Yes. <Link to="/signatures" className="text-primary hover:underline">TooStamply&apos;s email
+                signature generator</Link> is free with no signup and no watermark. Fill in your details,
+                pick a template, and click &quot;Copy for Outlook&quot;.
+              </p>
+            </div>
+          </div>
         </section>
 
         {/* CTA */}

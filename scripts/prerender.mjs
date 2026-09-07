@@ -12,6 +12,14 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { renderBlogPostBody } from './renderMarkdown.mjs';
+import { guideBodies, toolBodies, paletteBody, galleryBody, blogListBody } from './staticBodies.mjs';
+import { paletteSwatches } from './paletteSwatches.mjs';
+import { qrUseCaseBody, colorBody, popularColorsBlock } from './staticBodies.mjs';
+import { blogPosts } from '../src/lib/blogPosts.ts';
+import { seoData } from '../src/lib/seoData.ts';
+import { qrUseCases } from '../src/lib/qrUseCases.ts';
+import { namedColors } from '../src/lib/namedColors.ts';
 
 const TODAY = new Date().toISOString().split('T')[0];
 
@@ -645,7 +653,12 @@ for (let p = 2; p <= totalBlogPages; p++) {
   blogPageRoutes.push(`/blog/page/${p}`);
 }
 
-const allRoutes = [...staticRoutes, ...blogRoutes, ...blogPageRoutes];
+// QR use-case landing pages (data-driven from qrUseCases.ts).
+const qrUseCasePaths = qrUseCases.map((uc) => `/qr-code-for/${uc.slug}`);
+// Color utility pages (data-driven from namedColors.ts).
+const colorPaths = namedColors.map((c) => `/color/${c.hex}`);
+
+const allRoutes = [...staticRoutes, ...qrUseCasePaths, ...colorPaths, ...blogRoutes, ...blogPageRoutes];
 
 // ── JSON-LD generators ──
 const routeFaqs = {
@@ -936,7 +949,20 @@ const staticBodyContent = {
     <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">What is the best QR code format — PNG or SVG?</h3><p style="color:#555">SVG is best for print materials (posters, business cards) as it scales to any size without pixelation. PNG is best for digital use (email, websites, social media).</p></div>
     <div style="margin-bottom:20px"><h3 style="font-weight:600;margin-bottom:6px">How small can a QR code be printed?</h3><p style="color:#555">QR codes should be at least 2cm x 2cm (0.8 inches) for reliable scanning. For business cards, 2.5cm x 2.5cm is recommended.</p></div>
   </section>
-  <nav style="margin-top:48px">
+  <section style="margin-top:40px">
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">Popular QR Code Use Cases</h2>
+    <ul style="list-style:none;padding:0;display:flex;gap:12px;flex-wrap:wrap">
+      <li><a href="/qr-code-for/restaurant-menu" style="color:#7c3aed;text-decoration:none">QR Code for Restaurant Menu</a></li>
+      <li><a href="/qr-code-for/wifi" style="color:#7c3aed;text-decoration:none">QR Code for WiFi</a></li>
+      <li><a href="/qr-code-for/business-card" style="color:#7c3aed;text-decoration:none">QR Code for Business Card</a></li>
+      <li><a href="/qr-code-for/google-review" style="color:#7c3aed;text-decoration:none">QR Code for Google Reviews</a></li>
+      <li><a href="/qr-code-for/wedding" style="color:#7c3aed;text-decoration:none">QR Code for Wedding</a></li>
+      <li><a href="/qr-code-for/social-media" style="color:#7c3aed;text-decoration:none">QR Code for Social Media</a></li>
+      <li><a href="/qr-code-for/whatsapp" style="color:#7c3aed;text-decoration:none">QR Code for WhatsApp</a></li>
+      <li><a href="/qr-code-for/event" style="color:#7c3aed;text-decoration:none">QR Code for Events</a></li>
+    </ul>
+  </section>
+  <nav style="margin-top:40px">
     <p style="font-weight:600;margin-bottom:12px">Related QR code tools:</p>
     <ul style="list-style:none;padding:0;display:flex;gap:16px;flex-wrap:wrap">
       <li><a href="/qr-scanner" style="color:#7c3aed;text-decoration:none">QR Code Scanner</a></li>
@@ -1190,6 +1216,10 @@ const staticBodyContent = {
       <li><a href="/color-wheel" style="color:#7c3aed;text-decoration:underline">Color Wheel &amp; Color Schemes</a></li>
       <li><a href="/tailwind-color-palette-generator" style="color:#7c3aed;text-decoration:underline">Tailwind Color Palette Generator</a></li>
       <li><a href="/gradient/guide-oklch" style="color:#7c3aed;text-decoration:underline">OKLCH Gradient Guide</a></li>
+      <li><a href="/qr-code-for/restaurant-menu" style="color:#7c3aed;text-decoration:underline">QR Code for Restaurant Menu</a></li>
+      <li><a href="/qr-code-for/google-review" style="color:#7c3aed;text-decoration:underline">QR Code for Google Reviews</a></li>
+      <li><a href="/color/ff7f50" style="color:#7c3aed;text-decoration:underline">Coral Color (#FF7F50)</a></li>
+      <li><a href="/color/9caf88" style="color:#7c3aed;text-decoration:underline">Sage Green Color</a></li>
       <li><a href="/blog" style="color:#7c3aed;text-decoration:underline">All Guides &amp; Blog</a></li>
     </ul>
   </section>
@@ -1222,6 +1252,97 @@ const staticBodyContent = {
   </section>
 </main>`,
 };
+
+// ── Merge hand-authored guide bodies (Gmail/Outlook/Apple Mail/invoice/gradient
+//    guides, color wheel/schemes) into the static-body map so those routes ship
+//    crawler-visible HTML instead of an empty #root. ──
+Object.assign(staticBodyContent, guideBodies, toolBodies);
+
+// ── Gradient gallery routes → crawler-visible summary bodies. ──
+const galleryRoutes = {
+  '/gradient/ui-gradients': ['UI Gradients — Beautiful Color Gradients', 'Browse hundreds of curated UI gradients and copy the CSS instantly. Free, no signup.'],
+  '/gradient/grabient': ['Grabient — Free CSS Gradient Collection', 'Browse and customize beautiful CSS gradients. Copy the code instantly.'],
+  '/gradient/web-gradients': ['Web Gradients — 180 Free Linear Gradients', '180 curated linear gradients for web design. Copy CSS in one click.'],
+  '/gradient/coolhue': ['CoolHue — 120 Cool Color Gradients', '120 beautiful cool-toned gradients. Copy CSS or download as PNG.'],
+  '/gradient/buttons': ['CSS Gradient Buttons', 'Ready-to-use CSS gradient buttons with hover effects. Copy the code instantly.'],
+};
+for (const [route, [h1Text, desc]] of Object.entries(galleryRoutes)) {
+  staticBodyContent[route] = galleryBody(route, h1Text, desc);
+}
+
+// ── Seasonal / named color palette routes → seoData key + H1. Bodies are
+//    generated from seoData so all 13 stay consistent and indexable. ──
+const paletteRoutes = {
+  '/soft-autumn-color-palette': ['softAutumnColorPalette', 'Soft Autumn Color Palette'],
+  '/deep-autumn-color-palette': ['deepAutumnColorPalette', 'Deep Autumn Color Palette'],
+  '/soft-summer-color-palette': ['softSummerColorPalette', 'Soft Summer Color Palette'],
+  '/deep-winter-color-palette': ['deepWinterColorPalette', 'Deep Winter Color Palette'],
+  '/pastel-color-palette': ['pastelColorPalette', 'Pastel Color Palette'],
+  '/blue-color-palette': ['blueColorPalette', 'Blue Color Palette'],
+  '/green-color-palette': ['greenColorPalette', 'Green Color Palette'],
+  '/spring-color-palette': ['springColorPalette', 'Spring Color Palette'],
+  '/summer-color-palette': ['summerColorPalette', 'Summer Color Palette'],
+  '/autumn-color-palette': ['autumnColorPalette', 'Autumn Color Palette'],
+  '/winter-color-palette': ['winterColorPalette', 'Winter Color Palette'],
+  '/warm-autumn-color-palette': ['warmAutumnColorPalette', 'Warm Autumn Color Palette'],
+  '/pink-color-palette': ['pinkColorPalette', 'Pink Color Palette'],
+};
+for (const [route, [key, h1Text]] of Object.entries(paletteRoutes)) {
+  const sd = seoData[key];
+  if (sd) staticBodyContent[route] = paletteBody(route, sd, h1Text, paletteSwatches[route]);
+}
+
+// ── Blog post bodies rendered from real markdown content in blogPosts.ts. ──
+const blogBySlug = new Map(blogPosts.map((p) => [p.slug, p]));
+for (const post of blogPosts) {
+  staticBodyContent[`/blog/${post.slug}`] = renderBlogPostBody(post, BASE);
+}
+
+// ── QR use-case landing pages: register meta + static body + FAQ schema. ──
+for (const uc of qrUseCases) {
+  const route = `/qr-code-for/${uc.slug}`;
+  routeMeta[route] = {
+    title: uc.title,
+    description: uc.description,
+    ogTitle: uc.title,
+    ogDescription: uc.description,
+    type: 'WebApplication',
+  };
+  staticBodyContent[route] = qrUseCaseBody(uc);
+  routeFaqs[route] = uc.faq; // emits FAQPage JSON-LD in the prerendered HTML
+}
+
+// ── Link the 48 color pages from the color hub bodies so Google discovers them
+//    without JS (inject the "Popular colors" block before each body's </main>). ──
+const colorsBlock = popularColorsBlock(namedColors, namedColors.length);
+for (const hub of ['/color-wheel', '/color-schemes']) {
+  if (staticBodyContent[hub]) {
+    staticBodyContent[hub] = staticBodyContent[hub].replace('</main>', `${colorsBlock}</main>`);
+  }
+}
+
+// ── Color utility pages: register meta + static body per color. ──
+for (const nc of namedColors) {
+  const route = `/color/${nc.hex}`;
+  const display = '#' + nc.hex.toUpperCase();
+  routeMeta[route] = {
+    title: `${nc.name} Color — ${display} HEX, RGB, HSL & Codes | TooStamply`,
+    description: `${nc.name} is the color ${display}. Get its RGB, HSL, CMYK, CSS, Tailwind and SCSS codes, plus complementary, analogous, and triadic color schemes.`,
+    type: 'WebPage',
+  };
+  staticBodyContent[route] = colorBody(nc);
+}
+
+// ── Blog listing + pagination bodies (9 posts/page, newest first) so the blog
+//    hub and every paginated page ship crawler-visible post links. ──
+const sortedPosts = [...blogPosts].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+const BLOG_PER_PAGE = 9;
+const blogTotalPages = Math.ceil(sortedPosts.length / BLOG_PER_PAGE);
+for (let pg = 1; pg <= blogTotalPages; pg++) {
+  const slice = sortedPosts.slice((pg - 1) * BLOG_PER_PAGE, pg * BLOG_PER_PAGE);
+  const route = pg === 1 ? '/blog' : `/blog/page/${pg}`;
+  staticBodyContent[route] = blogListBody(slice, pg, blogTotalPages);
+}
 
 // ── Generate ──
 function injectMeta(html, meta, route) {
@@ -1335,8 +1456,24 @@ for (const route of allRoutes) {
       description: 'Guides, tutorials, and best practices for QR codes, email signatures, color palettes, invoices, and CSS gradients.',
       type: 'Blog',
     };
+  } else if (slug) {
+    // Prefer the real post record from blogPosts.ts; fall back to the hardcoded
+    // blogMeta map, then to nothing. This keeps titles, descriptions, and
+    // published/modified dates in sync with the actual content.
+    const post = blogBySlug.get(slug);
+    if (post) {
+      meta = {
+        title: `${post.title} | TooStamply`,
+        description: post.description,
+        type: 'BlogPosting',
+        datePublished: `${post.date}T00:00:00+00:00`,
+        dateModified: `${post.updatedAt ?? post.date}T00:00:00+00:00`,
+      };
+    } else {
+      meta = blogMeta[slug] ? { ...blogMeta[slug], type: 'BlogPosting' } : null;
+    }
   } else {
-    meta = routeMeta[route] || (slug && { ...blogMeta[slug], type: 'BlogPosting' }) || null;
+    meta = routeMeta[route] || null;
   }
 
   const html = injectMeta(indexHtml, meta, route);
@@ -1397,6 +1534,10 @@ const sitemapUrls = [
   '/',
   // Static core routes (ordered for readability)
   ...staticRoutes,
+  // QR use-case landing pages
+  ...qrUseCasePaths,
+  // Color utility pages
+  ...colorPaths,
   // Blog posts
   ...blogRoutes,
   // Paginated blog pages
