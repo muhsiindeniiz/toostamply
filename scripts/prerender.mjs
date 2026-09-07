@@ -15,11 +15,15 @@ import { fileURLToPath } from 'url';
 import { renderBlogPostBody } from './renderMarkdown.mjs';
 import { guideBodies, toolBodies, paletteBody, galleryBody, blogListBody } from './staticBodies.mjs';
 import { paletteSwatches } from './paletteSwatches.mjs';
-import { qrUseCaseBody, colorBody, popularColorsBlock } from './staticBodies.mjs';
+import { qrUseCaseBody, colorBody, popularColorsBlock, webGradientBody } from './staticBodies.mjs';
 import { blogPosts } from '../src/lib/blogPosts.ts';
 import { seoData } from '../src/lib/seoData.ts';
 import { qrUseCases } from '../src/lib/qrUseCases.ts';
 import { namedColors } from '../src/lib/namedColors.ts';
+import { webGradients } from '../src/lib/gradientPresets.ts';
+
+// Same slugify as WebGradientsPage — keep in sync.
+const gradientSlug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 const TODAY = new Date().toISOString().split('T')[0];
 
@@ -35,6 +39,24 @@ if (geistLatinFont) {
     '</head>',
     `    <link rel="preload" href="/assets/${geistLatinFont}" as="font" type="font/woff2" crossorigin />\n  </head>`
   );
+}
+
+// ── Make the main stylesheet non-render-blocking on mobile. ──
+// Every prerendered page styles its crawler-visible body with inline styles
+// (no Tailwind classes), so the ~120 KB Tailwind stylesheet is only needed
+// once React hydrates. Loading it via the media="print" → onload swap lets the
+// prerendered content paint immediately (faster FCP/LCP) while the CSS streams
+// in the background. A preload warms the connection; <noscript> is the fallback.
+{
+  const cssMatch = indexHtml.match(/<link rel="stylesheet"[^>]*href="(\/assets\/[^"]+\.css)"[^>]*>/);
+  if (cssMatch) {
+    const href = cssMatch[1];
+    const asyncCss =
+      `<link rel="preload" href="${href}" as="style" crossorigin />` +
+      `<link rel="stylesheet" href="${href}" crossorigin media="print" onload="this.media='all'" />` +
+      `<noscript><link rel="stylesheet" href="${href}" crossorigin /></noscript>`;
+    indexHtml = indexHtml.replace(cssMatch[0], asyncCss);
+  }
 }
 
 
@@ -71,7 +93,7 @@ const routeMeta = {
     type: 'Article',
   },
   '/qr': {
-    title: 'Free QR Code Generator — Custom Logo, Colors & Shapes (No Signup)',
+    title: 'Free QR Code Generator with Logo — No Signup, Never Expires (2026)',
     description: 'Create custom QR codes for free. Add your logo, choose colors, pick shapes & frames. QR codes for URL, WiFi, vCard, WhatsApp, business cards, menus. Download PNG or SVG. No signup, no watermark, never expires.',
     ogTitle: 'Free QR Code Generator — Logo, Colors & Shapes | TooStamply',
     ogDescription: 'Custom QR codes with logo, colors, shapes & frames. URL, WiFi, vCard, WhatsApp. PNG & SVG. Free, no signup, never expires.',
@@ -657,8 +679,10 @@ for (let p = 2; p <= totalBlogPages; p++) {
 const qrUseCasePaths = qrUseCases.map((uc) => `/qr-code-for/${uc.slug}`);
 // Color utility pages (data-driven from namedColors.ts).
 const colorPaths = namedColors.map((c) => `/color/${c.hex}`);
+// Web gradient detail pages (fixes 404s on /gradient/web-gradients/:slug).
+const webGradientPaths = webGradients.map((g) => `/gradient/web-gradients/${gradientSlug(g.name)}`);
 
-const allRoutes = [...staticRoutes, ...qrUseCasePaths, ...colorPaths, ...blogRoutes, ...blogPageRoutes];
+const allRoutes = [...staticRoutes, ...qrUseCasePaths, ...colorPaths, ...webGradientPaths, ...blogRoutes, ...blogPageRoutes];
 
 // ── JSON-LD generators ──
 const routeFaqs = {
@@ -1333,6 +1357,17 @@ for (const nc of namedColors) {
   staticBodyContent[route] = colorBody(nc);
 }
 
+// ── Web gradient detail pages: register meta + static body per gradient. ──
+for (const g of webGradients) {
+  const route = `/gradient/web-gradients/${gradientSlug(g.name)}`;
+  routeMeta[route] = {
+    title: `${g.name} Gradient — Free CSS Code & Preview | TooStamply`,
+    description: (g.description || `${g.name} is a free linear CSS gradient. Copy the CSS code and use it for backgrounds, buttons, and hero sections.`).slice(0, 160),
+    type: 'WebApplication',
+  };
+  staticBodyContent[route] = webGradientBody(g);
+}
+
 // ── Blog listing + pagination bodies (9 posts/page, newest first) so the blog
 //    hub and every paginated page ship crawler-visible post links. ──
 const sortedPosts = [...blogPosts].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
@@ -1538,6 +1573,8 @@ const sitemapUrls = [
   ...qrUseCasePaths,
   // Color utility pages
   ...colorPaths,
+  // Web gradient detail pages
+  ...webGradientPaths,
   // Blog posts
   ...blogRoutes,
   // Paginated blog pages

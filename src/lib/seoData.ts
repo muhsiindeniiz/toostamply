@@ -273,7 +273,7 @@ export const seoData = {
     ogDescription: 'No monthly fee, no limits. Professional PDF invoices for small businesses. Multi-currency, VAT, logo upload.',
   },
   qr: {
-    title: 'Free QR Code Generator — QR Code Maker with Logo | TooStamply',
+    title: 'Free QR Code Generator with Logo — No Signup, Never Expires | TooStamply',
     description: 'Free QR code generator with logo, custom colors, 10 shape presets, and 12 frame styles. QR code maker for URL, WiFi, vCard, business cards, menus & more. Download PNG or SVG. No signup, no watermark.',
     keywords: 'qr code generator, free qr code generator, qr code maker, qr code generator with logo, qr code creator, qr code generator free, custom qr code generator, qr code generator no signup',
     canonical: 'https://www.toostamply.com/qr',

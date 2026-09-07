@@ -15,6 +15,18 @@ export interface NamedColor {
 }
 
 export const namedColors: NamedColor[] = [
+  // ── Core web colors (highest-volume "hex code for X" searches) ──
+  { hex: 'ff0000', name: 'Red', blurb: 'Pure red, the CSS keyword color "red". Bold, urgent, and attention-grabbing — the classic primary red for the web.', keywords: ['red color', 'red hex code', 'hex code for red', 'red color code'] },
+  { hex: '0000ff', name: 'Blue', blurb: 'Pure blue, the CSS keyword color "blue". A calm, trustworthy primary used everywhere from links to logos.', keywords: ['blue color', 'blue hex code', 'hex code for blue', 'blue color code'] },
+  { hex: '008000', name: 'Green', blurb: 'Standard web green, the CSS keyword color "green". Fresh and natural, the classic success and go color.', keywords: ['green color', 'green hex code', 'hex code for green', 'green color code'] },
+  { hex: 'ffff00', name: 'Yellow', blurb: 'Pure yellow, the CSS keyword color "yellow". Bright and cheerful, the most visible color to the human eye.', keywords: ['yellow color', 'yellow hex code', 'hex code for yellow', 'yellow color code'] },
+  { hex: 'ffa500', name: 'Orange', blurb: 'Web orange, the CSS keyword color "orange". Warm and energetic, popular for calls to action.', keywords: ['orange color', 'orange hex code', 'hex code for orange', 'orange color code'] },
+  { hex: '800080', name: 'Purple', blurb: 'Standard web purple, the CSS keyword color "purple". Creative and regal, balancing warm red and cool blue.', keywords: ['purple color', 'purple hex code', 'hex code for purple', 'purple color code'] },
+  { hex: 'ffc0cb', name: 'Pink', blurb: 'Web pink, the CSS keyword color "pink". Soft and warm, widely used in beauty and lifestyle design.', keywords: ['pink color', 'pink hex code', 'hex code for pink', 'pink color code'] },
+  { hex: '000000', name: 'Black', blurb: 'Pure black, hex #000000. The deepest neutral, used for text, contrast, and premium design.', keywords: ['black color', 'black hex code', 'hex code for black', 'black color code'] },
+  { hex: 'ffffff', name: 'White', blurb: 'Pure white, hex #FFFFFF. The brightest neutral and the default background for clean, minimal design.', keywords: ['white color', 'white hex code', 'hex code for white', 'white color code'] },
+  { hex: '808080', name: 'Gray', blurb: 'Web gray, the CSS keyword color "gray". A balanced neutral for text, borders, and understated backgrounds.', keywords: ['gray color', 'grey hex code', 'hex code for gray', 'gray color code', 'grey color code'] },
+  { hex: 'a52a2a', name: 'Brown', blurb: 'Web brown, the CSS keyword color "brown". Earthy and warm, common in natural and vintage palettes.', keywords: ['brown color', 'brown hex code', 'hex code for brown', 'brown color code'] },
   { hex: 'ff7f50', name: 'Coral', blurb: 'A warm pinkish-orange named after sea coral. Popular in fashion, weddings, and summer branding.', keywords: ['coral color', 'coral hex code', 'coral color code'] },
   { hex: '9caf88', name: 'Sage Green', blurb: 'A soft, muted grey-green. A staple of calm interiors, weddings, and modern brand palettes.', keywords: ['sage green', 'sage green hex code', 'sage color'] },
   { hex: 'e2725b', name: 'Terracotta', blurb: 'An earthy red-brown named after fired clay. Warm and grounding, common in interiors and autumn palettes.', keywords: ['terracotta color', 'terracotta hex', 'terracotta color code'] },

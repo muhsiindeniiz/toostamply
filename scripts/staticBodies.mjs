@@ -555,6 +555,31 @@ export function popularColorsBlock(colors, limit = 24) {
     `<ul style="list-style:none;padding:0;margin:0 0 16px;display:flex;flex-wrap:wrap;gap:8px 18px">${items}</ul>`;
 }
 
+/** Build the crawler-visible body for a single /gradient/web-gradients/:slug page. */
+export function webGradientBody(g) {
+  const stops = g.colors.map((c) => `${c.hex} ${c.pos}%`).join(', ');
+  const css = `linear-gradient(${g.deg}deg, ${stops})`;
+  const colorNames = g.colors.map((c) => c.hex.toUpperCase()).join(', ');
+  const desc = g.description || `${g.name} is a linear CSS gradient blending ${colorNames}. Copy the CSS and use it for backgrounds, hero sections, buttons, and cards.`;
+  return wrap(
+    `<nav style="margin-bottom:16px;font-size:0.85rem;color:#777"><a href="/gradient" style="color:${P};text-decoration:none">CSS Gradient Generator</a> › <a href="/gradient/web-gradients" style="color:${P};text-decoration:none">Web Gradients</a> › <span>${esc(g.name)}</span></nav>` +
+      h1(`${esc(g.name)} Gradient`) +
+      `<div style="height:140px;border-radius:14px;background:${css};margin:0 0 16px"></div>` +
+      lead(esc(desc)) +
+      h2('CSS code') +
+      `<pre style="background:#f3f4f6;border-radius:8px;padding:16px;overflow-x:auto;margin:0 0 16px"><code style="font-size:0.9em">background: ${esc(css)};</code></pre>` +
+      h2('Colors') +
+      `<p style="margin:0 0 16px;color:#555">${g.colors.map((c) => `<span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:${c.hex};border:1px solid rgba(0,0,0,.1);vertical-align:middle;margin-right:4px"></span><code style="font-size:0.85em;margin-right:12px">${c.hex.toUpperCase()}</code>`).join('')}</p>` +
+      cta('/gradient', 'Customize this gradient') +
+      relatedNav([
+        { to: '/gradient/web-gradients', label: 'All Web Gradients' },
+        { to: '/gradient', label: 'CSS Gradient Generator' },
+        { to: '/gradient/guide-oklch', label: 'OKLCH Gradient Guide' },
+        { to: '/gradient/ui-gradients', label: 'UI Gradients' },
+      ]),
+  );
+}
+
 /** Build the crawler-visible body for a QR use-case landing page. */
 export function qrUseCaseBody(uc) {
   const toolLink = `/qr?type=${uc.qrType}`;
