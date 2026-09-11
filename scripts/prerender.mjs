@@ -1555,12 +1555,20 @@ const PRIORITY_MAP = {
 
 function routePriority(r) {
   if (PRIORITY_MAP[r]) return PRIORITY_MAP[r];
-  if (r.startsWith('/blog/page/') || r === '/blog') return '0.6';
-  return '0.8';
+  // Tiered priority so Google spends limited crawl budget on money pages first
+  // rather than treating every URL as equally important.
+  if (r.startsWith('/color/')) return '0.4';              // thin utility pages
+  if (r.startsWith('/gradient/web-gradients/')) return '0.4';
+  if (r.startsWith('/blog/page/')) return '0.4';          // paginated index pages
+  if (r.startsWith('/qr-code-for/')) return '0.7';        // use-case landing pages
+  if (r.startsWith('/blog/')) return '0.7';               // individual blog posts
+  return '0.8';                                           // core tool/guide pages
 }
 
 function routeChangefreq(r) {
-  if (['/'].includes(r) || ['/qr', '/signatures', '/palette', '/invoice', '/gradient'].includes(r)) return 'weekly';
+  if (r === '/' || ['/qr', '/signatures', '/palette', '/invoice', '/gradient'].includes(r)) return 'weekly';
+  // Thin programmatic pages rarely change — say so, so Google recrawls them less.
+  if (r.startsWith('/color/') || r.startsWith('/gradient/web-gradients/')) return 'yearly';
   return 'monthly';
 }
 
