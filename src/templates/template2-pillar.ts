@@ -13,12 +13,12 @@ function renderSocials(data: SignatureData): string {
   return entries.map(([platform, url]) => getSocialIconHtml(platform as SocialPlatform, url, data.accentColor, 18)).join('');
 }
 
-function renderDivider(data: SignatureData, cols: number): string {
+function renderDivider(data: SignatureData): string {
   const color = data.accentColor;
   switch (data.dividerStyle) {
-    case 'line': return `<tr><td colspan="${cols}" style="padding:14px 0;"><table cellpadding="0" cellspacing="0" border="0" width="100%" role="presentation"><tr><td style="border-top:1px solid ${color}; opacity:0.25;"></td></tr></table></td></tr>`;
-    case 'dots': return `<tr><td colspan="${cols}" style="padding:14px 0;color:${color};opacity:0.35;font-size:12px;letter-spacing:4px;">&#8226; &#8226; &#8226; &#8226; &#8226;</td></tr>`;
-    case 'space': return `<tr><td colspan="${cols}" style="padding:16px 0;"></td></tr>`;
+    case 'line': return `<tr><td style="padding:14px 0;"><table cellpadding="0" cellspacing="0" border="0" width="100%" role="presentation"><tr><td style="border-top:1px solid ${color}; opacity:0.25;"></td></tr></table></td></tr>`;
+    case 'dots': return `<tr><td style="padding:14px 0;color:${color};opacity:0.35;font-size:12px;letter-spacing:4px;">&#8226; &#8226; &#8226; &#8226; &#8226;</td></tr>`;
+    case 'space': return `<tr><td style="padding:16px 0;"></td></tr>`;
     default: return '';
   }
 }
@@ -56,9 +56,10 @@ export function renderPillar(data: SignatureData): string {
 
   const socialsHtml = renderSocials(data);
   const logo = logoImg(data, 44);
-  const cols = logo ? 4 : 3;
 
   return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="font-family:${ff};font-size:${fs};color:#333333;line-height:1.4;max-width:500px;">
+  <tr><td>
+  <table cellpadding="0" cellspacing="0" border="0" role="presentation">
   <tr>
     ${logo ? `<td style="vertical-align:middle;padding-right:14px;padding-bottom:4px;">${logo}</td>` : ''}
     <td style="vertical-align:middle;padding-bottom:4px;">
@@ -78,9 +79,11 @@ export function renderPillar(data: SignatureData): string {
       </table>
     </td>
   </tr>
-  ${renderDivider(data, cols)}
-  ${contactItems.length > 0 ? `<tr><td colspan="${cols}" style="padding-top:4px;"><table cellpadding="0" cellspacing="0" border="0" role="presentation"><tr>${contactItems.join('')}</tr></table></td></tr>` : ''}
-  ${data.address ? `<tr><td colspan="${cols}" style="padding-top:8px;font-size:12px;color:#888888;font-family:${ff};line-height:1.4;">${data.address}</td></tr>` : ''}
-  ${socialsHtml ? `<tr><td colspan="${cols}" style="padding-top:10px;">${socialsHtml}</td></tr>` : ''}
+  </table>
+  </td></tr>
+  ${renderDivider(data)}
+  ${contactItems.length > 0 ? `<tr><td style="padding-top:4px;"><table cellpadding="0" cellspacing="0" border="0" role="presentation"><tr>${contactItems.join('')}</tr></table></td></tr>` : ''}
+  ${data.address ? `<tr><td style="padding-top:8px;font-size:12px;color:#888888;font-family:${ff};line-height:1.4;">${data.address}</td></tr>` : ''}
+  ${socialsHtml ? `<tr><td style="padding-top:10px;">${socialsHtml}</td></tr>` : ''}
 </table>`;
 }

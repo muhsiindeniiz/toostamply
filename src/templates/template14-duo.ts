@@ -1,5 +1,5 @@
 import type { SignatureData } from '@/types/signature';
-import { companyLine, contactBlock, contactItems, fontSize, fontStack, iconRow, logoOrMonogram, socialEntries, socialIcons, table } from './shared';
+import { companyLine, contactBlock, contactItems, fontSize, fontStack, iconRow, isWideLogo, logoOrMonogram, socialEntries, socialIcons, table } from './shared';
 
 /** Two columns split by an accent rule: brand (logo + socials) left, person right */
 export function renderDuo(data: SignatureData): string {
@@ -7,7 +7,7 @@ export function renderDuo(data: SignatureData): string {
   const ff = fontStack(data);
   const color = data.accentColor;
 
-  const mark = logoOrMonogram(data, 60, ff);
+  const mark = logoOrMonogram(data, isWideLogo(data) ? 40 : 60, ff);
   const items = contactItems(data, ff);
   const socials = socialIcons(data, color, 16);
   // A short icon row fits under the logo; a long one would widen the brand column too much

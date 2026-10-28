@@ -1,6 +1,8 @@
 import type { SignatureData } from '@/types/signature';
 import { FONT_OPTIONS } from '@/types/signature';
-import { templateNames } from '@/templates/index';
+import { renderSignature, templateNames, TEMPLATE_IDS } from '@/templates/index';
+import { previewData } from '@/templates/sampleData';
+import { TemplateThumbnail } from './TemplateThumbnail';
 import { Label } from '@/components/ui/label';
 import { Button } from '@/components/ui/button';
 import {
@@ -18,8 +20,6 @@ interface DesignSectionProps {
   onUpdate: (updates: Partial<SignatureData>) => void;
 }
 
-const TEMPLATE_IDS = [1, 2, 3, 4, 5, 6] as const;
-
 const FONT_SIZE_OPTIONS = [
   { value: 'sm' as const, label: 'Small', size: '13px' },
   { value: 'md' as const, label: 'Medium', size: '14px' },
@@ -36,10 +36,11 @@ const DIVIDER_OPTIONS = [
 export function DesignSection({ data, onUpdate }: DesignSectionProps) {
   // Preload all Google Fonts so dropdown items render in their own typeface
   usePreloadAllFonts(FONT_OPTIONS);
+  const thumbData = previewData(data);
 
   return (
     <div className="space-y-6">
-      {/* Template selector */}
+      {/* Template selector — live thumbnails of the user's own details */}
       <div className="space-y-2">
         <Label>Template</Label>
         <div className="grid grid-cols-2 gap-2">
@@ -50,16 +51,16 @@ export function DesignSection({ data, onUpdate }: DesignSectionProps) {
               <button
                 key={id}
                 type="button"
-                className={`rounded-lg border p-3 text-left transition-all ${
+                title={tmpl.description}
+                className={`rounded-lg border p-1.5 text-left transition-all cursor-pointer ${
                   isActive
                     ? 'ring-2 ring-primary border-primary'
                     : 'hover:border-foreground/20'
                 }`}
                 onClick={() => onUpdate({ template: id })}
               >
-                <div className="text-xs text-muted-foreground">Template {id}</div>
-                <div className="text-sm font-medium">{tmpl.name}</div>
-                <div className="text-xs text-muted-foreground mt-0.5">{tmpl.description}</div>
+                <TemplateThumbnail html={renderSignature({ ...thumbData, template: id })} />
+                <div className="px-1 pt-1.5 pb-0.5 text-xs font-medium">{tmpl.name}</div>
               </button>
             );
           })}

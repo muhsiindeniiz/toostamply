@@ -6,6 +6,7 @@ import {
   AccordionTrigger,
 } from '@/components/ui/accordion';
 import { PersonalSection } from './PersonalSection';
+import { LogoSection } from './LogoSection';
 import { ContactSection } from './ContactSection';
 import { SocialSection } from './SocialSection';
 import { DesignSection } from './DesignSection';
@@ -16,7 +17,7 @@ interface SignatureFormProps {
   onUpdateSocial: (platform: SocialPlatform, value: string) => void;
 }
 
-const SECTIONS = ['personal', 'contact', 'social', 'design'];
+const SECTIONS = ['personal', 'logo', 'contact', 'social', 'design'];
 
 export function SignatureForm({ data, onUpdate, onUpdateSocial }: SignatureFormProps) {
   return (
@@ -25,6 +26,13 @@ export function SignatureForm({ data, onUpdate, onUpdateSocial }: SignatureFormP
         <AccordionTrigger>Personal Info</AccordionTrigger>
         <AccordionContent>
           <PersonalSection data={data} onUpdate={onUpdate} />
+        </AccordionContent>
+      </AccordionItem>
+
+      <AccordionItem value="logo">
+        <AccordionTrigger>Logo</AccordionTrigger>
+        <AccordionContent>
+          <LogoSection data={data} onUpdate={onUpdate} />
         </AccordionContent>
       </AccordionItem>
 

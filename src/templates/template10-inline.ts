@@ -8,7 +8,7 @@ export function renderInline(data: SignatureData): string {
   const color = data.accentColor;
 
   const logo = logoImg(data, 40);
-  const items = contactItems(data, ff, '#555555', color, '12px');
+  const items = contactItems(data, ff, '#555555', color, '12px').filter(i => i.kind !== 'address');
   const socials = socialIcons(data, color, 14);
   const role = [data.jobTitle, companyLine(data, ', ')].filter(Boolean).join(' &middot; ');
   const sep = `<span style="color:${color};padding:0 6px;">&middot;</span>`;
@@ -27,6 +27,7 @@ export function renderInline(data: SignatureData): string {
           <span style="font-size:15px;font-weight:bold;color:#1a1a1a;">${data.fullName}</span>${role ? `<span style="font-size:12px;color:#888888;padding-left:8px;">${role}</span>` : ''}
         </td></tr>
         ${items.length ? `<tr><td style="padding-top:3px;font-size:12px;font-family:${ff};line-height:1.5;">${inlineContacts(items, sep)}</td></tr>` : ''}
+        ${data.address ? `<tr><td style="padding-top:2px;font-size:11px;color:#999999;font-family:${ff};line-height:1.4;">${data.address}</td></tr>` : ''}
         ${socials ? `<tr><td style="padding-top:5px;">${socials}</td></tr>` : ''}
       </table>
     </td>

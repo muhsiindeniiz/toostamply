@@ -69,6 +69,10 @@ const LOGO_SCALE = { sm: 0.75, md: 1, lg: 1.3 } as const;
 
 export const hasLogo = (data: SignatureData) => data.logoUrl.trim() !== '';
 
+/** Wordmark-style logos read better stacked above the name than squeezed into a side column */
+export const isWideLogo = (data: SignatureData) =>
+  hasLogo(data) && data.logoShape !== 'circle' && data.logoHeight > 0 && data.logoWidth / data.logoHeight >= 1.6;
+
 /**
  * Fit the logo into a box. `box` is the template's base logo height; wide
  * logos may grow horizontally up to ~2.6× that so wordmarks stay legible.
@@ -135,13 +139,14 @@ export interface ContactItem {
  * `linkColor` for the website (the one link worth highlighting).
  */
 export function contactItems(data: SignatureData, ff: string, textColor = '#555555', linkColor = data.accentColor, size = '12px'): ContactItem[] {
-  const base = `color:${textColor};font-size:${size};font-family:${ff}`;
+  // nowrap keeps each value whole; inline layouts still wrap between items
+  const base = `color:${textColor};font-size:${size};font-family:${ff};white-space:nowrap`;
   const items: ContactItem[] = [];
   if (data.email) items.push({ kind: 'email', html: `<a href="mailto:${attr(data.email)}" style="${base};text-decoration:none;">${data.email}</a>` });
   if (data.phone) items.push({ kind: 'phone', html: phoneLinkHtml(data.phone, base) });
   if (data.mobile) items.push({ kind: 'mobile', html: phoneLinkHtml(data.mobile, base) });
-  if (data.website) items.push({ kind: 'website', html: `<a href="${attr(websiteHref(data.website))}" target="_blank" rel="noopener noreferrer" style="color:${linkColor};font-size:${size};font-family:${ff};text-decoration:none;">${websiteLabel(data.website)}</a>` });
-  if (data.address) items.push({ kind: 'address', html: `<span style="${base};">${data.address}</span>` });
+  if (data.website) items.push({ kind: 'website', html: `<a href="${attr(websiteHref(data.website))}" target="_blank" rel="noopener noreferrer" style="color:${linkColor};font-size:${size};font-family:${ff};white-space:nowrap;text-decoration:none;">${websiteLabel(data.website)}</a>` });
+  if (data.address) items.push({ kind: 'address', html: `<span style="color:${textColor};font-size:${size};font-family:${ff};">${data.address}</span>` });
   return items;
 }
 
