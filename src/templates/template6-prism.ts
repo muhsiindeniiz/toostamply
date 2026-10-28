@@ -2,6 +2,7 @@ import type { SignatureData, SocialPlatform } from '@/types/signature';
 import { getFontOption } from '@/types/signature';
 import { getSocialIconHtml } from './socialIcons';
 import { phoneLinkHtml } from '@/lib/utils';
+import { logoImg } from './shared';
 
 const fontSize = (data: SignatureData) => ({ sm: '13px', md: '14px', lg: '15px' }[data.fontSize]);
 const fontStack = (data: SignatureData) => { const f = getFontOption(data.fontFamily); return `'${f.name}', ${f.fallback}`; };
@@ -39,6 +40,7 @@ export function renderPrism(data: SignatureData): string {
   const socialsHtml = renderSocials(data);
 
   const hasContact = leftContact.length > 0 || rightContact.length > 0;
+  const logo = logoImg(data, 44);
 
   return `<!--[if mso]><table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border:1px solid ${color};border-radius:8px;mso-border-radius:8px;"><tr><td style="padding:16px;"><![endif]-->
 <!--[if !mso]><!--><table cellpadding="0" cellspacing="0" border="0" role="presentation" style="font-family:${ff};font-size:${fs};color:#333333;line-height:1.4;max-width:500px;border:1px solid ${color};border-radius:8px;overflow:hidden;">
@@ -47,10 +49,14 @@ export function renderPrism(data: SignatureData): string {
       <table cellpadding="0" cellspacing="0" border="0" role="presentation" width="100%">
         <tr>
           <td colspan="2">
+            <table cellpadding="0" cellspacing="0" border="0" role="presentation"><tr>
+            ${logo ? `<td style="vertical-align:middle;padding-right:14px;">${logo}</td>` : ''}
+            <td style="vertical-align:middle;">
             <table cellpadding="0" cellspacing="0" border="0" role="presentation">
               <tr><td style="font-size:18px;font-weight:bold;color:#1a1a1a;font-family:${ff};padding-bottom:4px;white-space:nowrap;">${data.fullName}</td></tr>
               ${data.jobTitle ? `<tr><td style="font-size:${fs};color:${color};font-family:${ff};">${data.jobTitle}${data.company ? ` &middot; <span style="color:#888888;">${data.company}</span>` : ''}${data.department ? ` <span style="color:#aaaaaa;">&middot; ${data.department}</span>` : ''}</td></tr>` : (data.company ? `<tr><td style="font-size:${fs};color:#888888;font-family:${ff};">${data.company}${data.department ? ` &middot; ${data.department}` : ''}</td></tr>` : '')}
             </table>
+            </td></tr></table>
           </td>
         </tr>
         ${renderDivider(data)}

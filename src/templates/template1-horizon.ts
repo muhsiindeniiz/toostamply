@@ -2,6 +2,7 @@ import type { SignatureData, SocialPlatform } from '@/types/signature';
 import { getFontOption } from '@/types/signature';
 import { getSocialIconHtml } from './socialIcons';
 import { phoneLinkHtml } from '@/lib/utils';
+import { logoImg } from './shared';
 
 const fontSize = (data: SignatureData) => ({ sm: '13px', md: '14px', lg: '15px' }[data.fontSize]);
 const fontStack = (data: SignatureData) => { const f = getFontOption(data.fontFamily); return `'${f.name}', ${f.fallback}`; };
@@ -28,6 +29,8 @@ export function renderHorizon(data: SignatureData): string {
   const socialsHtml = renderSocials(data);
 
   const rightContent = contactLines.map(line => `<tr><td style="padding:4px 0;line-height:1.4;">${line}</td></tr>`).join('');
+  const logo = logoImg(data, 44);
+  const hasRight = rightContent !== '' || socialsHtml !== '';
 
   return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="font-family:${ff};font-size:${fs};color:#333333;line-height:1.4;max-width:500px;">
   <tr>
@@ -37,18 +40,19 @@ export function renderHorizon(data: SignatureData): string {
           <td style="width:4px;background-color:${color};border-radius:2px;" width="4"></td>
           <td style="padding-left:16px;vertical-align:top;">
             <table cellpadding="0" cellspacing="0" border="0" role="presentation">
+              ${logo ? `<tr><td style="padding-bottom:10px;">${logo}</td></tr>` : ''}
               <tr><td style="font-size:18px;font-weight:bold;color:#1a1a1a;font-family:${ff};padding-bottom:4px;white-space:nowrap;">${data.fullName}</td></tr>
               ${data.jobTitle ? `<tr><td style="font-size:13px;color:${color};font-family:${ff};padding-bottom:2px;line-height:1.4;">${data.jobTitle}</td></tr>` : ''}
               ${data.company ? `<tr><td style="font-size:13px;color:#888888;font-family:${ff};line-height:1.4;">${data.company}${data.department ? ` &middot; ${data.department}` : ''}</td></tr>` : ''}
             </table>
           </td>
-          <td style="width:24px;" width="24"></td>
+          ${hasRight ? `<td style="width:24px;" width="24"></td>
           <td style="vertical-align:top;padding-left:16px;">
             <table cellpadding="0" cellspacing="0" border="0" role="presentation">
               ${rightContent}
               ${socialsHtml ? `<tr><td style="padding-top:8px;">${socialsHtml}</td></tr>` : ''}
             </table>
-          </td>
+          </td>` : ''}
         </tr>
       </table>
     </td>

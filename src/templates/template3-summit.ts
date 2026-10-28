@@ -2,6 +2,7 @@ import type { SignatureData, SocialPlatform } from '@/types/signature';
 import { getFontOption } from '@/types/signature';
 import { getSocialIconHtml } from './socialIcons';
 import { phoneLinkHtml } from '@/lib/utils';
+import { logoImg } from './shared';
 
 const fontSize = (data: SignatureData) => ({ sm: '13px', md: '14px', lg: '15px' }[data.fontSize]);
 const fontStack = (data: SignatureData) => { const f = getFontOption(data.fontFamily); return `'${f.name}', ${f.fallback}`; };
@@ -28,17 +29,25 @@ export function renderSummit(data: SignatureData): string {
   if (data.address) rightItems.push(`<tr><td style="font-size:12px;color:#555555;font-family:${ff};padding:4px 0;line-height:1.4;">${data.address}</td></tr>`);
 
   const socialsHtml = renderSocials(data);
+  const logo = logoImg(data, 38);
+  const hasContact = leftItems.length > 0 || rightItems.length > 0;
 
   return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="font-family:${ff};font-size:${fs};color:#333333;line-height:1.4;max-width:500px;border-collapse:collapse;">
   <tr>
     <td style="background-color:${color};padding:16px 20px;border-radius:4px 4px 0 0;" colspan="2">
+      <table cellpadding="0" cellspacing="0" border="0" role="presentation" width="100%">
+        <tr><td style="vertical-align:middle;">
       <table cellpadding="0" cellspacing="0" border="0" role="presentation">
         <tr><td style="font-size:20px;font-weight:bold;color:#ffffff;font-family:${ff};padding-bottom:4px;line-height:1.3;white-space:nowrap;">${data.fullName}</td></tr>
         ${data.jobTitle ? `<tr><td style="font-size:13px;color:rgba(255,255,255,0.8);font-family:${ff};line-height:1.4;">${data.jobTitle}${data.company ? ` at ${data.company}` : ''}${data.department ? ` &middot; ${data.department}` : ''}</td></tr>` : (data.company ? `<tr><td style="font-size:13px;color:rgba(255,255,255,0.8);font-family:${ff};line-height:1.4;">${data.company}${data.department ? ` &middot; ${data.department}` : ''}</td></tr>` : '')}
       </table>
+        </td>
+        ${logo ? `<td style="vertical-align:middle;text-align:right;padding-left:16px;" align="right"><table cellpadding="0" cellspacing="0" border="0" role="presentation" align="right" style="background-color:#ffffff;border-radius:6px;"><tr><td style="padding:6px;">${logo}</td></tr></table></td>` : ''}
+        </tr>
+      </table>
     </td>
   </tr>
-  <tr>
+  ${hasContact ? `<tr>
     <td colspan="2" style="padding:14px 20px 0 20px;">
       <table cellpadding="0" cellspacing="0" border="0" width="100%" role="presentation">
         <tr>
@@ -47,7 +56,7 @@ export function renderSummit(data: SignatureData): string {
         </tr>
       </table>
     </td>
-  </tr>
+  </tr>` : ''}
   ${socialsHtml ? `<tr><td colspan="2" style="padding:12px 20px 6px 20px;">${socialsHtml}</td></tr>` : ''}
 </table>`;
 }

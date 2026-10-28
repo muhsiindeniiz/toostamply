@@ -1,6 +1,7 @@
 import type { SignatureData } from '@/types/signature';
 import { getFontOption } from '@/types/signature';
 import { phoneLinkHtml } from '@/lib/utils';
+import { logoImg } from './shared';
 
 const fontSize = (data: SignatureData) => ({ sm: '13px', md: '14px', lg: '15px' }[data.fontSize]);
 const fontStack = (data: SignatureData) => { const f = getFontOption(data.fontFamily); return `'${f.name}', ${f.fallback}`; };
@@ -55,7 +56,10 @@ export function renderThread(data: SignatureData): string {
     ? `<tr><td style="font-size:11px;font-family:${ff};padding-top:8px;line-height:1.4;">${socialEntries.map(([platform, url]) => `<a href="${url}" target="_blank" rel="noopener noreferrer" style="color:${color};text-decoration:none;margin-right:12px;">${platformLabels[platform] || platform}</a>`).join('')}</td></tr>`
     : '';
 
+  const logo = logoImg(data, 32);
+
   return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="font-family:${ff};font-size:${fs};color:#333333;line-height:1.4;max-width:500px;">
+  ${logo ? `<tr><td style="padding-bottom:10px;">${logo}</td></tr>` : ''}
   <tr><td style="font-size:18px;font-weight:bold;color:#1a1a1a;font-family:${ff};white-space:nowrap;">${data.fullName}</td></tr>
   ${renderDivider(data)}
   ${titleLine}

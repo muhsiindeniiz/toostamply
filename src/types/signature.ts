@@ -1,3 +1,10 @@
+export const TEMPLATE_IDS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14] as const;
+export type TemplateId = typeof TEMPLATE_IDS[number];
+
+export function isTemplateId(value: unknown): value is TemplateId {
+  return TEMPLATE_IDS.includes(value as TemplateId);
+}
+
 export interface SignatureData {
   fullName: string;
   jobTitle: string;
@@ -8,7 +15,14 @@ export interface SignatureData {
   mobile: string;
   website: string;
   address: string;
-  template: 1 | 2 | 3 | 4 | 5 | 6;
+  /** Hosted image URL or an embedded data: URL from an upload */
+  logoUrl: string;
+  /** Natural pixel size of the logo, used to emit explicit width/height for Outlook */
+  logoWidth: number;
+  logoHeight: number;
+  logoSize: 'sm' | 'md' | 'lg';
+  logoShape: 'square' | 'rounded' | 'circle';
+  template: TemplateId;
   accentColor: string;
   fontFamily: string;
   fontSize: 'sm' | 'md' | 'lg';
@@ -37,6 +51,11 @@ export const defaultSignatureData: SignatureData = {
   mobile: '',
   website: '',
   address: '',
+  logoUrl: '',
+  logoWidth: 0,
+  logoHeight: 0,
+  logoSize: 'md',
+  logoShape: 'rounded',
   template: 1,
   accentColor: '#2563EB',
   fontFamily: 'Inter',

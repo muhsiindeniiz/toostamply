@@ -2,6 +2,7 @@ import type { SignatureData, SocialPlatform } from '@/types/signature';
 import { getFontOption } from '@/types/signature';
 import { getSocialIconHtml } from './socialIcons';
 import { phoneLinkHtml } from '@/lib/utils';
+import { logoImg } from './shared';
 
 const fontSize = (data: SignatureData) => ({ sm: '13px', md: '14px', lg: '15px' }[data.fontSize]);
 const fontStack = (data: SignatureData) => { const f = getFontOption(data.fontFamily); return `'${f.name}', ${f.fallback}`; };
@@ -41,10 +42,13 @@ export function renderStudio(data: SignatureData): string {
     </tr>`;
   }).join('');
 
+  const logo = logoImg(data, 36);
+
   return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="font-family:${ff};font-size:${fs};color:#333333;line-height:1.4;max-width:500px;">
   <tr>
     <td style="background-color:${color};padding:20px 18px;vertical-align:top;width:170px;border-radius:4px 0 0 4px;" width="170">
       <table cellpadding="0" cellspacing="0" border="0" role="presentation">
+        ${logo ? `<tr><td style="padding-bottom:14px;"><table cellpadding="0" cellspacing="0" border="0" role="presentation" style="background-color:#ffffff;border-radius:6px;"><tr><td style="padding:6px;">${logo}</td></tr></table></td></tr>` : ''}
         <tr><td style="font-size:18px;font-weight:bold;color:#ffffff;font-family:${ff};padding-bottom:6px;line-height:1.3;white-space:nowrap;">${data.fullName}</td></tr>
         ${data.jobTitle ? `<tr><td style="font-size:12px;color:rgba(255,255,255,0.8);font-family:${ff};padding-bottom:4px;line-height:1.4;">${data.jobTitle}</td></tr>` : ''}
         ${data.company ? `<tr><td style="font-size:11px;color:rgba(255,255,255,0.65);font-family:${ff};line-height:1.4;">${data.company}${data.department ? ` &middot; ${data.department}` : ''}</td></tr>` : ''}
