@@ -6,9 +6,10 @@ import { useSignatureData } from '@/hooks/useSignatureData';
 import { SignatureForm } from '@/components/form/SignatureForm';
 import { SignaturePreview } from '@/components/preview/SignaturePreview';
 import { CopyButtons } from '@/components/preview/CopyButtons';
-import { renderSignature, templateNames } from '@/templates/index';
+import { renderSignature, templateNames, TEMPLATE_IDS } from '@/templates/index';
+import { previewData } from '@/templates/sampleData';
 import { seoData } from '@/lib/seoData';
-import type { SignatureData } from '@/types/signature';
+import { isTemplateId } from '@/types/signature';
 
 const jsonLd = [
   {
@@ -28,7 +29,7 @@ const jsonLd = [
       availability: 'https://schema.org/InStock',
     },
     featureList: [
-      '6 professional email signature templates',
+      '14 professional email signature templates',
       'Custom accent colors and fonts',
       'Social media icons (LinkedIn, Twitter, GitHub, Instagram and more)',
       'One-click copy for Gmail, Outlook, and Apple Mail',
@@ -86,7 +87,7 @@ const jsonLd = [
         name: 'How many email signature templates are there?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'There are 6 professional email signature templates: Horizon (modern minimal), Pillar (classic professional), Summit (bold executive), Studio (creative split), Thread (ultra minimal), and Prism (rounded card). All templates are fully customizable.',
+          text: 'There are 14 professional email signature templates: Horizon (modern minimal), Pillar (classic professional), Summit (bold executive), Studio (creative split), Thread (ultra minimal), Prism (rounded card), Badge (logo or monogram), Meridian (corporate grid), Beacon (accent strip header), Inline (compact), Axis (centered), Regent (executive), Halo (tinted card), and Duo (brand and person columns). All templates support a company logo and are fully customizable.',
         },
       },
       {
@@ -117,37 +118,6 @@ const jsonLd = [
   },
 ];
 
-const sampleData: SignatureData = {
-  fullName: 'Alex Morgan',
-  jobTitle: 'Senior Product Designer',
-  company: 'Studio Collective',
-  department: '',
-  email: 'alex@studiocollective.co',
-  phone: '+1 (415) 555-0123',
-  mobile: '',
-  website: 'studiocollective.co',
-  address: '',
-  template: 1,
-  accentColor: '#2563EB',
-  fontFamily: 'Inter',
-  fontSize: 'md',
-  dividerStyle: 'line',
-  socials: {
-    linkedin: '#',
-    twitter: '#',
-    github: '',
-    instagram: '',
-    youtube: '',
-    facebook: '',
-    tiktok: '',
-    dribbble: '',
-    behance: '',
-    medium: '',
-  },
-};
-
-const templateIds = [1, 2, 3, 4, 5, 6] as const;
-
 export default function HomePage() {
   const [searchParams] = useSearchParams();
   const { data, updateData, updateSocial } = useSignatureData();
@@ -157,8 +127,8 @@ export default function HomePage() {
     const template = searchParams.get('template');
     if (template) {
       const num = parseInt(template, 10);
-      if (num >= 1 && num <= 6) {
-        updateData({ template: num as 1 | 2 | 3 | 4 | 5 | 6 });
+      if (isTemplateId(num)) {
+        updateData({ template: num });
         setShowTemplates(false);
       }
     }
@@ -166,6 +136,7 @@ export default function HomePage() {
 
   const html = renderSignature(data);
   const isEmpty = !data.fullName.trim();
+  const galleryData = previewData(data);
 
   return (
     <>
@@ -227,7 +198,7 @@ export default function HomePage() {
               Works with <Link to="/how-to-add-to-gmail" className="text-primary hover:underline">Gmail</Link>,{' '}
               <Link to="/how-to-add-to-outlook" className="text-primary hover:underline">Outlook</Link>, and{' '}
               <Link to="/how-to-add-to-apple-mail" className="text-primary hover:underline">Apple Mail</Link>.
-              Choose from 6 professional email signature templates, pick your brand color and font, add social media icons, then copy with one click.
+              Choose from {TEMPLATE_IDS.length} professional email signature templates, add your company logo, pick your brand color and font, add social media icons, then copy with one click.
             </p>
           </div>
         </div>
@@ -241,13 +212,13 @@ export default function HomePage() {
               Email Signature Templates
             </h2>
             <p className="mt-3 text-lg text-muted-foreground max-w-2xl mx-auto">
-              Choose from 6 free professional designs. Click to start editing.
+              Choose from {TEMPLATE_IDS.length} free professional designs, previewed with your details. Click to start editing.
             </p>
           </div>
 
           <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-            {templateIds.map((id) => {
-              const preview = { ...sampleData, template: id };
+            {TEMPLATE_IDS.map((id) => {
+              const preview = { ...galleryData, template: id };
               const previewHtml = renderSignature(preview);
               const info = templateNames[id];
 
@@ -319,7 +290,7 @@ export default function HomePage() {
             </h2>
             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {[
-                { title: '6 Professional Templates', body: 'Choose from Horizon, Pillar, Summit, Studio, Thread, and Prism — modern designs that work in every email client.' },
+                { title: '14 Professional Templates', body: 'Choose from Horizon, Pillar, Summit, Studio, Thread, Prism, Badge, Meridian, Beacon, Inline, Axis, Regent, Halo, and Duo — modern designs with logo support that work in every email client.' },
                 { title: 'Works with Gmail & Outlook', body: 'One-click copy optimized for Gmail, Outlook (with MSO styles), and Apple Mail. No manual HTML editing needed.' },
                 { title: 'Social Media Icons', body: 'Add LinkedIn, Twitter/X, GitHub, Instagram, YouTube, Facebook, TikTok, Dribbble, Behance, and Medium icons.' },
                 { title: 'Custom Colors & Fonts', body: 'Pick any brand color and choose from 11 fonts including Inter, Roboto, Montserrat, Georgia, and Playfair Display.' },
@@ -395,7 +366,7 @@ export default function HomePage() {
                 },
                 {
                   q: 'How many email signature templates are available?',
-                  a: 'There are 6 templates: Horizon (modern minimal with vertical accent bar), Pillar (classic professional with clean dividers), Summit (bold executive with color header), Studio (creative split with accent sidebar), Thread (ultra minimal single-column), and Prism (rounded card with structured layout).',
+                  a: 'There are 14 templates: Horizon (modern minimal with vertical accent bar), Pillar (classic professional with clean dividers), Summit (bold executive with color header), Studio (creative split with accent sidebar), Thread (ultra minimal single-column), Prism (rounded card with structured layout), Badge (logo or monogram beside icon contacts), Meridian (corporate grid with logo), Beacon (accent strip header), Inline (compact three-line), Axis (centered), Regent (executive with labelled details), Halo (tinted card with social badges), and Duo (brand column and person column). Every template can include your company logo.',
                 },
                 {
                   q: 'Can I use a custom brand color?',

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { seoData } from '@/lib/seoData';
+import { TEMPLATE_IDS, templateNames } from '@/templates/index';
 
 const jsonLd = [
   {
@@ -107,22 +108,15 @@ export default function EmailSignatureGeneratorPage() {
 
         {/* Template previews */}
         <section className="mb-16">
-          <h2 className="text-2xl font-bold mb-2 text-center">6 Professional Email Signature Templates</h2>
+          <h2 className="text-2xl font-bold mb-2 text-center">{TEMPLATE_IDS.length} Professional Email Signature Templates</h2>
           <p className="text-center text-muted-foreground mb-8">
-            Every template is fully customizable — change colors, fonts, and social icons to match your brand.
+            Every template is fully customizable — add your logo, change colors, fonts, and social icons to match your brand.
           </p>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {[
-              { name: 'Horizon', desc: 'Modern minimal with vertical accent bar. Clean and contemporary.' },
-              { name: 'Pillar', desc: 'Classic professional with clean dividers. Timeless and corporate.' },
-              { name: 'Summit', desc: 'Bold executive with a color header block. Authoritative and strong.' },
-              { name: 'Studio', desc: 'Creative split with accent sidebar. Perfect for designers and creatives.' },
-              { name: 'Thread', desc: 'Ultra minimal single-column. Simple, elegant, distraction-free.' },
-              { name: 'Prism', desc: 'Rounded card with structured layout. Modern and approachable.' },
-            ].map(({ name, desc }) => (
+            {TEMPLATE_IDS.map((id) => ({ id, ...templateNames[id] })).map(({ id, name, description: desc }) => (
               <Link
-                key={name}
-                to={`/signatures?template=${['Horizon','Pillar','Summit','Studio','Thread','Prism'].indexOf(name) + 1}`}
+                key={id}
+                to={`/signatures?template=${id}`}
                 className="group rounded-xl border bg-card p-5 hover:border-primary/40 hover:shadow-md transition-all"
               >
                 <div className="font-semibold mb-1 group-hover:text-primary transition-colors">{name}</div>

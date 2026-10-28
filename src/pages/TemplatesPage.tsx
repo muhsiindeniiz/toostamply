@@ -1,39 +1,8 @@
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
-import { renderSignature, templateNames } from '@/templates/index';
+import { renderSignature, templateNames, TEMPLATE_IDS } from '@/templates/index';
+import { sampleSignatureData } from '@/templates/sampleData';
 import { seoData } from '@/lib/seoData';
-import type { SignatureData } from '@/types/signature';
-
-const sampleData: SignatureData = {
-  fullName: 'Alex Morgan',
-  jobTitle: 'Senior Product Designer',
-  company: 'Studio Collective',
-  department: '',
-  email: 'alex@studiocollective.co',
-  phone: '+1 (415) 555-0123',
-  mobile: '',
-  website: 'studiocollective.co',
-  address: '',
-  template: 1,
-  accentColor: '#2563EB',
-  fontFamily: 'Inter',
-  fontSize: 'md',
-  dividerStyle: 'line',
-  socials: {
-    linkedin: '#',
-    twitter: '#',
-    github: '',
-    instagram: '',
-    youtube: '',
-    facebook: '',
-    tiktok: '',
-    dribbble: '',
-    behance: '',
-    medium: '',
-  },
-};
-
-const templateIds = [1, 2, 3, 4, 5, 6] as const;
 
 export default function TemplatesPage() {
   return (
@@ -50,13 +19,13 @@ export default function TemplatesPage() {
             Email Signature Templates
           </h1>
           <p className="mt-3 text-lg text-muted-foreground max-w-2xl mx-auto">
-            Choose from 6 free professional designs. Fully customizable, no signup required.
+            Choose from {TEMPLATE_IDS.length} free professional designs with logo support. Fully customizable, no signup required.
           </p>
         </div>
 
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-          {templateIds.map((id) => {
-            const data = { ...sampleData, template: id };
+          {TEMPLATE_IDS.map((id) => {
+            const data = { ...sampleSignatureData, template: id };
             const html = renderSignature(data);
             const info = templateNames[id];
 
