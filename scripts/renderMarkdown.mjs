@@ -204,20 +204,26 @@ export function renderBlogPostBody(post, base) {
   </section>`
       : '';
 
+  const updated = post.updatedAt && post.updatedAt !== post.date ? post.updatedAt : null;
+  const updatedStr = updated
+    ? new Date(`${updated}T00:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
+    : null;
+
   return `
 <main style="max-width:820px;margin:0 auto;padding:48px 24px;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a">
-  <nav style="margin-bottom:16px;font-size:0.85rem;color:#777">
-    <a href="/" style="color:#7c3aed;text-decoration:none">Home</a> ›
-    <a href="/blog" style="color:#7c3aed;text-decoration:none">Blog</a> › <span>${catLabel}</span>
-  </nav>
+  <article>
+  <header>
+  <p style="font-size:0.8rem;color:#7c3aed;font-weight:600;margin:0 0 6px">${catLabel}</p>
   <h1 style="font-size:2.1rem;font-weight:700;line-height:1.2;margin-bottom:12px">${esc(post.title)}</h1>
   <p style="font-size:1.1rem;color:#555;margin-bottom:8px">${esc(post.description)}</p>
-  <p style="font-size:0.85rem;color:#999;margin-bottom:32px">Published ${dateStr} · ${esc(post.readTime)} read</p>
+  <p style="font-size:0.85rem;color:#999;margin-bottom:32px">Published <time datetime="${post.date}">${dateStr}</time>${
+    updatedStr ? ` · Updated <time datetime="${updated}">${updatedStr}</time>` : ''
+  } · ${esc(post.readTime)} read · By TooStamply</p>
+  </header>
   <p style="margin-bottom:32px"><a href="${toolLink.to}" style="display:inline-block;background:#7c3aed;color:#fff;padding:10px 24px;border-radius:9999px;text-decoration:none;font-weight:600">Open the ${toolLink.label} →</a></p>
-  <article>
 ${renderMarkdown(post.content)}
-  </article>
   ${faqHtml}
   <p style="margin-top:40px"><a href="${toolLink.to}" style="display:inline-block;background:#7c3aed;color:#fff;padding:10px 24px;border-radius:9999px;text-decoration:none;font-weight:600">Open the ${toolLink.label} →</a></p>
+  </article>
 </main>`;
 }

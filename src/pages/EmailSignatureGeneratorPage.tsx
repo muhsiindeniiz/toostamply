@@ -40,7 +40,7 @@ const jsonLd = [
         name: 'What is the best free email signature generator?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'TooStamply is one of the best free email signature generators because it requires no signup, adds no watermark, offers 6 professional templates, and generates both Gmail-optimized and Outlook-optimized HTML automatically.',
+          text: 'TooStamply is a free email signature generator: it requires no signup, adds no watermark, offers 14 templates, and generates both Gmail-optimized and Outlook-optimized HTML automatically.',
         },
       },
       {
@@ -48,7 +48,7 @@ const jsonLd = [
         name: 'How do I use the email signature generator?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Enter your name, job title, company, and contact details. Choose one of 6 templates. Pick your brand color and font. Add social media profile URLs. Then click "Copy for Gmail" or "Copy for Outlook" to paste directly into your email client.',
+          text: 'Enter your name, job title, company, and contact details. Choose one of 14 templates. Pick your brand color and font. Add social media profile URLs. Then click "Copy for Gmail" or "Copy for Outlook" to paste directly into your email client.',
         },
       },
       {
@@ -203,7 +203,7 @@ export default function EmailSignatureGeneratorPage() {
               },
               {
                 q: 'What is the best free email signature generator?',
-                a: 'TooStamply is one of the top free email signature generators because it requires no signup, adds no watermark, offers 6 professional templates, custom colors and fonts, and generates both Gmail-optimized and Outlook-optimized HTML automatically.',
+                a: 'TooStamply is a free email signature generator: it requires no signup, adds no watermark, offers 14 templates, custom colors and fonts, and generates both Gmail-optimized and Outlook-optimized HTML automatically.',
               },
               {
                 q: 'How do I create an email signature for Gmail?',

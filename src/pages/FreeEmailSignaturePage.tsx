@@ -20,7 +20,7 @@ const faqJsonLd = {
     {
       '@type': 'Question',
       name: 'Are the free email signature templates really free?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Yes. All 6 templates are completely free. There is no premium tier, no upgrade required, and no hidden cost. You get the same full-featured experience regardless of which template you use.' },
+      acceptedAnswer: { '@type': 'Answer', text: 'Yes. All 14 templates are completely free. There is no premium tier, no upgrade required, and no hidden cost. You get the same full-featured experience regardless of which template you use.' },
     },
     {
       '@type': 'Question',
@@ -120,7 +120,7 @@ export default function FreeEmailSignaturePage() {
           <h2 className="text-2xl font-bold mb-6">Free Email Signature Features</h2>
           <div className="grid gap-6 sm:grid-cols-2">
             {[
-              { title: '6 Free Templates', body: 'Horizon, Pillar, Summit, Studio, Thread, and Prism — professional designs that look great in every email client.' },
+              { title: '14 Free Templates', body: 'Horizon, Pillar, Summit, Studio, Thread, Prism, Badge, Meridian, Beacon, Inline, Axis, Regent, Halo, and Duo — table-based designs tested for Gmail, Outlook, and Apple Mail.' },
               { title: 'Custom Colors', body: 'Use the color picker to set any HEX color as your brand accent. 8 preset swatches included for quick selection.' },
               { title: '11 Font Choices', body: 'Inter, Roboto, Open Sans, Lato, Montserrat, Poppins, Nunito, Raleway, Georgia, Merriweather, and Playfair Display.' },
               { title: '10 Social Media Icons', body: 'LinkedIn, Twitter/X, GitHub, Instagram, YouTube, Facebook, TikTok, Dribbble, Behance, and Medium.' },
@@ -196,7 +196,7 @@ export default function FreeEmailSignaturePage() {
             {[
               {
                 q: 'Are the free email signature templates really free?',
-                a: 'Yes. All 6 templates are completely free. There is no premium tier, no upgrade required, and no hidden cost. You get the same full-featured experience regardless of whether you use one template or all six.',
+                a: 'Yes. All 14 templates are completely free. There is no premium tier, no upgrade required, and no hidden cost. You get the same full-featured experience regardless of whether you use one template or all six.',
               },
               {
                 q: 'Do I need to create an account for a free email signature?',

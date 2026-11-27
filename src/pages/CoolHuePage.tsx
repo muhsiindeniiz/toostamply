@@ -9,14 +9,14 @@ export default function CoolHuePage() {
   return (
     <>
       <Helmet>
-        <title>CoolHue — 120 Cool Color Gradients | TooStamply</title>
-        <meta name="description" content="120 beautiful cool-toned gradients. Copy CSS3 code with one click or download as PNG." />
+        <title>CoolHue — 60 Cool Color Gradients | TooStamply</title>
+        <meta name="description" content="60 beautiful cool-toned gradients. Copy CSS3 code with one click or download as PNG." />
         <link rel="canonical" href="https://www.toostamply.com/gradient/coolhue" />
         <script type="application/ld+json">{JSON.stringify({
           '@context': 'https://schema.org',
           '@type': 'WebApplication',
-          name: 'CoolHue — 120 Cool Color Gradients',
-          description: '120 beautiful cool-toned gradients. Copy CSS3 code with one click or download as PNG.',
+          name: 'CoolHue — 60 Cool Color Gradients',
+          description: '60 beautiful cool-toned gradients. Copy CSS3 code with one click or download as PNG.',
           url: 'https://www.toostamply.com/gradient/coolhue',
           applicationCategory: 'DesignApplication',
           operatingSystem: 'Any',
@@ -28,7 +28,7 @@ export default function CoolHuePage() {
 
       <div className="max-w-7xl mx-auto p-6">
         <h1 className="text-3xl font-bold mb-2">CoolHue</h1>
-        <p className="text-muted-foreground mb-6">120 cool color gradients for your designs</p>
+        <p className="text-muted-foreground mb-6">60 cool color gradients for your designs</p>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
           {coolHueGradients.map((g) => {

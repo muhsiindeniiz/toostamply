@@ -331,10 +331,10 @@ export const guideBodies = {
 export const toolBodies = {
   '/signatures': wrap(
     h1('Free Email Signature Generator') +
-      lead('Create a professional HTML email signature in 60 seconds. 6 templates, custom colors, social icons, and photo upload. One-click copy for Gmail, Outlook, and Apple Mail. Free, no signup, no watermark.') +
+      lead('Create a professional HTML email signature in 60 seconds. 14 templates, custom colors, 10 social networks, and a logo or headshot image. One-click copy for Gmail, Outlook, and Apple Mail. Free, no signup, no watermark.') +
       cta('/signatures', 'Create your email signature') +
       h2('How it works') +
-      ol(['Enter your name, title, company, and contact details.', 'Choose one of 6 professional templates.', 'Customize colors, fonts, and social links.', 'Click "Copy for Gmail" or "Copy for Outlook" and paste into your email client.']) +
+      ol(['Enter your name, title, company, and contact details.', 'Choose one of 14 templates.', 'Customize colors, fonts, and social links.', 'Click "Copy for Gmail" or "Copy for Outlook" and paste into your email client.']) +
       relatedNav([
         { to: '/how-to-add-to-gmail', label: 'Gmail Guide' },
         { to: '/how-to-add-to-outlook', label: 'Outlook Guide' },
@@ -449,12 +449,18 @@ export const toolBodies = {
 };
 
 /** Build a static body for a gradient gallery route. */
-export function galleryBody(route, h1Text, desc) {
+export function galleryBody(route, h1Text, desc, count) {
   return wrap(
     h1(h1Text) +
       lead(desc) +
       cta('/gradient', 'Open the gradient generator') +
       p('Browse the collection below, click any gradient to copy its CSS, and open the generator to build your own linear, radial, conic, mesh, or animated gradient.') +
+      (count
+        ? faqBlock([
+            { q: `How many gradients are in this collection?`, a: `This collection has ${count} ready-made gradients. Each one can be copied as CSS or opened in the generator to customize.` },
+            { q: 'Which formats can I export a gradient to?', a: 'From the generator you can export CSS, Tailwind CSS v3, Tailwind CSS v4, SCSS, SVG, PNG and HTML.' },
+          ])
+        : '') +
       relatedNav([
         { to: '/gradient', label: 'CSS Gradient Generator' },
         { to: '/gradient/guide-oklch', label: 'OKLCH Guide' },
@@ -501,6 +507,15 @@ function colorCmykStr(hex) {
   const c = (1 - rr - k) / (1 - k), m = (1 - gg - k) / (1 - k), y = (1 - bb - k) / (1 - k);
   return `cmyk(${Math.round(c * 100)}%, ${Math.round(m * 100)}%, ${Math.round(y * 100)}%, ${Math.round(k * 100)}%)`;
 }
+function relLum(hex) {
+  const { r, g, b } = hexToRgb(hex);
+  const ch = (v) => { const c = v / 255; return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4; };
+  return 0.2126 * ch(r) + 0.7152 * ch(g) + 0.0722 * ch(b);
+}
+function contrast(hexA, hexB) {
+  const a = relLum(hexA), b = relLum(hexB);
+  return (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+}
 function rot(hex, deg) { const { h, s, l } = hexToHsl(hex); return hslToHex((h + deg + 360) % 360, s, l); }
 
 /** Build the crawler-visible body for a /color/:hex page from a NamedColor. */
@@ -525,7 +540,6 @@ export function colorBody(nc) {
   const chip = (hx) => `<span style="display:inline-block;width:40px;height:40px;border-radius:6px;background:#${hx};border:1px solid rgba(0,0,0,.1);vertical-align:middle;margin-right:6px"></span><code style="font-size:0.85em">#${hx.toUpperCase()}</code>`;
 
   return wrap(
-    `<nav style="margin-bottom:16px;font-size:0.85rem;color:#777"><a href="/color-wheel" style="color:${P};text-decoration:none">Colors</a> › <span>${esc(nc.name)} (${display})</span></nav>` +
       `<div style="background:${display};border-radius:16px;padding:32px;margin:0 0 16px"><h1 style="margin:0;font-size:2rem;font-weight:800;color:${hexToHsl(hex).l > 55 ? '#000' : '#fff'}">${esc(nc.name)}</h1><p style="margin:4px 0 0;font-family:monospace;color:${hexToHsl(hex).l > 55 ? '#000' : '#fff'};opacity:.85">${display} · ${colorRgbStr(hex)} · ${colorHslStr(hex)}</p></div>` +
       p(esc(nc.blurb)) +
       cta('/palette', `Build a palette from ${esc(nc.name)}`) +
@@ -537,6 +551,7 @@ export function colorBody(nc) {
       `<p style="margin:0 0 16px;color:#555"><strong>Triadic:</strong><br>${chip(hex)} ${chip(tri[0])} ${chip(tri[1])}</p>` +
       h2('How to use this color') +
       p(`Copy any code above to use ${esc(nc.name)} in your design. Use the HEX or RGB value for screens and CSS, the CMYK value for print, and the color-scheme swatches to build a matching palette. Every value is exact and copy-ready.`) +
+      colorFaq(nc, display, comp) +
       relatedNav([
         { to: '/palette', label: 'Color Palette Generator' },
         { to: '/color-wheel', label: 'Color Wheel' },
@@ -544,6 +559,22 @@ export function colorBody(nc) {
         { to: '/color-palette-from-image', label: 'Extract Colors from Image' },
       ]),
   );
+}
+
+function colorFaq(nc, display, comp) {
+  const hex = nc.hex;
+  const onWhite = contrast(hex, 'ffffff');
+  const onBlack = contrast(hex, '000000');
+  const text = onWhite >= onBlack ? 'white (#FFFFFF)' : 'black (#000000)';
+  const best = Math.max(onWhite, onBlack).toFixed(2);
+  const level = best >= 7 ? 'passes WCAG AAA' : best >= 4.5 ? 'passes WCAG AA for normal text' : best >= 3 ? 'passes WCAG AA only for large text' : 'does not reach WCAG AA';
+  const { l } = hexToHsl(hex);
+  return faqBlock([
+    { q: `What is the HEX code for ${esc(nc.name)}?`, a: `${esc(nc.name)} is ${display}. In RGB it is ${colorRgbStr(hex)}, in HSL ${colorHslStr(hex)}, and in CMYK ${colorCmykStr(hex)}.` },
+    { q: `What is the complementary color of ${esc(nc.name)}?`, a: `The complementary color of ${display} (opposite on the HSL color wheel) is #${comp.toUpperCase()}.` },
+    { q: `What text color is readable on ${esc(nc.name)}?`, a: `Use ${text} text on ${display}. Its contrast ratio is ${best}:1, which ${level}.` },
+    { q: `Is ${esc(nc.name)} a light or dark color?`, a: `${display} has an HSL lightness of ${Math.round(l)}%, so it is a ${l >= 50 ? 'light' : 'dark'} color.` },
+  ]);
 }
 
 /** A "Popular colors" link block for color hub pages. Pass the namedColors list. */
@@ -562,7 +593,6 @@ export function webGradientBody(g) {
   const colorNames = g.colors.map((c) => c.hex.toUpperCase()).join(', ');
   const desc = g.description || `${g.name} is a linear CSS gradient blending ${colorNames}. Copy the CSS and use it for backgrounds, hero sections, buttons, and cards.`;
   return wrap(
-    `<nav style="margin-bottom:16px;font-size:0.85rem;color:#777"><a href="/gradient" style="color:${P};text-decoration:none">CSS Gradient Generator</a> › <a href="/gradient/web-gradients" style="color:${P};text-decoration:none">Web Gradients</a> › <span>${esc(g.name)}</span></nav>` +
       h1(`${esc(g.name)} Gradient`) +
       `<div style="height:140px;border-radius:14px;background:${css};margin:0 0 16px"></div>` +
       lead(esc(desc)) +
@@ -571,6 +601,10 @@ export function webGradientBody(g) {
       h2('Colors') +
       `<p style="margin:0 0 16px;color:#555">${g.colors.map((c) => `<span style="display:inline-block;width:16px;height:16px;border-radius:4px;background:${c.hex};border:1px solid rgba(0,0,0,.1);vertical-align:middle;margin-right:4px"></span><code style="font-size:0.85em;margin-right:12px">${c.hex.toUpperCase()}</code>`).join('')}</p>` +
       cta('/gradient', 'Customize this gradient') +
+      faqBlock([
+        { q: `What colors are in the ${esc(g.name)} gradient?`, a: `${esc(g.name)} uses ${g.colors.length} color stops: ${g.colors.map((c) => `${c.hex.toUpperCase()} at ${c.pos}%`).join(', ')}, at an angle of ${g.deg} degrees.` },
+        { q: `How do I use the ${esc(g.name)} gradient in CSS?`, a: `Add background: ${esc(css)}; to any element. It is a plain CSS linear-gradient, so it works in all current browsers without images.` },
+      ]) +
       relatedNav([
         { to: '/gradient/web-gradients', label: 'All Web Gradients' },
         { to: '/gradient', label: 'CSS Gradient Generator' },
@@ -588,7 +622,6 @@ export function qrUseCaseBody(uc) {
     .map((s) => ({ to: `/qr-code-for/${s}`, label: s.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()) }));
 
   return wrap(
-    `<nav style="margin-bottom:16px;font-size:0.85rem;color:#777"><a href="/qr" style="color:${P};text-decoration:none">QR Code Generator</a> › <span>${esc(uc.h1)}</span></nav>` +
       h1(esc(uc.h1)) +
       lead(esc(uc.intro)) +
       cta(toolLink, 'Create this QR code') +
@@ -690,6 +723,12 @@ export function paletteBody(route, sd, h1Text, swatches) {
         'Generate a custom version from your own photo',
         'Export to Tailwind CSS, SCSS, and CSS variables',
       ]) +
+      (swatches && swatches.length
+        ? faqBlock([
+            { q: `What are the HEX codes in the ${esc(h1Text.toLowerCase())}?`, a: `The ${esc(h1Text.toLowerCase())} has ${swatches.length} colors: ${swatches.map(([hex, name]) => `${esc(name)} ${hex}`).join(', ')}.` },
+            { q: 'How do I export this palette to Tailwind CSS or SCSS?', a: 'Open the TooStamply color palette generator, add the colors, and choose an export format: Tailwind CSS v3, Tailwind CSS v4, CSS variables, SCSS, Bootstrap, JSON, Swift, Flutter, React Native, a PNG swatch image, or a ZIP of all formats.' },
+          ])
+        : '') +
       relatedNav(related),
   );
 }

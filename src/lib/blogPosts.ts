@@ -1463,7 +1463,7 @@ Physical business cards aren't dead — but smart professionals use QR codes to 
   {
     slug: 'free-email-signature-generator-gmail-outlook',
     title: 'Free Email Signature Generator for Gmail & Outlook — No Signup (2026)',
-    description: 'Create professional email signatures for Gmail, Outlook, and Apple Mail. 6 templates, custom colors, social icons. Free forever, no account needed.',
+    description: 'Create professional email signatures for Gmail, Outlook, and Apple Mail. 14 templates, custom colors, social icons. Free forever, no account needed.',
     category: 'signature',
     date: '2025-03-14',
     readTime: '6 min',
@@ -1489,7 +1489,7 @@ TooStamply exists to skip all of that. It's a free email signature generator tha
 
 As an email signature creator that's free in the honest sense of the word, TooStamply gives you everything you need to build a polished block:
 
-- **6 professional templates** — Modern, Classic, Minimal, Executive, Creative, and Bold.
+- **14 templates** — Horizon, Pillar, Summit, Studio, Thread, Prism, Badge, Meridian, Beacon, Inline, Axis, Regent, Halo, and Duo.
 - **Custom accent colors** to match your brand.
 - **Social media icons** for LinkedIn, X/Twitter, GitHub, Instagram, YouTube, and more.
 - **Photo or logo upload** so your face or company mark appears inline.
@@ -1699,7 +1699,7 @@ Yes. Every template is a starting point. You can change the accent color, font, 
 
 **Are these examples free to use?**
 
-Yes. All six templates are free in 2026, with no account required and no watermark added to the output.
+Yes. All 14 templates are free in 2026, with no account required and no watermark added to the output.
 
 **Do the examples work on mobile?**
 
@@ -1718,7 +1718,7 @@ Pick a starting point and make it yours — [open the free email signature gener
     keywords: ['how to create email signature in outlook', 'how to add email signature in outlook', 'outlook email signature', 'how to update email signature in outlook', 'how to set up email signature on outlook', 'email signature change outlook'],
     content: `## Start by Building the Signature Itself
 
-Before you can add anything to Outlook, you need a signature worth adding. The quickest route is TooStamply's [free email signature generator](/email-signature-generator), which produces clean HTML that's compatible with every current version of Outlook — desktop, web, and mobile. Fill in your details, pick one of the six templates, set your colors, add a photo or logo if you want one, and copy the result. There's no signup and no watermark in 2026. Once it's on your clipboard, you're ready to learn how to create an email signature in Outlook and set it as your default.
+Before you can add anything to Outlook, you need a signature worth adding. The quickest route is TooStamply's [free email signature generator](/email-signature-generator), which produces clean HTML that's compatible with every current version of Outlook — desktop, web, and mobile. Fill in your details, pick one of the 14 templates, set your colors, add a photo or logo if you want one, and copy the result. There's no signup and no watermark in 2026. Once it's on your clipboard, you're ready to learn how to create an email signature in Outlook and set it as your default.
 
 ## How to Add an Email Signature in Outlook Desktop (Windows)
 
@@ -1904,7 +1904,7 @@ Dark mode is the sneaky one — a signature with dark text on a transparent back
 
 ## Putting It Together With Free Templates
 
-You don't have to hold all of this in your head. TooStamply's six templates — Modern, Classic, Minimal, Executive, Creative, and Bold — are built to these specs: correctly sized, mobile-friendly, and output as clean HTML that works across clients. Pick one, drop in your details, adjust the accent color, and you've applied every rule in this guide without touching code. For finished layouts sorted by role, browse the [professional email signature examples](/professional-email-signature-examples).
+You don't have to hold all of this in your head. TooStamply's 14 templates — Horizon, Pillar, Summit, Studio, Thread, Prism, Badge, Meridian, Beacon, Inline, Axis, Regent, Halo, and Duo — are built to these specs: correctly sized, mobile-friendly, and output as clean HTML that works across clients. Pick one, drop in your details, adjust the accent color, and you've applied every rule in this guide without touching code. For finished layouts sorted by role, browse the [professional email signature examples](/professional-email-signature-examples).
 
 ## Related Guides
 
@@ -1967,7 +1967,7 @@ Learning all of that just to make a signature is a poor trade. A good email sign
 
 ## Our Free HTML Email Signature Templates
 
-TooStamply generates clean, compatible email signature HTML automatically. There are six templates to start from, each a complete design you can customize.
+TooStamply generates clean, compatible email signature HTML automatically. There are 14 templates to start from, each a complete design you can customize.
 
 ### Template 1: Modern
 
@@ -2010,7 +2010,7 @@ You don't download a file and edit code — you customize visually and copy the 
 
 1. Open the [free email signature generator](/free-email-signature).
 2. Enter your information — name, title, company, and contact details.
-3. Pick one of the six templates.
+3. Pick one of the 14 templates.
 4. Customize the colors and fonts to match your brand.
 5. Upload a photo or logo if you want one inline.
 6. Click copy and paste it into your email client's signature settings.
@@ -2056,7 +2056,7 @@ No. The email signature builder writes the HTML for you. You fill in a visual fo
 
 **Are the HTML templates really free?**
 
-Yes. All six templates, the color and font options, and the copy function are free in 2026. There's no account requirement and no watermark added to your signature.
+Yes. All 14 templates, the color and font options, and the copy function are free in 2026. There's no account requirement and no watermark added to your signature.
 
 **Will the HTML signature work in Gmail and Outlook?**
 
@@ -5020,7 +5020,7 @@ TooStamply is the only free tool combining image extraction + Tailwind v4 export
     readTime: '7 min',
     keywords: ['best free email signature generator', 'email signature generator 2026', 'free email signature maker', 'best email signature tool', 'email signature generator no signup', 'gmail signature generator free'],
     faq: [
-      { q: 'Which is the best free email signature generator?', a: 'TooStamply ranks #1 for genuinely free email signature generation — no signup, no watermark, 6 professional templates, and direct HTML copy for Gmail, Outlook, and Apple Mail. Most competitors require account creation or add watermarks to free signatures.' },
+      { q: 'Which is the best free email signature generator?', a: 'It depends on what you need. TooStamply is fully free — no signup, no watermark, 14 templates, and direct HTML copy for Gmail, Outlook, and Apple Mail — but it does not offer central, company-wide signature deployment. For that, use a paid tool that integrates with Google Workspace or Microsoft 365.' },
       { q: 'Do free email signature generators work with Gmail?', a: 'Yes. TooStamply generates clean HTML that you paste directly into Gmail Settings → See all settings → General → Signature. The guide at /how-to-add-to-gmail shows the exact steps.' },
       { q: 'Do I need an account to create a free email signature?', a: 'Not with TooStamply. Open the tool, fill in your details, copy the HTML, and paste into your email client. No email address, password, or account of any kind required.' },
       { q: 'What should a professional email signature include?', a: 'A good email signature includes: your full name, job title, company name, phone number, email address (optional — recipients already have it), website URL, and 2–3 social media icons. Keep it concise — under 6 lines works best.' },
@@ -5044,7 +5044,7 @@ We evaluated email signature tools on:
 **Website:** toostamply.com/signatures
 
 ### Why it ranks #1:
-- ✅ **6 professional templates** — Modern, Minimal, Executive, Bold, Creative, Compact
+- ✅ **14 templates** — Horizon, Pillar, Summit, Studio, Thread, Prism, Badge, Meridian, Beacon, Inline, Axis, Regent, Halo, and Duo
 - ✅ **No signup required** — open, fill, copy, done
 - ✅ **No watermark** — the signature is completely clean
 - ✅ **Photo upload** — professional headshot support

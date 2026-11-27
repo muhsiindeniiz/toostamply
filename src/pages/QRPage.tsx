@@ -170,7 +170,7 @@ export default function QRPage() {
     },
     featureList: [
       'Custom logo upload with auto error correction',
-      '12 QR types: URL, WiFi, vCard, WhatsApp, Email, SMS, Phone, Text, Event, Location, Crypto, MeCard',
+      '12 QR types: URL, WiFi, vCard, WhatsApp, Email, SMS, Phone, Text, Event, Location, App Store, Bitcoin',
       '10 dot shape presets',
       '12 frame styles',
       'Custom colors and gradients',

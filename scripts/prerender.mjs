@@ -20,12 +20,12 @@ import { blogPosts } from '../src/lib/blogPosts.ts';
 import { seoData } from '../src/lib/seoData.ts';
 import { qrUseCases } from '../src/lib/qrUseCases.ts';
 import { namedColors } from '../src/lib/namedColors.ts';
-import { webGradients } from '../src/lib/gradientPresets.ts';
+import { webGradients, uiGradients, coolHueGradients, gradientButtons } from '../src/lib/gradientPresets.ts';
+import { enhanceBody, buildGraph, contentDate, siteShell } from './agentReady.mjs';
 
 // Same slugify as WebGradientsPage — keep in sync.
 const gradientSlug = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-const TODAY = new Date().toISOString().split('T')[0];
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.resolve(__dirname, '../dist');
@@ -66,16 +66,16 @@ const BASE = 'https://www.toostamply.com';
 const routeMeta = {
   '/signatures': {
     title: 'Free Email Signature Generator — Gmail, Outlook & Apple Mail | TooStamply',
-    description: 'Free email signature generator for Gmail, Outlook & Apple Mail. 6 professional templates, custom colors, social media icons. No signup, no watermark. Create your HTML email signature in 60 seconds.',
+    description: 'Free email signature generator for Gmail, Outlook & Apple Mail. 14 templates, custom colors, social media icons. No signup, no watermark. Create your HTML email signature in 60 seconds.',
     ogTitle: 'Free Email Signature Generator — Gmail, Outlook & Apple Mail | TooStamply',
-    ogDescription: 'Create professional email signatures for Gmail, Outlook & Apple Mail. 6 free templates, custom colors, social icons. No signup, no watermark.',
+    ogDescription: 'Create professional email signatures for Gmail, Outlook & Apple Mail. 14 free templates, custom colors, social icons. No signup, no watermark.',
     type: 'WebApplication',
   },
   '/email-signature-generator': {
     title: 'Free Email Signature Generator — Gmail, Outlook & Apple Mail (No Signup)',
-    description: 'Create a professional HTML email signature in 60 seconds. 6 templates, custom colors, social links, photo. Works with Gmail, Outlook, and Apple Mail. Free forever — no signup, no watermark.',
+    description: 'Create a professional HTML email signature in 60 seconds. 14 templates, custom colors, social links, photo. Works with Gmail, Outlook, and Apple Mail. Free forever — no signup, no watermark.',
     ogTitle: 'Free Email Signature Generator — Gmail, Outlook, Apple Mail | TooStamply',
-    ogDescription: 'Professional HTML email signatures in 60 seconds. 6 templates, social links, photo. Gmail & Outlook. Free, no signup.',
+    ogDescription: 'Professional HTML email signatures in 60 seconds. 14 templates, social links, photo. Gmail & Outlook. Free, no signup.',
     type: 'WebApplication',
   },
   '/free-email-signature': {
@@ -363,8 +363,8 @@ const routeMeta = {
     type: 'WebApplication',
   },
   '/gradient/web-gradients': {
-    title: 'Web Gradients — 180 Free Linear Gradients for Web Design | TooStamply',
-    description: '180 curated linear gradients for web design. Copy CSS code in one click.',
+    title: 'Web Gradients — 50 Free Linear CSS Gradients for Web Design | TooStamply',
+    description: '50 curated linear CSS gradients for web design, each with its own page and copy-ready CSS code.',
     type: 'WebApplication',
   },
   '/gradient/coolhue': {
@@ -458,7 +458,7 @@ const blogMeta = {
   },
   'free-email-signature-generator-gmail-outlook': {
     title: 'Free Email Signature Generator for Gmail & Outlook — No Signup (2025) | TooStamply',
-    description: 'Create professional email signatures for Gmail, Outlook, and Apple Mail. 6 templates, free forever.',
+    description: 'Create professional email signatures for Gmail, Outlook, and Apple Mail. 14 templates, free forever.',
   },
   'professional-email-signature-examples': {
     title: '30+ Professional Email Signature Examples — Copy & Paste (2026)',
@@ -665,11 +665,13 @@ const staticRoutes = [
   '/privacy',
 ];
 
-const blogRoutes = Object.keys(blogMeta).map((slug) => `/blog/${slug}`);
+// Derived from the real post list so every published post is prerendered and
+// listed in the sitemap — blogMeta is only a fallback for titles.
+const blogRoutes = blogPosts.map((p) => `/blog/${p.slug}`);
 
 // Paginated blog pages (9 posts per page)
 const POSTS_PER_PAGE = 9;
-const totalBlogPages = Math.ceil(Object.keys(blogMeta).length / POSTS_PER_PAGE);
+const totalBlogPages = Math.ceil(blogPosts.length / POSTS_PER_PAGE);
 const blogPageRoutes = [];
 for (let p = 2; p <= totalBlogPages; p++) {
   blogPageRoutes.push(`/blog/page/${p}`);
@@ -688,7 +690,7 @@ const allRoutes = [...staticRoutes, ...qrUseCasePaths, ...colorPaths, ...webGrad
 const routeFaqs = {
   '/email-signature-generator': [
     { q: 'What is an email signature generator?', a: 'An email signature generator is an online tool that creates professional HTML email signatures without coding. You fill in your details, pick a template, and the tool generates copy-paste HTML for Gmail, Outlook, or Apple Mail.' },
-    { q: 'What is the best free email signature generator?', a: 'TooStamply is one of the top free email signature generators because it requires no signup, adds no watermark, offers 6 professional templates, and generates both Gmail-optimized and Outlook-optimized HTML automatically.' },
+    { q: 'Is TooStamply a free email signature generator?', a: 'Yes. TooStamply requires no signup, adds no watermark, offers 14 templates, and generates both Gmail-optimized and Outlook-optimized HTML automatically.' },
     { q: 'Does this work with Gmail?', a: 'Yes. Click "Copy for Gmail" to copy a rich-text version that pastes directly into Gmail\'s signature editor with full formatting preserved.' },
     { q: 'Does this work with Outlook?', a: 'Yes. Click "Copy for Outlook" to get an Outlook-specific version with MSO conditional styles that ensure correct rendering across all Outlook desktop and web versions.' },
     { q: 'What is the ideal email signature size?', a: 'A professional email signature should be no wider than 600px. Keep file size under 10KB. All TooStamply templates follow these best practices.' },
@@ -730,113 +732,8 @@ const routeFaqs = {
   ],
 };
 
-function buildFaqSchema(route) {
-  const faqs = routeFaqs[route];
-  if (!faqs) return null;
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map(({ q, a }) => ({
-      '@type': 'Question',
-      name: q,
-      acceptedAnswer: { '@type': 'Answer', text: a },
-    })),
-  };
-}
-
-function buildJsonLd(meta, route) {
-  const url = `${BASE}${route}`;
-  const headline = meta.title.replace(/ \| TooStamply$/, '');
-
-  if (meta.type === 'WebSite') {
-    return {
-      '@context': 'https://schema.org',
-      '@type': 'WebSite',
-      name: 'TooStamply',
-      url: BASE,
-      description: meta.description,
-      potentialAction: {
-        '@type': 'SearchAction',
-        target: { '@type': 'EntryPoint', urlTemplate: `${BASE}/blog?q={search_term_string}` },
-        'query-input': 'required name=search_term_string',
-      },
-      publisher: {
-        '@type': 'Organization',
-        name: 'TooStamply',
-        url: BASE,
-        logo: { '@type': 'ImageObject', url: `${BASE}/logo.png`, width: 512, height: 512 },
-        sameAs: [
-          'https://www.linkedin.com/company/toostamply',
-          'https://twitter.com/toostamply',
-          'https://github.com/toostamply',
-        ],
-      },
-    };
-  }
-
-  if (meta.type === 'WebApplication') {
-    return {
-      '@context': 'https://schema.org',
-      '@type': 'WebApplication',
-      name: headline,
-      description: meta.description,
-      url,
-      applicationCategory: 'DesignApplication',
-      operatingSystem: 'Any',
-      image: `${BASE}/toostamply-og.png`,
-      offers: {
-        '@type': 'Offer',
-        price: '0',
-        priceCurrency: 'USD',
-        availability: 'https://schema.org/InStock',
-      },
-      provider: {
-        '@type': 'Organization',
-        name: 'TooStamply',
-        url: BASE,
-      },
-    };
-  }
-
-  // Article / BlogPosting
-  return {
-    '@context': 'https://schema.org',
-    '@type': route.startsWith('/blog/') ? 'BlogPosting' : 'Article',
-    headline,
-    description: meta.description,
-    datePublished: meta.datePublished || '2026-03-01T00:00:00+00:00',
-    dateModified: meta.dateModified || TODAY + 'T00:00:00+00:00',
-    image: {
-      '@type': 'ImageObject',
-      url: `${BASE}/toostamply-og.png`,
-      width: 1200,
-      height: 630,
-    },
-    author: {
-      '@type': 'Person',
-      name: 'TooStamply Team',
-      url: BASE,
-      worksFor: {
-        '@type': 'Organization',
-        name: 'TooStamply',
-        url: BASE,
-      },
-    },
-    publisher: {
-      '@type': 'Organization',
-      name: 'TooStamply',
-      url: BASE,
-      logo: {
-        '@type': 'ImageObject',
-        url: `${BASE}/logo.png`,
-        width: 512,
-        height: 512,
-      },
-    },
-    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-    inLanguage: 'en-US',
-  };
-}
+// buildJsonLd lives in scripts/agentReady.mjs (buildGraph) — one @graph per page
+// with Organization, WebSite, WebPage, app/article, BreadcrumbList and FAQPage.
 
 // ── Static body HTML for key pages ──
 // This ensures Google and AI crawlers see real content without JS execution.
@@ -861,7 +758,7 @@ const staticBodyContent = {
     <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px">How to Create an Email Signature</h2>
     <ol style="padding-left:24px;color:#555;line-height:2">
       <li>Enter your name, job title, company, and contact details</li>
-      <li>Choose one of 6 professional templates</li>
+      <li>Choose one of 14 templates</li>
       <li>Customize colors and fonts to match your brand</li>
       <li>Add social media icons (LinkedIn, Twitter, GitHub, and more)</li>
       <li>Click "Copy for Gmail" or "Copy for Outlook" and paste into your email client</li>
@@ -1142,7 +1039,7 @@ const staticBodyContent = {
   </section>
   <div style="margin-top:40px;padding:24px;background:#f9fafb;border-radius:12px;text-align:center">
     <h2 style="font-weight:700;margin-bottom:12px">Create Your Professional Email Signature</h2>
-    <p style="color:#555;margin-bottom:20px">Use one of TooStamply's 6 templates to create your own professional signature in 60 seconds.</p>
+    <p style="color:#555;margin-bottom:20px">Use one of TooStamply's 14 templates to create your own professional signature in 60 seconds.</p>
     <a href="https://www.toostamply.com/signatures" style="display:inline-block;background:#7c3aed;color:#fff;padding:12px 32px;border-radius:9999px;text-decoration:none;font-weight:600">Open Free Email Signature Generator →</a>
   </div>
 </main>`,
@@ -1163,7 +1060,7 @@ const staticBodyContent = {
       </li>
       <li style="border:1px solid #e5e7eb;border-radius:12px;padding:24px">
         <h3 style="font-weight:700;margin-bottom:8px"><a href="/email-signature-generator" style="color:#7c3aed;text-decoration:none">Email Signature Generator</a></h3>
-        <p style="color:#555;font-size:0.95rem">Build professional HTML email signatures in 60 seconds. 6 templates (Horizon, Pillar, Summit, Studio, Thread, Prism). Custom colors, social icons, photo upload. One-click copy for Gmail, Outlook, and Apple Mail.</p>
+        <p style="color:#555;font-size:0.95rem">Build professional HTML email signatures in 60 seconds. 14 templates (Horizon, Pillar, Summit, Studio, Thread, Prism, Badge, Meridian, Beacon, Inline, Axis, Regent, Halo, Duo). Custom colors, social icons, photo upload. One-click copy for Gmail, Outlook, and Apple Mail.</p>
         <p style="color:#777;font-size:0.85rem;margin-top:8px">Guides: <a href="/how-to-add-to-gmail" style="color:#7c3aed">Gmail</a> · <a href="/how-to-add-to-outlook" style="color:#7c3aed">Outlook</a> · <a href="/how-to-add-to-apple-mail" style="color:#7c3aed">Apple Mail</a></p>
       </li>
       <li style="border:1px solid #e5e7eb;border-radius:12px;padding:24px">
@@ -1284,14 +1181,20 @@ Object.assign(staticBodyContent, guideBodies, toolBodies);
 
 // ── Gradient gallery routes → crawler-visible summary bodies. ──
 const galleryRoutes = {
-  '/gradient/ui-gradients': ['UI Gradients — Beautiful Color Gradients', 'Browse hundreds of curated UI gradients and copy the CSS instantly. Free, no signup.'],
+  '/gradient/ui-gradients': ['UI Gradients — 70 Color Gradients', 'Browse 70 curated UI gradients and copy the CSS instantly. Free, no signup.'],
   '/gradient/grabient': ['Grabient — Free CSS Gradient Collection', 'Browse and customize beautiful CSS gradients. Copy the code instantly.'],
-  '/gradient/web-gradients': ['Web Gradients — 180 Free Linear Gradients', '180 curated linear gradients for web design. Copy CSS in one click.'],
-  '/gradient/coolhue': ['CoolHue — 120 Cool Color Gradients', '120 beautiful cool-toned gradients. Copy CSS or download as PNG.'],
+  '/gradient/web-gradients': ['Web Gradients — 50 Free Linear Gradients', '50 curated linear gradients for web design. Copy CSS in one click.'],
+  '/gradient/coolhue': ['CoolHue — 60 Cool Color Gradients', '60 cool-toned gradients. Copy CSS or download as PNG.'],
   '/gradient/buttons': ['CSS Gradient Buttons', 'Ready-to-use CSS gradient buttons with hover effects. Copy the code instantly.'],
 };
+const galleryCounts = {
+  '/gradient/ui-gradients': uiGradients.length,
+  '/gradient/web-gradients': webGradients.length,
+  '/gradient/coolhue': coolHueGradients.length,
+  '/gradient/buttons': gradientButtons.length,
+};
 for (const [route, [h1Text, desc]] of Object.entries(galleryRoutes)) {
-  staticBodyContent[route] = galleryBody(route, h1Text, desc);
+  staticBodyContent[route] = galleryBody(route, h1Text, desc, galleryCounts[route]);
 }
 
 // ── Seasonal / named color palette routes → seoData key + H1. Bodies are
@@ -1372,16 +1275,20 @@ for (const g of webGradients) {
 //    hub and every paginated page ship crawler-visible post links. ──
 const sortedPosts = [...blogPosts].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 const BLOG_PER_PAGE = 9;
+const blogListDates = {};
 const blogTotalPages = Math.ceil(sortedPosts.length / BLOG_PER_PAGE);
 for (let pg = 1; pg <= blogTotalPages; pg++) {
   const slice = sortedPosts.slice((pg - 1) * BLOG_PER_PAGE, pg * BLOG_PER_PAGE);
   const route = pg === 1 ? '/blog' : `/blog/page/${pg}`;
   staticBodyContent[route] = blogListBody(slice, pg, blogTotalPages);
+  blogListDates[route] = slice.map((p) => p.updatedAt ?? p.date).sort().pop();
 }
+if (routeMeta['/blog']) routeMeta['/blog'].dateModified = blogListDates['/blog'];
 
 // ── Generate ──
 function injectMeta(html, meta, route) {
   let out = html;
+  const enhanced = enhanceBody(route, staticBodyContent[route], { meta, fallbackFaqs: routeFaqs[route] });
   if (meta) {
     out = out.replace(/<title>[^<]*<\/title>/, `<title>${meta.title}</title>`);
     out = out.replace(
@@ -1419,24 +1326,25 @@ function injectMeta(html, meta, route) {
       `<meta name="twitter:description" content="${ogDesc}"`
     );
 
-    // Inject JSON-LD before </head>
-    const jsonLd = buildJsonLd(meta, route);
-    let jsonLdBlock = `    <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>\n`;
-
-    // Inject FAQPage schema for tool pages that have FAQ content
-    const faqSchema = buildFaqSchema(route);
-    if (faqSchema) {
-      jsonLdBlock += `    <script type="application/ld+json">${JSON.stringify(faqSchema)}</script>\n`;
-    }
-
-    out = out.replace('</head>', `${jsonLdBlock}  </head>`);
+    // One JSON-LD @graph, built from the *final* body so BreadcrumbList and
+    // FAQPage always mirror what is visible on the page.
+    const graph = buildGraph({
+      route,
+      meta,
+      faqs: enhanced.faqs,
+      crumbs: enhanced.crumbs,
+      datePublished: meta.datePublished,
+      dateModified: meta.dateModified || contentDate(route),
+    });
+    const jsonText = JSON.stringify(graph).replace(/</g, '\\u003c');
+    out = out.replace('</head>', `    <script type="application/ld+json">${jsonText}</script>\n  </head>`);
   }
-  // Inject static body content for AI crawlers and Googlebot first-pass
-  const bodyHtml = staticBodyContent[route];
-  if (bodyHtml) {
+  // Inject static body content (wrapped in header/nav/footer landmarks) for AI
+  // crawlers and Googlebot first-pass.
+  if (enhanced.html) {
     out = out.replace(
       '<div id="root"></div>',
-      `<div id="root">${bodyHtml}</div>`
+      `<div id="root">${siteShell(enhanced.html)}</div>`
     );
   }
 
@@ -1487,6 +1395,7 @@ for (const route of allRoutes) {
   let meta;
   if (pageNum) {
     meta = {
+      dateModified: blogListDates[route],
       title: `Blog — Page ${pageNum} | TooStamply`,
       description: 'Guides, tutorials, and best practices for QR codes, email signatures, color palettes, invoices, and CSS gradients.',
       type: 'Blog',
@@ -1501,8 +1410,8 @@ for (const route of allRoutes) {
         title: `${post.title} | TooStamply`,
         description: post.description,
         type: 'BlogPosting',
-        datePublished: `${post.date}T00:00:00+00:00`,
-        dateModified: `${post.updatedAt ?? post.date}T00:00:00+00:00`,
+        datePublished: post.date,
+        dateModified: post.updatedAt ?? post.date,
       };
     } else {
       meta = blogMeta[slug] ? { ...blogMeta[slug], type: 'BlogPosting' } : null;
@@ -1572,6 +1481,15 @@ function routeChangefreq(r) {
   return 'monthly';
 }
 
+// Real content dates, not the build date: blog posts use updatedAt/date, list
+// pages their newest post, everything else its family date from siteFacts.mjs.
+function routeLastmod(r) {
+  if (blogListDates[r]) return blogListDates[r];
+  const m = r.match(/^\/blog\/([^/]+)$/);
+  if (m && blogBySlug.has(m[1])) return contentDate(r, blogBySlug.get(m[1]));
+  return contentDate(r);
+}
+
 const sitemapUrls = [
   // Root
   '/',
@@ -1594,7 +1512,7 @@ const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${sitemapUrls.map(route => `  <url>
     <loc>${BASE}${route}</loc>
-    <lastmod>${TODAY}</lastmod>
+    <lastmod>${routeLastmod(route)}</lastmod>
     <changefreq>${routeChangefreq(route)}</changefreq>
     <priority>${routePriority(route)}</priority>
   </url>`).join('\n')}

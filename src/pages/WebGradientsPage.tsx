@@ -107,14 +107,14 @@ export default function WebGradientsPage() {
   return (
     <>
       <Helmet>
-        <title>Web Gradients — 200+ Free CSS Gradients | TooStamply</title>
-        <meta name="description" content="Collection of 200+ beautiful web gradients. Copy CSS code with one click. Free for personal and commercial use." />
+        <title>Web Gradients — 50 Free CSS Gradients | TooStamply</title>
+        <meta name="description" content="Collection of 50 web gradients. Copy CSS code with one click. Free for personal and commercial use." />
         <link rel="canonical" href="https://www.toostamply.com/gradient/web-gradients" />
         <script type="application/ld+json">{JSON.stringify({
           '@context': 'https://schema.org',
           '@type': 'WebApplication',
-          name: 'Web Gradients — 200+ Free CSS Gradients',
-          description: 'Collection of 200+ beautiful web gradients. Copy CSS code with one click. Free for personal and commercial use.',
+          name: 'Web Gradients — 50 Free CSS Gradients',
+          description: 'Collection of 50 web gradients. Copy CSS code with one click. Free for personal and commercial use.',
           url: 'https://www.toostamply.com/gradient/web-gradients',
           applicationCategory: 'DesignApplication',
           operatingSystem: 'Any',
@@ -126,7 +126,7 @@ export default function WebGradientsPage() {
 
       <div className="max-w-7xl mx-auto p-6">
         <h1 className="text-3xl font-bold mb-2">Web Gradients</h1>
-        <p className="text-muted-foreground mb-6">200+ beautiful gradient cards for your projects</p>
+        <p className="text-muted-foreground mb-6">50 gradient cards for your projects</p>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {webGradients.map((g, i) => {

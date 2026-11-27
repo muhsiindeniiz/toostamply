@@ -9,15 +9,10 @@ const jsonLd = {
   description: 'TooStamply is a suite of free browser-based tools for developers, designers, and freelancers — built on the principle that useful tools should be free, private, and fast.',
   mainEntity: {
     '@type': 'Organization',
+    '@id': 'https://www.toostamply.com/#organization',
     name: 'TooStamply',
     url: 'https://www.toostamply.com',
-    foundingDate: '2024',
     description: 'Free online tools for developers, designers, and freelancers. No signup, no watermarks, no limits.',
-    sameAs: [
-      'https://www.linkedin.com/company/toostamply',
-      'https://twitter.com/toostamply',
-      'https://github.com/toostamply',
-    ],
     contactPoint: {
       '@type': 'ContactPoint',
       email: 'hello@toostamply.com',
@@ -47,7 +42,7 @@ export default function AboutPage() {
           <div className="grid gap-4 sm:grid-cols-2">
             {[
               { name: 'QR Code Generator', desc: 'Create custom QR codes with logo, colors, and shapes. 12 QR types. Download PNG or SVG.', to: '/qr' },
-              { name: 'Email Signature Maker', desc: 'Professional HTML email signatures for Gmail, Outlook, and Apple Mail. 6 templates.', to: '/email-signature-generator' },
+              { name: 'Email Signature Maker', desc: 'Professional HTML email signatures for Gmail, Outlook, and Apple Mail. 14 templates.', to: '/email-signature-generator' },
               { name: 'Color Palette Generator', desc: 'Extract color palettes from images and export to Tailwind, SCSS, or CSS.', to: '/color-palette-generator' },
               { name: 'Invoice Generator', desc: 'PDF invoices with 12 templates, 50+ currencies, and tax calculations.', to: '/invoice-generator' },
               { name: 'CSS Gradient Generator', desc: 'Linear, radial, conic, mesh, and animated gradients with OKLCH support.', to: '/gradient' },

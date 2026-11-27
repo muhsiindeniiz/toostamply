@@ -462,7 +462,7 @@ export default function LandingPage() {
           Free Online Tools for Designers, Developers &amp; Freelancers
         </h2>
         <p className="mt-3 text-center text-muted-foreground max-w-2xl mx-auto">
-          Every tool runs 100% in your browser — no signup, no watermark, no paywall. Trusted by thousands of freelancers, small businesses, and design teams worldwide.
+          Every tool runs 100% in your browser — no signup, no watermark, no paywall.
         </p>
         <div className="mt-10 max-w-3xl mx-auto space-y-6 text-muted-foreground leading-relaxed">
           <p>
@@ -476,7 +476,7 @@ export default function LandingPage() {
             <Link to="/signatures" className="text-primary underline underline-offset-2 hover:text-primary/80">
               email signature generator
             </Link>{' '}
-            creates professional HTML signatures in 60 seconds. Six templates, live preview, one-click copy. Works with{' '}
+            creates professional HTML signatures in 60 seconds. 14 templates, live preview, one-click copy. Works with{' '}
             <Link to="/how-to-add-to-gmail" className="text-primary underline underline-offset-2 hover:text-primary/80">Gmail</Link>,{' '}
             <Link to="/how-to-add-to-outlook" className="text-primary underline underline-offset-2 hover:text-primary/80">Outlook</Link>, and{' '}
             <Link to="/how-to-add-to-apple-mail" className="text-primary underline underline-offset-2 hover:text-primary/80">Apple Mail</Link>.

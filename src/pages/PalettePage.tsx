@@ -38,7 +38,7 @@ const FAQ_ITEMS = [
   },
   {
     q: 'How many colors can I extract from an image?',
-    a: 'You can extract between 2 and 12 colors from a single image. Use the color count slider to control how many dominant colors are pulled from your photo or artwork.',
+    a: 'You can extract 5, 6, 8 or 10 colors from a single image. Use the color count selector to control how many colors are pulled from your photo or artwork.',
   },
   {
     q: 'What export formats are available?',

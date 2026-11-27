@@ -22,7 +22,7 @@ export const webMcpTools: WebMCPTool[] = [
   {
     name: 'open_qr_generator',
     description:
-      'Open the TooStamply QR code generator. Supports 12 QR types (URL, vCard, Wi-Fi, email, phone, SMS, WhatsApp, Instagram, Spotify, YouTube, PayPal, text) with logo, shapes and frames.',
+      'Open the TooStamply QR code generator. Supports 12 QR types (website URL, Wi-Fi, vCard, email, SMS, WhatsApp, location, text, phone, App Store, Bitcoin, calendar event) with logo, shapes and frames.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -47,7 +47,7 @@ export const webMcpTools: WebMCPTool[] = [
   {
     name: 'open_email_signature_generator',
     description:
-      'Open the email signature generator with 6 templates for Gmail, Outlook and Apple Mail.',
+      'Open the email signature generator with 14 templates for Gmail, Outlook and Apple Mail.',
     inputSchema: { type: 'object', properties: {}, additionalProperties: false },
     execute: () => navigate('/signatures')
   },
