@@ -3,10 +3,6 @@ import { getFontOption, getGoogleFontUrl } from '@/types/signature';
 
 const loadedFonts = new Set<string>();
 
-/**
- * Dynamically loads a Google Font by injecting a <link> tag into <head>.
- * Caches loaded fonts to avoid duplicate requests.
- */
 export function useGoogleFont(fontName: string) {
   useEffect(() => {
     const font = getFontOption(fontName);
