@@ -1,7 +1,7 @@
 import { useParams, Link, Navigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { ArrowLeft, Calendar, Clock } from 'lucide-react';
-import { getBlogPostBySlug, getBlogPostsByCategory } from '@/lib/blogPosts';
+import { getBlogPostBySlug, getRelatedPosts } from '@/lib/blogPosts';
 
 const categoryLinks: Record<string, { label: string; to: string }> = {
   qr: { label: 'QR Code Generator', to: '/qr' },
@@ -11,17 +11,26 @@ const categoryLinks: Record<string, { label: string; to: string }> = {
   gradient: { label: 'CSS Gradient Generator', to: '/gradient' },
 };
 
+const trToolLabels: Record<string, string> = {
+  qr: 'QR Kod Oluşturucu',
+  signature: 'E-posta İmzası Oluşturucu',
+  palette: 'Renk Paleti Oluşturucu',
+  invoice: 'Fatura Oluşturucu',
+  gradient: 'CSS Gradyan Oluşturucu',
+};
+
 export default function BlogPostPage() {
   const { slug } = useParams<{ slug: string }>();
   const post = slug ? getBlogPostBySlug(slug) : undefined;
 
   if (!post) return <Navigate to="/blog" replace />;
 
-  const related = getBlogPostsByCategory(post.category)
-    .filter((p) => p.slug !== post.slug)
-    .slice(0, 3);
-
-  const toolLink = categoryLinks[post.category];
+  const related = getRelatedPosts(post);
+  const tr = post.lang === 'tr';
+  const toolLink = {
+    to: categoryLinks[post.category].to,
+    label: tr ? trToolLabels[post.category] : categoryLinks[post.category].label,
+  };
 
   const BASE = 'https://www.toostamply.com';
 
@@ -42,7 +51,7 @@ export default function BlogPostPage() {
     keywords: post.keywords.join(', '),
     wordCount: post.content.split(/\s+/).length,
     articleSection: post.category === 'qr' ? 'QR Codes' : post.category === 'signature' ? 'Email Signatures' : post.category === 'palette' ? 'Color Palettes' : post.category === 'invoice' ? 'Invoices' : 'CSS Gradients',
-    inLanguage: 'en-US',
+    inLanguage: tr ? 'tr-TR' : 'en-US',
     author: {
       '@type': 'Person',
       name: 'TooStamply Team',
@@ -97,6 +106,7 @@ export default function BlogPostPage() {
   return (
     <>
       <Helmet>
+        <html lang={post.lang ?? 'en'} />
         <title>{post.title} | TooStamply</title>
         <meta name="description" content={post.description} />
         <meta name="keywords" content={post.keywords.join(', ')} />
@@ -130,8 +140,18 @@ export default function BlogPostPage() {
             className="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground transition-colors"
           >
             <ArrowLeft className="h-4 w-4" />
-            Back to Blog
+            {tr ? 'Bloga dön' : 'Back to Blog'}
           </Link>
+          {post.translation && (
+            <Link
+              to={`/blog/${post.translation}`}
+              hrefLang={tr ? 'en' : 'tr'}
+              lang={tr ? 'en' : 'tr'}
+              className="float-right text-sm text-primary hover:underline"
+            >
+              {tr ? 'Read in English' : 'Türkçe oku'}
+            </Link>
+          )}
         </nav>
 
         {/* Header */}
@@ -143,7 +163,7 @@ export default function BlogPostPage() {
           <div className="mt-4 flex items-center gap-4 text-sm text-muted-foreground">
             <span className="flex items-center gap-1">
               <Calendar className="h-4 w-4" />
-              {new Date(post.date).toLocaleDateString('en-US', {
+              {new Date(post.date).toLocaleDateString(tr ? 'tr-TR' : 'en-US', {
                 month: 'long',
                 day: 'numeric',
                 year: 'numeric',
@@ -151,7 +171,7 @@ export default function BlogPostPage() {
             </span>
             <span className="flex items-center gap-1">
               <Clock className="h-4 w-4" />
-              {post.readTime} read
+              {post.readTime} {tr ? 'okuma' : 'read'}
             </span>
           </div>
         </header>
@@ -159,7 +179,7 @@ export default function BlogPostPage() {
         {/* CTA Banner */}
         <div className="rounded-lg border bg-primary/5 p-4 mb-8">
           <p className="text-sm font-medium">
-            Try the tool:{' '}
+            {tr ? 'Aracı deneyin:' : 'Try the tool:'}{' '}
             <Link to={toolLink.to} className="text-primary hover:underline">
               {toolLink.label} &rarr;
             </Link>
@@ -168,61 +188,27 @@ export default function BlogPostPage() {
 
         {/* Content */}
         <div className="prose prose-neutral max-w-none [&_h2]:text-xl [&_h2]:font-bold [&_h2]:mt-8 [&_h2]:mb-3 [&_h3]:text-lg [&_h3]:font-semibold [&_h3]:mt-6 [&_h3]:mb-2 [&_p]:text-muted-foreground [&_p]:leading-relaxed [&_p]:mb-4 [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:mb-4 [&_ul_li]:text-muted-foreground [&_ul_li]:mb-1 [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:mb-4 [&_ol_li]:text-muted-foreground [&_ol_li]:mb-1 [&_strong]:text-foreground [&_code]:bg-muted [&_code]:px-1.5 [&_code]:py-0.5 [&_code]:rounded [&_code]:text-sm [&_pre]:bg-muted [&_pre]:rounded-lg [&_pre]:p-4 [&_pre]:overflow-x-auto [&_pre]:mb-4 [&_pre_code]:bg-transparent [&_pre_code]:p-0 [&_table]:w-full [&_table]:border-collapse [&_table]:mb-4 [&_th]:border [&_th]:px-3 [&_th]:py-2 [&_th]:bg-muted [&_th]:text-left [&_th]:text-sm [&_th]:font-medium [&_td]:border [&_td]:px-3 [&_td]:py-2 [&_td]:text-sm [&_td]:text-muted-foreground [&_blockquote]:border-l-4 [&_blockquote]:border-primary [&_blockquote]:pl-4 [&_blockquote]:italic [&_blockquote]:text-muted-foreground [&_hr]:my-8 [&_a]:text-primary [&_a]:hover:underline">
-          {post.content.split('\n').map((line, i) => {
-            const trimmed = line.trim();
-            if (!trimmed) return null;
-
-            // Headers
-            if (trimmed.startsWith('### '))
-              return <h3 key={i}>{trimmed.slice(4)}</h3>;
-            if (trimmed.startsWith('## '))
-              return <h2 key={i}>{trimmed.slice(3)}</h2>;
-
-            // Code blocks
-            if (trimmed.startsWith('```')) return null; // skip code fences
-
-            // Table rows
-            if (trimmed.startsWith('|') && !trimmed.startsWith('|---')) {
-              const cells = trimmed.split('|').filter(Boolean).map((c) => c.trim());
-              if (cells.length > 0) {
-                // Check if previous line is header (heuristic: first table row is header)
-                return null; // tables handled by group below
-              }
-            }
-
-            // List items
-            if (trimmed.startsWith('- ')) {
-              return null; // handled in group
-            }
-            if (/^\d+\.\s/.test(trimmed)) {
-              return null; // handled in group
-            }
-
-            return <p key={i} dangerouslySetInnerHTML={{ __html: inlineMd(trimmed) }} />;
-          })}
-
-          {/* Render grouped content */}
           {renderMarkdown(post.content)}
         </div>
 
         {/* Bottom CTA */}
         <div className="mt-12 rounded-xl border bg-primary/5 p-6 text-center">
-          <h3 className="text-lg font-semibold mb-2">Ready to try it?</h3>
+          <h3 className="text-lg font-semibold mb-2">{tr ? 'Denemeye hazır mısınız?' : 'Ready to try it?'}</h3>
           <p className="text-sm text-muted-foreground mb-4">
-            {toolLink.label} — free, no signup, no watermarks.
+            {toolLink.label} — {tr ? 'ücretsiz, üyeliksiz, filigransız.' : 'free, no signup, no watermarks.'}
           </p>
           <Link
             to={toolLink.to}
             className="inline-flex items-center justify-center rounded-full bg-primary px-6 py-2.5 text-sm font-medium text-primary-foreground hover:bg-primary/90 transition-colors"
           >
-            Open {toolLink.label} &rarr;
+            {tr ? `${toolLink.label} aracını aç` : `Open ${toolLink.label}`} &rarr;
           </Link>
         </div>
 
         {/* Related Posts */}
         {related.length > 0 && (
           <div className="mt-12">
-            <h3 className="text-lg font-semibold mb-4">Related Articles</h3>
+            <h3 className="text-lg font-semibold mb-4">{tr ? 'İlgili Yazılar' : 'Related Articles'}</h3>
             <div className="grid gap-4 sm:grid-cols-3">
               {related.map((r) => (
                 <Link
@@ -233,7 +219,7 @@ export default function BlogPostPage() {
                   <h4 className="text-sm font-medium leading-snug line-clamp-2 hover:text-primary">
                     {r.title}
                   </h4>
-                  <p className="mt-1 text-xs text-muted-foreground">{r.readTime} read</p>
+                  <p className="mt-1 text-xs text-muted-foreground">{r.readTime} {tr ? 'okuma' : 'read'}</p>
                 </Link>
               ))}
             </div>
@@ -252,7 +238,7 @@ function inlineMd(text: string): string {
     .replace(/`(.+?)`/g, '<code>$1</code>');
 }
 
-/** Simple markdown renderer for grouped elements (lists, tables, code) */
+/** Simple markdown renderer; keeps every block in source order */
 function renderMarkdown(content: string) {
   const lines = content.split('\n');
   const elements: React.ReactNode[] = [];
@@ -341,6 +327,15 @@ function renderMarkdown(content: string) {
         );
       }
       continue;
+    }
+
+    // Headings and paragraphs
+    if (line.startsWith('### ')) {
+      elements.push(<h3 key={`h3-${i}`}>{line.slice(4)}</h3>);
+    } else if (line.startsWith('## ')) {
+      elements.push(<h2 key={`h2-${i}`}>{line.slice(3)}</h2>);
+    } else if (line) {
+      elements.push(<p key={`p-${i}`} dangerouslySetInnerHTML={{ __html: inlineMd(line) }} />);
     }
 
     i++;

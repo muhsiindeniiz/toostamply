@@ -671,7 +671,7 @@ const blogRoutes = blogPosts.map((p) => `/blog/${p.slug}`);
 
 // Paginated blog pages (9 posts per page)
 const POSTS_PER_PAGE = 9;
-const totalBlogPages = Math.ceil(blogPosts.length / POSTS_PER_PAGE);
+const totalBlogPages = Math.ceil(blogPosts.filter((p) => !p.lang).length / POSTS_PER_PAGE);
 const blogPageRoutes = [];
 for (let p = 2; p <= totalBlogPages; p++) {
   blogPageRoutes.push(`/blog/page/${p}`);
@@ -1273,7 +1273,7 @@ for (const g of webGradients) {
 
 // ── Blog listing + pagination bodies (9 posts/page, newest first) so the blog
 //    hub and every paginated page ship crawler-visible post links. ──
-const sortedPosts = [...blogPosts].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+const sortedPosts = blogPosts.filter((p) => !p.lang).sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 const BLOG_PER_PAGE = 9;
 const blogListDates = {};
 const blogTotalPages = Math.ceil(sortedPosts.length / BLOG_PER_PAGE);
@@ -1377,6 +1377,19 @@ function injectMeta(html, meta, route) {
     `<link rel="alternate" hreflang="x-default" href="${routeUrl}"`
   );
 
+  // Translated posts: page language plus reciprocal en/tr hreflang
+  if (meta?.translation) {
+    const other = `${BASE}/blog/${meta.translation}`;
+    const enUrl = meta.lang === 'tr' ? other : routeUrl;
+    const trUrl = meta.lang === 'tr' ? routeUrl : other;
+    out = out.replace(/(<link rel="alternate" hreflang="(?:en|x-)[^"]*" href=")[^"]*"/g, `$1${enUrl}"`);
+    out = out.replace('</head>', `    <link rel="alternate" hreflang="tr" href="${trUrl}" />\n  </head>`);
+  }
+  if (meta?.lang === 'tr') {
+    out = out.replace('<html lang="en">', '<html lang="tr">');
+    out = out.replace('<meta property="og:locale" content="en_US"', '<meta property="og:locale" content="tr_TR"');
+  }
+
   return out;
 }
 
@@ -1412,6 +1425,8 @@ for (const route of allRoutes) {
         type: 'BlogPosting',
         datePublished: post.date,
         dateModified: post.updatedAt ?? post.date,
+        lang: post.lang,
+        translation: post.translation,
       };
     } else {
       meta = blogMeta[slug] ? { ...blogMeta[slug], type: 'BlogPosting' } : null;

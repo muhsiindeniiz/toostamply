@@ -120,7 +120,7 @@ function factsHtml(route) {
 }
 
 // ── FAQ ────────────────────────────────────────────────────────────────────
-const FAQ_HEADING = /<h2[^>]*>\s*(?:Frequently Asked Questions|FAQs?\b[^<]*)\s*<\/h2>/gi;
+const FAQ_HEADING = /<h2[^>]*>\s*(?:Frequently Asked Questions|Sık Sorulan Sorular|FAQs?\b[^<]*)\s*<\/h2>/gi;
 
 /** Extract Q&A pairs from every visible FAQ section (h3 question + first p answer). */
 export function extractFaqs(html) {
@@ -204,7 +204,7 @@ export function siteShell(mainHtml) {
   const header = `<header style="border-bottom:${BORDER};font-family:Arial,Helvetica,sans-serif"><div style="max-width:1100px;margin:0 auto;padding:12px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px"><a href="/" style="font-weight:700;color:#1a1a1a;text-decoration:none">TooStamply</a><nav aria-label="Main"><ul style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:0.9rem">${NAV_LINKS.map(
     ([to, label]) => `<li><a href="${to}" style="color:#444;text-decoration:none">${label}</a></li>`,
   ).join('')}</ul></nav></div></header>`;
-  const footer = `<footer style="border-top:${BORDER};margin-top:48px;font-family:Arial,Helvetica,sans-serif;font-size:0.85rem;color:#666"><div style="max-width:1100px;margin:0 auto;padding:24px 16px"><nav aria-label="Footer"><ul style="list-style:none;margin:0 0 12px;padding:0;display:flex;flex-wrap:wrap;gap:6px 16px"><li><a href="/about" style="color:#444">About</a></li><li><a href="/privacy" style="color:#444">Privacy</a></li><li><a href="/blog" style="color:#444">Blog</a></li><li><a href="/llms.txt" style="color:#444">llms.txt</a></li><li><a href="/AGENTS.md" style="color:#444">AGENTS.md</a></li></ul></nav><p style="margin:0">TooStamply — free browser-based tools. Contact: <a href="mailto:hello@toostamply.com" style="color:#444">hello@toostamply.com</a></p></div></footer>`;
+  const footer = `<footer style="border-top:${BORDER};margin-top:48px;font-family:Arial,Helvetica,sans-serif;font-size:0.85rem;color:#666"><div style="max-width:1100px;margin:0 auto;padding:24px 16px"><nav aria-label="Footer"><ul style="list-style:none;margin:0 0 12px;padding:0;display:flex;flex-wrap:wrap;gap:6px 16px"><li><a href="/about" style="color:#444">About</a></li><li><a href="/privacy" style="color:#444">Privacy</a></li><li><a href="/blog" style="color:#444">Blog</a></li><li><a href="/llms.txt" style="color:#444">llms.txt</a></li><li><a href="/AGENTS.md" style="color:#444">AGENTS.md</a></li></ul></nav><p style="margin:0">TooStamply — free browser-based tools. Contact: <a href="mailto:hello@toostamply.com" style="color:#444">hello@toostamply.com</a>. By the developer of <a href="https://sumatris.com/en/" style="color:#444">Sumatris</a></p></div></footer>`;
   return header + mainHtml + footer;
 }
 
@@ -234,7 +234,7 @@ export function buildGraph({ route, meta, faqs, crumbs, datePublished, dateModif
     url,
     name,
     description: meta.description,
-    inLanguage: 'en-US',
+    inLanguage: meta.lang === 'tr' ? 'tr-TR' : 'en-US',
     isPartOf: { '@id': WEBSITE_ID },
     publisher: { '@id': ORG_ID },
     primaryImageOfPage: image,
@@ -278,7 +278,7 @@ export function buildGraph({ route, meta, faqs, crumbs, datePublished, dateModif
       publisher: { '@id': ORG_ID },
       isPartOf: { '@id': pageId },
       mainEntityOfPage: { '@id': pageId },
-      inLanguage: 'en-US',
+      inLanguage: meta.lang === 'tr' ? 'tr-TR' : 'en-US',
     };
     webPage.mainEntity = { '@id': article['@id'] };
     graph.push(article);

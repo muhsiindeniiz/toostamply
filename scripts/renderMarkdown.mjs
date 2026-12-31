@@ -166,6 +166,8 @@ export function renderMarkdown(md) {
 
 /** Build the full crawler-visible <main> for a blog post. */
 export function renderBlogPostBody(post, base) {
+  const tr = post.lang === 'tr';
+  const locale = tr ? 'tr-TR' : 'en-US';
   const catLabel = {
     qr: 'QR Codes',
     signature: 'Email Signatures',
@@ -181,8 +183,13 @@ export function renderBlogPostBody(post, base) {
     invoice: { to: '/invoice', label: 'Invoice Generator' },
     gradient: { to: '/gradient', label: 'CSS Gradient Generator' },
   }[post.category] || { to: '/', label: 'Free Tools' };
+  const trTool = { qr: 'QR Kod Oluşturucu', signature: 'E-posta İmzası Oluşturucu', palette: 'Renk Paleti Oluşturucu', invoice: 'Fatura Oluşturucu', gradient: 'CSS Gradyan Oluşturucu' }[post.category];
+  const ctaLabel = tr ? `${trTool} aracını aç` : `Open the ${toolLink.label}`;
+  const switchHtml = post.translation
+    ? `<p style="margin:0 0 16px"><a href="/blog/${post.translation}" hreflang="${tr ? 'en' : 'tr'}" lang="${tr ? 'en' : 'tr'}" style="color:#7c3aed">${tr ? 'Read in English' : 'Türkçe oku'}</a></p>`
+    : '';
 
-  const dateStr = new Date(`${post.date}T00:00:00Z`).toLocaleDateString('en-US', {
+  const dateStr = new Date(`${post.date}T00:00:00Z`).toLocaleDateString(locale, {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
@@ -192,7 +199,7 @@ export function renderBlogPostBody(post, base) {
   const faqHtml =
     post.faq && post.faq.length
       ? `<section style="margin-top:40px">
-    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px;color:#1a1a1a">Frequently Asked Questions</h2>
+    <h2 style="font-size:1.5rem;font-weight:700;margin-bottom:16px;color:#1a1a1a">${tr ? 'Sık Sorulan Sorular' : 'Frequently Asked Questions'}</h2>
     ${post.faq
       .map(
         (f) =>
@@ -206,24 +213,25 @@ export function renderBlogPostBody(post, base) {
 
   const updated = post.updatedAt && post.updatedAt !== post.date ? post.updatedAt : null;
   const updatedStr = updated
-    ? new Date(`${updated}T00:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
+    ? new Date(`${updated}T00:00:00Z`).toLocaleDateString(locale, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
     : null;
 
   return `
 <main style="max-width:820px;margin:0 auto;padding:48px 24px;font-family:Arial,Helvetica,sans-serif;color:#1a1a1a">
   <article>
   <header>
-  <p style="font-size:0.8rem;color:#7c3aed;font-weight:600;margin:0 0 6px">${catLabel}</p>
+  <p style="font-size:0.8rem;color:#7c3aed;font-weight:600;margin:0 0 6px">${tr ? 'Rehber' : catLabel}</p>
   <h1 style="font-size:2.1rem;font-weight:700;line-height:1.2;margin-bottom:12px">${esc(post.title)}</h1>
   <p style="font-size:1.1rem;color:#555;margin-bottom:8px">${esc(post.description)}</p>
-  <p style="font-size:0.85rem;color:#999;margin-bottom:32px">Published <time datetime="${post.date}">${dateStr}</time>${
+  <p style="font-size:0.85rem;color:#999;margin-bottom:32px">${tr ? 'Yayın tarihi:' : 'Published'} <time datetime="${post.date}">${dateStr}</time>${
     updatedStr ? ` · Updated <time datetime="${updated}">${updatedStr}</time>` : ''
-  } · ${esc(post.readTime)} read · By TooStamply</p>
+  } · ${esc(post.readTime)} ${tr ? 'okuma · TooStamply' : 'read · By TooStamply'}</p>
+  ${switchHtml}
   </header>
-  <p style="margin-bottom:32px"><a href="${toolLink.to}" style="display:inline-block;background:#7c3aed;color:#fff;padding:10px 24px;border-radius:9999px;text-decoration:none;font-weight:600">Open the ${toolLink.label} →</a></p>
+  <p style="margin-bottom:32px"><a href="${toolLink.to}" style="display:inline-block;background:#7c3aed;color:#fff;padding:10px 24px;border-radius:9999px;text-decoration:none;font-weight:600">${ctaLabel} →</a></p>
 ${renderMarkdown(post.content)}
   ${faqHtml}
-  <p style="margin-top:40px"><a href="${toolLink.to}" style="display:inline-block;background:#7c3aed;color:#fff;padding:10px 24px;border-radius:9999px;text-decoration:none;font-weight:600">Open the ${toolLink.label} →</a></p>
+  <p style="margin-top:40px"><a href="${toolLink.to}" style="display:inline-block;background:#7c3aed;color:#fff;padding:10px 24px;border-radius:9999px;text-decoration:none;font-weight:600">${ctaLabel} →</a></p>
   </article>
 </main>`;
 }

@@ -102,6 +102,8 @@ export function Footer() {
             <span>All tools run 100% in your browser &mdash; no data is uploaded or stored</span>
             <span aria-hidden="true">&middot;</span>
             <span>Free forever</span>
+            <span aria-hidden="true">&middot;</span>
+            <span>By the developer of <a href="https://sumatris.com/en/" className="hover:text-foreground transition-colors">Sumatris</a></span>
           </div>
         </div>
       </div>

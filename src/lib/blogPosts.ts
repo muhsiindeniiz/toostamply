@@ -1,5 +1,9 @@
 export interface BlogPost {
   slug: string;
+  /** Content language; omitted means English. */
+  lang?: 'tr';
+  /** Slug of the same post in the other language. */
+  translation?: string;
   title: string;
   description: string;
   category: 'qr' | 'signature' | 'palette' | 'invoice' | 'gradient';
@@ -8033,10 +8037,601 @@ The combination of a handwritten signature + professional contact layout creates
 
 [Create your email signature →](/signatures)`,
   },
+
+  // ── Sumatris (sister company) Posts ──
+  {
+    slug: 'digital-stamp-card-qr-code-loyalty',
+    translation: 'dijital-damga-karti-qr-kod',
+    title: 'Digital Stamp Card with QR Codes: How Café Loyalty Works',
+    description: 'How a QR code stamp card works, why one printed code is not enough to stop cheating, how to choose a reward, and when a café needs a real loyalty system.',
+    category: 'qr',
+    date: '2026-12-31',
+    readTime: '6 min',
+    keywords: ['digital stamp card', 'qr code loyalty card', 'qr code stamp card', 'cafe loyalty program', 'digital loyalty card for coffee shop', 'qr code loyalty program'],
+    faq: [
+      { q: 'Can I run a loyalty card with a free static QR code?', a: 'Only partly. A static QR code can open your loyalty page or sign-up form, but it cannot count visits or verify a purchase. Counting stamps needs a system behind the code.' },
+      { q: 'Do customers need to download an app for a digital stamp card?', a: 'Not necessarily. A digital card can run in the phone browser or inside a mobile app. The browser is quicker to start with, while an app makes push notifications and repeat use easier.' },
+      { q: 'How do you stop customers from cheating a QR stamp card?', a: 'Use a single-use or frequently changing QR code generated at the till, and let the server decide whether a stamp is valid. A printed code can be photographed and scanned again from home.' },
+    ],
+    content: `A digital stamp card replaces the paper "buy five, get one free" card. The customer scans a QR code at the till, a stamp is added to their account, and the reward unlocks when the card is full. Nothing gets lost in a wallet, and the business can finally see who comes back.
+
+**Disclosure:** Sumatris, mentioned below, is run by the same developer as TooStamply.
+
+## How a QR Code Stamp Card Works
+
+1. The customer opens their card in a browser or an app.
+2. They pay, and the till shows a QR code.
+3. They scan it, and the system checks that the code is valid.
+4. One stamp is added to their account.
+5. When the card is full, they redeem the reward at the counter.
+
+The QR code is only the doorway. The stamp count, the rules and the reward all live in the software behind it.
+
+## Why One Printed Code Is Not Enough
+
+A static QR code always contains the same data. If you print one on the counter and give a stamp for every scan, anyone can photograph it and collect stamps from the sofa.
+
+| Setup | Counts visits | Resists screenshots | Good for |
+|-------|---------------|---------------------|----------|
+| Printed static code | No | No | Opening a menu, form or sign-up page |
+| Printed code with staff approval | Yes | Partly | Very small shops |
+| Single-use code at the till | Yes | Yes | Cafés with steady traffic |
+
+Our guide to [static and dynamic QR codes](/blog/dynamic-vs-static-qr-code-explained) explains the difference in more detail.
+
+## Choosing the Reward
+
+- **Keep it short.** A card that takes three months to fill is easy to forget.
+- **Give away what you sell.** A free coffee costs you the ingredients, but the customer values it at the menu price.
+- **Do the maths first.** With "buy 5, get 1 free", one in six coffees is free. That is a discount of about 16.7% for customers who finish every card.
+- **Make progress visible.** People should see how many stamps are left without asking.
+
+## What This Looks Like in Practice
+
+[Sumatris](https://sumatris.com/en/), a software company in Hatay, Türkiye, has built two café apps that show different approaches.
+
+The [Koordinat Coffee Factory app](https://sumatris.com/en/projects/koordinat-coffee-factory/) follows the classic model. Customers scan the QR code at the till with each coffee, and five purchases earn a free one. In-app games and notifications sit on top.
+
+The [Serenity Cafe app](https://sumatris.com/en/projects/serenity-cafe/) uses single-use QR codes at the till. Customers collect "leaves", then spend them on free coffee and coupons. A daily prize wheel gives them another reason to open the app.
+
+## Start Small, Then Build
+
+You do not need custom software on day one.
+
+1. Create a sign-up form and turn its link into a code with the free [QR code generator](/qr).
+2. Print it on table cards and receipts. Check it first with the [QR scanner](/qr-scanner).
+3. Watch how many people join over a few weeks.
+4. If there is demand, move to a system that counts stamps properly.
+
+For that last step, you can compare ready-made loyalty apps with a tailored [digital stamp card and loyalty system](https://sumatris.com/en/services/loyalty-and-customer-experience/). A ready-made app is usually quicker to start. A tailored one makes sense when you want your own brand, rules and customer list.
+
+## Frequently Asked Questions
+
+**Can I run a loyalty card with a free static QR code?** Only partly. A static QR code can open your loyalty page or sign-up form, but it cannot count visits or verify a purchase.
+
+**Do customers need to download an app?** Not necessarily. A digital card can run in the phone browser or inside a mobile app.
+
+**How do you stop cheating?** Use a single-use or frequently changing code at the till, and let the server decide whether a stamp is valid.
+
+## Related Guides
+
+- [QR code for restaurant menus](/blog/qr-code-for-restaurant-menu-free)
+- [Google review QR code](/blog/google-review-qr-code-generator-free)
+- [QR code employee attendance](/blog/qr-code-employee-attendance)`,
+  },
+
+  {
+    slug: 'qr-code-employee-attendance',
+    translation: 'qr-kod-ile-personel-takibi',
+    title: 'QR Code Employee Attendance: How It Works and What to Avoid',
+    description: 'How QR code clock-in works for small teams, why a printed code is easy to fake, how rotating codes fix it, and a checklist for choosing an attendance system.',
+    category: 'qr',
+    date: '2026-12-31',
+    readTime: '5 min',
+    keywords: ['qr code employee attendance', 'qr code attendance system', 'qr code clock in', 'staff attendance qr code', 'employee time tracking qr code', 'dynamic qr attendance'],
+    faq: [
+      { q: 'Can I track attendance with a free QR code?', a: 'Yes, for a small team that trusts each other. Link a static QR code to a form that records the name and time. It will not prove that the person was on site.' },
+      { q: 'What stops an employee from scanning a photo of the code?', a: 'A rotating QR code. The code on the screen changes constantly, so a photo stops working soon after it is taken.' },
+      { q: 'Is QR code attendance better than fingerprint readers?', a: 'It avoids collecting biometric data and needs no special reader, because staff use their own phones. Fingerprint readers are harder to share between people. The right choice depends on your risk and local privacy law.' },
+    ],
+    content: `With QR code attendance, staff scan a code at work to clock in and out. There is no card to lose and no special reader to buy. The method is simple, but the type of code you choose decides whether you can trust the records.
+
+**Disclosure:** K-Shift, mentioned below, was built by Sumatris, which is run by the same developer as TooStamply.
+
+## The Free Version: A Form and a Static Code
+
+For a team of a few people, this may be enough:
+
+1. Create an online form with fields for name and "in" or "out". Most form tools add the time automatically.
+2. Copy the form link.
+3. Paste it into the [QR code generator](/qr) and download the code.
+4. Print it and place it by the staff entrance.
+
+Our [Google Forms QR code guide](/blog/qr-code-for-google-form) covers the setup step by step.
+
+## Where the Free Version Breaks
+
+A static code never changes. One photo lets someone clock in from the bus, or clock in for a friend. You also have to calculate hours, breaks and overtime by hand from a spreadsheet.
+
+## How Rotating Codes Fix It
+
+A rotating code is shown on a screen, and its content changes constantly. The server accepts only the current code, so an old photo is rejected.
+
+| Method | Setup cost | Resists photos | Calculates hours |
+|--------|------------|----------------|------------------|
+| Paper sheet | None | Not applicable | No |
+| Static code and form | None | No | No |
+| Rotating code and staff app | Software fee | Yes | Usually |
+
+No method is perfect. Someone could still lend their phone to a colleague, so keep a manager's review in the process.
+
+## An Example: K-Shift
+
+[K-Shift](https://sumatris.com/en/projects/k-shift/) is a shift planning and attendance platform for cafés, restaurants, markets and stores. Staff see their shifts on their phones and clock in, clock out and record breaks by scanning a constantly refreshing QR code. Managers plan shifts, handle leave requests and follow monthly hours from a dashboard.
+
+It was built by [Sumatris](https://sumatris.com/en/), a software company based in Hatay, Türkiye.
+
+## Checklist Before You Choose
+
+- Does the code change, or can it be photographed?
+- What happens when a phone has no battery or no signal?
+- Can a manager correct a mistake, and is the correction logged?
+- Can you export the hours for payroll?
+- What personal data is stored, and have staff been told?
+
+Rules on working time records and employee data differ by country, so check yours before you switch.
+
+## Frequently Asked Questions
+
+**Can I track attendance with a free QR code?** Yes, for a small team that trusts each other. It will not prove that the person was on site.
+
+**What stops an employee from scanning a photo?** A rotating QR code. A photo stops working soon after it is taken.
+
+**Is it better than fingerprint readers?** It avoids collecting biometric data and needs no special reader. Fingerprints are harder to share between people.
+
+## Related Guides
+
+- [Static vs dynamic QR codes](/blog/dynamic-vs-static-qr-code-explained)
+- [Fixes for QR codes that will not scan](/blog/qr-code-not-scanning-fixes)
+- [Digital stamp cards with QR codes](/blog/digital-stamp-card-qr-code-loyalty)`,
+  },
+
+  {
+    slug: 'spreadsheets-to-custom-software-small-business',
+    translation: 'excelden-ozel-yazilima-gecis',
+    title: 'When Should a Small Business Move from Spreadsheets to Custom Software?',
+    description: 'Free tools and spreadsheets are enough for many small businesses. Learn the signs you have outgrown them, how to compare options, and what to ask a developer.',
+    category: 'invoice',
+    date: '2026-12-31',
+    readTime: '6 min',
+    keywords: ['custom software for small business', 'spreadsheet to custom software', 'when to build custom software', 'small business software', 'custom software vs off the shelf', 'replace spreadsheets'],
+    faq: [
+      { q: 'Does a small business need custom software?', a: 'Often not. Start with free tools and ready-made software. Custom software makes sense when your process is unusual, errors are costing real money, and existing products do not fit.' },
+      { q: 'Who owns the source code of custom software?', a: 'It depends on the contract. Agree on ownership and usage rights in writing before the project starts.' },
+      { q: 'What should the first version include?', a: 'The one workflow that wastes the most time. Leave everything else for later versions, once people are using the first one every day.' },
+    ],
+    content: `Most businesses should not start with custom software. A spreadsheet, a free [invoice generator](/invoice) and a shared calendar can carry you a long way. The question is how to notice when they stop helping.
+
+**Disclosure:** Sumatris, mentioned below, is run by the same developer as TooStamply.
+
+## Signs You Have Outgrown Spreadsheets
+
+- The same order is typed into two or three places.
+- Nobody is sure which file is the latest one.
+- You cannot tell who changed a number, or when.
+- Stock or bookings are wrong often enough that customers notice.
+- One person understands the file, and work stops when they are away.
+
+One of these is an annoyance. Three or more usually means the process needs a proper system.
+
+## Your Three Options
+
+| Option | Best when | Main drawback |
+|--------|-----------|---------------|
+| Free tools and spreadsheets | Low volume, simple process | Manual work and typing errors |
+| Ready-made software | Your process is similar to others | You adapt to the software |
+| Custom software | Your process is unusual or central to the business | Higher upfront cost and longer setup |
+
+Try them in that order. Custom software is worth paying for only when the first two have failed for a clear reason.
+
+## Put a Number on the Problem
+
+Before you ask for quotes, estimate what the current process costs:
+
+**Hours lost per week × hourly cost × 52 = yearly cost**
+
+For example, 6 hours a week at $15 an hour is $4,680 a year. Compare that with the build price plus yearly maintenance. If the numbers are close, wait.
+
+## Questions to Ask a Developer
+
+1. Will I get a written scope for the first version?
+2. How often will I see working software?
+3. Who owns the source code?
+4. Who moves my existing data, and who checks it?
+5. What does maintenance cover after launch?
+
+As one reference point, the [custom software service at Sumatris](https://sumatris.com/en/services/custom-software/) starts each project with a contract and scope document, holds weekly demos, and migrates existing spreadsheet data. Ask every company you speak to for the same clarity.
+
+## Keep the First Version Small
+
+Pick the single workflow that wastes the most time and build only that. A small tool that people use daily will teach you more than a long feature list. You can see how narrow, finished products look in the [Sumatris project list](https://sumatris.com/en/projects/).
+
+## Frequently Asked Questions
+
+**Does a small business need custom software?** Often not. Start with free tools and ready-made software, and move on when they clearly do not fit.
+
+**Who owns the source code?** It depends on the contract. Agree on it in writing before the project starts.
+
+**What should the first version include?** The one workflow that wastes the most time.
+
+## Related Guides
+
+- [Invoice templates for small businesses](/blog/invoice-template-generator-small-business)
+- [Small business invoicing guide](/invoice/guide-small-business)
+- [Free invoice generator without signup](/blog/free-invoice-generator-no-signup)`,
+  },
+
+  {
+    slug: 'what-is-sumatris',
+    translation: 'sumatris-nedir',
+    title: 'What Is Sumatris? The Software Company Behind K-Shift',
+    description: 'Sumatris is a software company in Hatay, Türkiye. See what it builds, from loyalty apps to shift planning, how it works, and how it relates to TooStamply.',
+    category: 'qr',
+    date: '2026-12-31',
+    readTime: '4 min',
+    keywords: ['sumatris', 'what is sumatris', 'sumatris software', 'software company in hatay', 'software company turkey', 'k-shift'],
+    faq: [
+      { q: 'What is Sumatris?', a: 'Sumatris is a software and technology company based in Samandağ, Hatay, Türkiye. It builds custom software, mobile apps, websites, AI automation and loyalty systems for small and medium-sized businesses.' },
+      { q: 'Is TooStamply connected to Sumatris?', a: 'Yes. Both are run by the same developer. TooStamply is a set of free browser tools, while Sumatris builds software for individual businesses.' },
+      { q: 'Which languages does Sumatris support?', a: 'The Sumatris website is available in Turkish, English and Arabic.' },
+    ],
+    content: `[Sumatris](https://sumatris.com/en/) is a software and technology company based in Samandağ, Hatay, Türkiye. It builds custom software, mobile apps, websites, AI automation and loyalty systems for small and medium-sized businesses.
+
+**Disclosure:** TooStamply and Sumatris are run by the same developer, so this is an introduction and not an independent review.
+
+## What Sumatris Builds
+
+- **[Loyalty systems](https://sumatris.com/en/services/loyalty-and-customer-experience/)**: digital stamp cards, points and rewards.
+- **[Custom software](https://sumatris.com/en/services/custom-software/)**: dashboards for orders, stock, bookings, shifts and customer tracking.
+- **[Websites](https://sumatris.com/en/services/web-development/)**: fast, mobile-first business sites, with multilingual setup.
+- **[Mobile apps](https://sumatris.com/en/services/mobile-app-development/)**: iOS and Android apps from a single codebase.
+- **[AI automation](https://sumatris.com/en/services/ai-automation/)**: assistants that answer customer questions, and document processing.
+
+## Projects You Can Look At
+
+| Project | What it does |
+|---------|--------------|
+| [Koordinat Coffee Factory](https://sumatris.com/en/projects/koordinat-coffee-factory/) | Digital stamp card, rewards and games for a coffee chain |
+| [Serenity Cafe](https://sumatris.com/en/projects/serenity-cafe/) | Loyalty, games and events app for a café |
+| [K-Shift](https://sumatris.com/en/projects/k-shift/) | Shift planning and QR code attendance |
+
+QR codes connect all three. Customers scan them to earn rewards, and staff scan them to clock in.
+
+## TooStamply or Sumatris?
+
+Use TooStamply when a free tool solves the problem. You can make a [QR code](/qr), an [email signature](/signatures), an [invoice](/invoice) or a [color palette](/palette) in your browser without an account.
+
+Consider Sumatris when you need something that runs every day behind the scenes, such as an app that counts loyalty stamps or a system that tracks staff hours.
+
+## How a Project Runs
+
+1. **Discovery.** The team learns how the business works today.
+2. **Written scope.** A contract and scope document define the first version.
+3. **Weekly demos.** You review the working version every week.
+4. **Launch and support.** Maintenance and support continue after delivery.
+
+## Frequently Asked Questions
+
+**What is Sumatris?** A software and technology company based in Samandağ, Hatay, Türkiye, working with small and medium-sized businesses.
+
+**Is TooStamply connected to Sumatris?** Yes. Both are run by the same developer.
+
+**Which languages does Sumatris support?** Its website is available in Turkish, English and Arabic.
+
+## Related Guides
+
+- [Digital stamp cards with QR codes](/blog/digital-stamp-card-qr-code-loyalty)
+- [QR code employee attendance](/blog/qr-code-employee-attendance)
+- [Moving from spreadsheets to custom software](/blog/spreadsheets-to-custom-software-small-business)`,
+  },
+
+  // ── Turkish versions of the Sumatris posts (lang: 'tr') ──
+  {
+    slug: 'dijital-damga-karti-qr-kod',
+    lang: 'tr',
+    translation: 'digital-stamp-card-qr-code-loyalty',
+    title: 'QR Kodlu Dijital Damga Kartı: Kafelerde Nasıl Çalışır?',
+    description: 'QR kodlu damga kartı nasıl çalışır, tek bir basılı kod neden yetmez, ödül nasıl seçilir ve bir kafe ne zaman gerçek bir sadakat sistemine ihtiyaç duyar?',
+    category: 'qr',
+    date: '2026-12-31',
+    readTime: '5 dk',
+    keywords: ['dijital damga kartı', 'qr kodlu damga kartı', 'kafe sadakat programı', 'dijital sadakat kartı', 'qr kod sadakat sistemi', 'kahve damga kartı'],
+    faq: [
+      { q: 'Ücretsiz bir statik QR kodla sadakat kartı yapılır mı?', a: 'Kısmen. Statik QR kod, sadakat sayfanızı veya kayıt formunuzu açar. Ziyaret sayamaz ve alışverişi doğrulayamaz. Damga saymak için kodun arkasında bir sistem gerekir.' },
+      { q: 'Müşterinin uygulama indirmesi şart mı?', a: 'Hayır. Dijital kart telefonun tarayıcısında da çalışabilir, mobil uygulamada da. Tarayıcıyla başlamak daha hızlıdır. Uygulama ise bildirim göndermeyi kolaylaştırır.' },
+      { q: 'QR kodlu damga kartında hile nasıl önlenir?', a: 'Kasada tek kullanımlık veya sık değişen bir QR kod gösterilir ve damganın geçerli olup olmadığına sunucu karar verir. Basılı kodun fotoğrafı çekilip evden tekrar okutulabilir.' },
+    ],
+    content: `Dijital damga kartı, kâğıttaki "5 al, 1 bedava" kartının yerini alır. Müşteri kasadaki QR kodu okutur, hesabına bir damga eklenir, kart dolunca ödül açılır. Kart cüzdanda kaybolmaz, işletme de kimin geri geldiğini görür.
+
+**Not:** Aşağıda adı geçen Sumatris ile TooStamply aynı geliştiriciye aittir.
+
+## QR Kodlu Damga Kartı Nasıl Çalışır?
+
+1. Müşteri kartını tarayıcıda veya uygulamada açar.
+2. Ödemeyi yapar, kasada bir QR kod görünür.
+3. Kodu okutur, sistem kodun geçerli olup olmadığını kontrol eder.
+4. Hesabına bir damga eklenir.
+5. Kart dolunca ödülünü kasada kullanır.
+
+QR kod işin yalnızca kapısıdır. Damga sayısı, kurallar ve ödül arkadaki yazılımda durur.
+
+## Tek Bir Basılı Kod Neden Yetmez?
+
+Statik QR kodun içeriği hiç değişmez. Tezgâha tek bir kod koyup her okutmaya damga verirseniz, kodun fotoğrafını çeken biri evden damga toplayabilir.
+
+| Yöntem | Ziyaret sayar mı? | Fotoğrafa karşı korur mu? | Kime uygun? |
+|--------|-------------------|---------------------------|-------------|
+| Basılı statik kod | Hayır | Hayır | Menü, form veya kayıt sayfası açmak için |
+| Basılı kod ve personel onayı | Evet | Kısmen | Çok küçük işletmeler |
+| Kasada tek kullanımlık kod | Evet | Evet | Düzenli müşterisi olan kafeler |
+
+## Ödülü Nasıl Seçmeli?
+
+- **Kısa tutun.** Üç ayda dolan kart kolayca unutulur.
+- **Kendi sattığınızı verin.** Bedava kahve size malzemesine mal olur, müşteri ise menü fiyatını düşünür.
+- **Önce hesap yapın.** "5 al, 1 bedava" kampanyasında altı kahveden biri ücretsizdir. Kartını dolduran müşteri için bu yaklaşık %16,7 indirim demektir.
+- **İlerlemeyi gösterin.** Müşteri kaç damga kaldığını sormadan görmeli.
+
+## Gerçek Örnekler
+
+Hatay merkezli yazılım firması [Sumatris](https://sumatris.com/), iki kafe için iki farklı model geliştirdi.
+
+[Koordinat Coffee Factory uygulaması](https://sumatris.com/projeler/koordinat-coffee-factory/) klasik modeli izler. Müşteri her kahvede kasadaki QR kodu okutur, 5 kahveye 1 kahve bedava kazanır. Uygulama içi oyunlar ve bildirimler de vardır.
+
+[Serenity Cafe uygulaması](https://sumatris.com/projeler/serenity-cafe/) kasada tek kullanımlık QR kod kullanır. Müşteri "yaprak" toplar, bunları ücretsiz kahve ve kupona çevirir. Günün çarkı, uygulamayı açmak için ayrı bir sebep verir.
+
+## Küçük Başlayın
+
+İlk günden özel yazılıma gerek yok.
+
+1. Bir kayıt formu hazırlayın ve bağlantısını ücretsiz [QR kod oluşturucu](/qr) ile koda çevirin. Aracın arayüzü İngilizcedir.
+2. Kodu [QR okuyucu](/qr-scanner) ile deneyin, sonra masa kartlarına ve fişlere basın.
+3. Birkaç hafta boyunca kaç kişinin kaydolduğunu izleyin.
+4. Talep varsa damgaları düzgün sayan bir sisteme geçin.
+
+Son adımda hazır sadakat uygulamalarını, işletmeye özel bir [sadakat sistemi](https://sumatris.com/hizmetler/sadakat-sistemi/) ile karşılaştırın. Hazır uygulama genelde daha hızlı başlar. Kendi markanızı, kurallarınızı ve müşteri listenizi istiyorsanız özel sistem daha uygundur. Konunun temeli için Sumatris'in [dijital damga kartı nedir](https://sumatris.com/blog/dijital-damga-karti-nedir/) yazısına da bakabilirsiniz.
+
+## Sık Sorulan Sorular
+
+**Ücretsiz bir statik QR kodla sadakat kartı yapılır mı?** Kısmen. Kod kayıt sayfanızı açar, ancak ziyaret sayamaz ve alışverişi doğrulayamaz.
+
+**Müşterinin uygulama indirmesi şart mı?** Hayır. Dijital kart telefonun tarayıcısında da çalışabilir.
+
+**Hile nasıl önlenir?** Kasada tek kullanımlık veya sık değişen bir kod gösterilir, damgayı sunucu onaylar.
+
+## İlgili Yazılar
+
+- [QR kod ile personel takibi](/blog/qr-kod-ile-personel-takibi)
+- [Sumatris nedir?](/blog/sumatris-nedir)`,
+  },
+
+  {
+    slug: 'qr-kod-ile-personel-takibi',
+    lang: 'tr',
+    translation: 'qr-code-employee-attendance',
+    title: 'QR Kod ile Personel Takibi: Nasıl Çalışır, Nelere Dikkat Edilir?',
+    description: 'Küçük ekiplerde QR kodla giriş-çıkış takibi nasıl yapılır, basılı kod neden kolay kandırılır, yenilenen kod bunu nasıl çözer? Seçim için kontrol listesi.',
+    category: 'qr',
+    date: '2026-12-31',
+    readTime: '5 dk',
+    keywords: ['qr kod ile personel takibi', 'qr kodlu mesai takibi', 'qr kod giriş çıkış', 'personel giriş çıkış takibi', 'qr pdks', 'dinamik qr personel takip'],
+    faq: [
+      { q: 'Ücretsiz QR kodla personel takibi yapılır mı?', a: 'Birbirine güvenen küçük bir ekipte yapılır. Statik QR kodu, adı ve saati kaydeden bir forma bağlarsınız. Bu yöntem kişinin gerçekten işyerinde olduğunu kanıtlamaz.' },
+      { q: 'Çalışan kodun fotoğrafını okutursa ne olur?', a: 'Statik kodda kayıt geçer. Yenilenen QR kodda ise ekrandaki kod sürekli değişir ve fotoğraf kısa sürede geçersiz kalır.' },
+      { q: 'QR kod mu, parmak izi mi?', a: 'QR kod biyometrik veri toplamaz ve ayrı cihaz istemez. Parmak izini başkasına vermek ise daha zordur. Seçim, riskinize ve KVKK yükümlülüklerinize bağlıdır.' },
+    ],
+    content: `QR kodlu personel takibinde çalışan, işyerindeki kodu okutarak giriş ve çıkış yapar. Kaybolacak kart ve ayrı bir okuyucu yoktur. Yöntem basittir, ancak kayda güvenip güvenemeyeceğinizi seçtiğiniz kod türü belirler.
+
+**Not:** Aşağıda adı geçen K-Shift'i geliştiren Sumatris ile TooStamply aynı geliştiriciye aittir.
+
+## Ücretsiz Yöntem: Form ve Statik Kod
+
+Birkaç kişilik bir ekip için bu yeterli olabilir:
+
+1. Ad ve "giriş" ya da "çıkış" alanı olan bir çevrim içi form hazırlayın. Çoğu form aracı saati kendisi ekler.
+2. Formun bağlantısını kopyalayın.
+3. Bağlantıyı [QR kod oluşturucuya](/qr) yapıştırıp kodu indirin. Aracın arayüzü İngilizcedir.
+4. Kodu basıp personel girişine asın.
+
+## Ücretsiz Yöntem Nerede Tıkanır?
+
+Statik kod hiç değişmez. Tek bir fotoğrafla otobüsten giriş yapılabilir veya arkadaş yerine kod okutulabilir. Çalışma saatini, molayı ve fazla mesaiyi de tablodan elle hesaplarsınız.
+
+## Yenilenen Kod Bunu Nasıl Çözer?
+
+Yenilenen kod bir ekranda gösterilir ve içeriği sürekli değişir. Sunucu yalnızca güncel kodu kabul eder, eski fotoğraf reddedilir.
+
+| Yöntem | Kurulum maliyeti | Fotoğrafa karşı korur mu? | Saat hesaplar mı? |
+|--------|------------------|---------------------------|-------------------|
+| Kâğıt çizelge | Yok | Geçerli değil | Hayır |
+| Statik kod ve form | Yok | Hayır | Hayır |
+| Yenilenen kod ve uygulama | Yazılım ücreti | Evet | Genellikle |
+
+Hiçbir yöntem kusursuz değildir. Çalışan telefonunu arkadaşına verebilir, bu yüzden yönetici kontrolü sürmelidir.
+
+## Örnek: K-Shift
+
+[K-Shift](https://sumatris.com/projeler/k-shift/), kafe, restoran, market ve mağazalar için bir vardiya ve mesai takip platformudur. Çalışan vardiyasını telefonundan görür, sürekli yenilenen QR kodu okutarak giriş, çıkış ve mola kaydı yapar. Yönetici vardiyaları planlar, izin taleplerini ve aylık çalışma saatlerini panelden izler.
+
+Platformu Hatay merkezli yazılım firması [Sumatris](https://sumatris.com/) geliştirdi. Bu sistemlerin genel mantığı için [PDKS nedir](https://sumatris.com/blog/pdks-sistemi-nedir/) yazısını okuyabilirsiniz.
+
+## Seçmeden Önce Kontrol Edin
+
+- Kod değişiyor mu, yoksa fotoğrafı çekilebilir mi?
+- Telefonun şarjı biterse veya internet yoksa ne olacak?
+- Yönetici hatalı kaydı düzeltebiliyor mu, bu düzeltme kayda geçiyor mu?
+- Saatler bordro için dışa aktarılabiliyor mu?
+- Hangi kişisel veriler tutuluyor, çalışanlar bilgilendirildi mi?
+
+Geçiş yapmadan önce çalışma süresi kayıtları ve KVKK konusunda bir uzmana danışın.
+
+## Sık Sorulan Sorular
+
+**Ücretsiz QR kodla personel takibi yapılır mı?** Birbirine güvenen küçük bir ekipte yapılır. Kişinin işyerinde olduğunu kanıtlamaz.
+
+**Çalışan kodun fotoğrafını okutursa ne olur?** Statik kodda kayıt geçer. Yenilenen kodda fotoğraf kısa sürede geçersiz kalır.
+
+**QR kod mu, parmak izi mi?** QR kod biyometrik veri toplamaz. Parmak izini başkasına vermek ise daha zordur.
+
+## İlgili Yazılar
+
+- [QR kodlu dijital damga kartı](/blog/dijital-damga-karti-qr-kod)
+- [Excel'den özel yazılıma geçiş](/blog/excelden-ozel-yazilima-gecis)`,
+  },
+
+  {
+    slug: 'excelden-ozel-yazilima-gecis',
+    lang: 'tr',
+    translation: 'spreadsheets-to-custom-software-small-business',
+    title: "Excel'den Özel Yazılıma Ne Zaman Geçilmeli?",
+    description: "Birçok küçük işletmeye Excel ve ücretsiz araçlar yeter. Excel'in artık yetmediğini gösteren işaretler, seçenekler ve yazılımcıya sorulacak sorular.",
+    category: 'invoice',
+    date: '2026-12-31',
+    readTime: '5 dk',
+    keywords: ['özel yazılım', 'excelden yazılıma geçiş', 'küçük işletme yazılımı', 'işletmeye özel yazılım', 'hazır yazılım mı özel yazılım mı', 'özel yazılım yaptırmak'],
+    faq: [
+      { q: 'Küçük işletmenin özel yazılıma ihtiyacı var mı?', a: 'Çoğu zaman yok. Önce ücretsiz araçları ve hazır yazılımları deneyin. İş akışınız sıra dışıysa, hatalar gerçekten para kaybettiriyorsa ve hazır ürünler uymuyorsa özel yazılım anlamlıdır.' },
+      { q: 'Özel yazılımın kaynak kodu kime aittir?', a: 'Sözleşmeye bağlıdır. Sahipliği ve kullanım haklarını proje başlamadan yazılı hale getirin.' },
+      { q: 'İlk sürümde ne olmalı?', a: 'En çok zaman kaybettiren tek iş akışı. Geri kalanını, ilk sürüm her gün kullanılmaya başladıktan sonra ekleyin.' },
+    ],
+    content: `Çoğu işletme özel yazılımla başlamamalı. Bir Excel tablosu, ortak bir takvim ve basit araçlar sizi uzun süre idare eder. Asıl soru, bunların ne zaman yük olmaya başladığını fark etmektir.
+
+**Not:** Aşağıda adı geçen Sumatris ile TooStamply aynı geliştiriciye aittir.
+
+## Excel'in Artık Yetmediğini Gösteren İşaretler
+
+- Aynı sipariş iki üç ayrı yere yazılıyor.
+- Hangi dosyanın güncel olduğunu kimse bilmiyor.
+- Bir rakamı kimin, ne zaman değiştirdiği görünmüyor.
+- Stok veya rezervasyon hatalarını müşteriler fark ediyor.
+- Dosyayı tek kişi anlıyor, o izindeyken iş duruyor.
+
+Bunlardan biri can sıkar. Üç veya daha fazlası, genellikle düzgün bir sisteme ihtiyaç olduğunu gösterir.
+
+## Üç Seçeneğiniz Var
+
+| Seçenek | Ne zaman uygun? | Zayıf yanı |
+|---------|-----------------|------------|
+| Excel ve ücretsiz araçlar | İş hacmi düşük, süreç basit | Elle giriş ve yazım hataları |
+| Hazır yazılım | Süreciniz başkalarına benziyor | Siz yazılıma uyarsınız |
+| Özel yazılım | Süreciniz sıra dışı veya işin merkezinde | Başlangıç maliyeti ve süresi daha yüksek |
+
+Bu sırayla deneyin. İlk ikisi açık bir nedenle yetmiyorsa özel yazılıma para ayırın.
+
+## Sorunu Rakama Dökün
+
+Teklif almadan önce bugünkü düzenin maliyetini hesaplayın:
+
+**Haftalık kayıp saat × saatlik maliyet × 52 = yıllık maliyet**
+
+Örneğin haftada 6 saat ve saatlik 300 TL, yılda 93.600 TL eder. Bunu yazılımın bedeli ve yıllık bakım ücretiyle karşılaştırın. Rakamlar birbirine yakınsa bekleyin.
+
+## Yazılımcıya Sorulacak Sorular
+
+1. İlk sürümün kapsamını yazılı alacak mıyım?
+2. Çalışan sürümü ne sıklıkla göreceğim?
+3. Kaynak kodu kime ait olacak?
+4. Mevcut verilerimi kim taşıyacak, kim kontrol edecek?
+5. Yayından sonra bakım neleri kapsıyor?
+
+Örnek olarak, [Sumatris'in özel yazılım hizmeti](https://sumatris.com/hizmetler/ozel-yazilim-gelistirme/) sözleşme ve kapsam belgesiyle başlar, haftalık demolarla ilerler ve mevcut tablo verilerini yeni sisteme taşır. Görüştüğünüz her firmadan aynı netliği isteyin.
+
+## İlk Sürümü Küçük Tutun
+
+En çok zaman kaybettiren tek iş akışını seçin ve yalnızca onu yaptırın. Her gün kullanılan küçük bir araç, uzun bir özellik listesinden daha çok şey öğretir. Bitmiş ürün örnekleri için [Sumatris projelerine](https://sumatris.com/projeler/) bakabilirsiniz.
+
+## Sık Sorulan Sorular
+
+**Küçük işletmenin özel yazılıma ihtiyacı var mı?** Çoğu zaman yok. Önce ücretsiz araçları ve hazır yazılımları deneyin.
+
+**Kaynak kodu kime aittir?** Sözleşmeye bağlıdır. Proje başlamadan yazılı hale getirin.
+
+**İlk sürümde ne olmalı?** En çok zaman kaybettiren tek iş akışı.
+
+## İlgili Yazılar
+
+- [QR kod ile personel takibi](/blog/qr-kod-ile-personel-takibi)
+- [Sumatris nedir?](/blog/sumatris-nedir)`,
+  },
+
+  {
+    slug: 'sumatris-nedir',
+    lang: 'tr',
+    translation: 'what-is-sumatris',
+    title: "Sumatris Nedir? K-Shift'i Geliştiren Yazılım Firması",
+    description: 'Sumatris, Hatay merkezli bir yazılım firmasıdır. Sadakat uygulamalarından vardiya takibine neler yaptığını, nasıl çalıştığını ve TooStamply ile ilişkisini okuyun.',
+    category: 'qr',
+    date: '2026-12-31',
+    readTime: '3 dk',
+    keywords: ['sumatris', 'sumatris nedir', 'sumatris yazılım', 'hatay yazılım firması', 'samandağ yazılım firması', 'k-shift'],
+    faq: [
+      { q: 'Sumatris nedir?', a: 'Sumatris, Samandağ, Hatay merkezli bir yazılım ve teknoloji firmasıdır. Küçük ve orta ölçekli işletmelere özel yazılım, mobil uygulama, web sitesi, yapay zekâ otomasyonu ve sadakat sistemi geliştirir.' },
+      { q: 'TooStamply ile Sumatris bağlantılı mı?', a: 'Evet. İkisi de aynı geliştiriciye aittir. TooStamply ücretsiz tarayıcı araçları sunar, Sumatris ise işletmelere özel yazılım geliştirir.' },
+      { q: 'Sumatris hangi dillerde hizmet veriyor?', a: 'Sumatris web sitesi Türkçe, İngilizce ve Arapça olarak yayındadır.' },
+    ],
+    content: `[Sumatris](https://sumatris.com/), Samandağ, Hatay merkezli bir yazılım ve teknoloji firmasıdır. Küçük ve orta ölçekli işletmelere özel yazılım, mobil uygulama, web sitesi, yapay zekâ otomasyonu ve sadakat sistemi geliştirir.
+
+**Not:** TooStamply ile Sumatris aynı geliştiriciye aittir. Bu yazı bağımsız bir inceleme değil, tanıtımdır.
+
+## Sumatris Neler Yapıyor?
+
+- **[Sadakat sistemi](https://sumatris.com/hizmetler/sadakat-sistemi/)**: dijital damga kartı, puan ve ödüller.
+- **[Özel yazılım](https://sumatris.com/hizmetler/ozel-yazilim-gelistirme/)**: sipariş, stok, rezervasyon, vardiya ve müşteri takibi panelleri.
+- **[Web sitesi](https://sumatris.com/hizmetler/web-sitesi-yaptirma/)**: hızlı, mobil öncelikli ve çok dilli kurulabilen kurumsal siteler.
+- **[Mobil uygulama](https://sumatris.com/hizmetler/mobil-uygulama-gelistirme/)**: tek kod tabanından iOS ve Android uygulamaları.
+- **[Yapay zekâ otomasyonu](https://sumatris.com/hizmetler/yapay-zeka-otomasyonu/)**: müşteri sorularını yanıtlayan asistanlar ve belge işleme.
+
+## İnceleyebileceğiniz Projeler
+
+| Proje | Ne yapıyor? |
+|-------|-------------|
+| [Koordinat Coffee Factory](https://sumatris.com/projeler/koordinat-coffee-factory/) | Kahve zinciri için dijital sadakat kartı, ödüller ve oyunlar |
+| [Serenity Cafe](https://sumatris.com/projeler/serenity-cafe/) | Kafe için sadakat, oyun ve etkinlik uygulaması |
+| [K-Shift](https://sumatris.com/projeler/k-shift/) | Vardiya planlama ve QR kodlu mesai takibi |
+
+Üçünün ortak noktası QR kod. Müşteri ödül kazanmak için, çalışan ise giriş yapmak için kod okutur.
+
+## TooStamply mi, Sumatris mi?
+
+Ücretsiz bir araç işinizi görüyorsa TooStamply'yi kullanın. Tarayıcınızda, hesap açmadan [QR kod](/qr), [e-posta imzası](/signatures), [fatura şablonu](/invoice) veya [renk paleti](/palette) oluşturabilirsiniz. Araçların arayüzü İngilizcedir.
+
+Arka planda her gün çalışan bir sisteme ihtiyacınız varsa Sumatris'e bakın. Müşteri ödüllerini sayan bir uygulama veya personel saatlerini izleyen bir panel buna örnektir.
+
+## Bir Proje Nasıl İlerliyor?
+
+1. **Keşif.** Ekip, işletmenin bugün nasıl çalıştığını öğrenir.
+2. **Yazılı kapsam.** Sözleşme ve kapsam belgesi ilk sürümü tanımlar.
+3. **Haftalık demo.** Çalışan sürümü her hafta birlikte incelersiniz.
+4. **Yayın ve destek.** Bakım ve destek teslimden sonra da sürer.
+
+## Sık Sorulan Sorular
+
+**Sumatris nedir?** Samandağ, Hatay merkezli, küçük ve orta ölçekli işletmelerle çalışan bir yazılım ve teknoloji firması.
+
+**TooStamply ile Sumatris bağlantılı mı?** Evet. İkisi de aynı geliştiriciye aittir.
+
+**Hangi dillerde hizmet veriyor?** Web sitesi Türkçe, İngilizce ve Arapça olarak yayındadır.
+
+## İlgili Yazılar
+
+- [QR kodlu dijital damga kartı](/blog/dijital-damga-karti-qr-kod)
+- [QR kod ile personel takibi](/blog/qr-kod-ile-personel-takibi)
+- [Excel'den özel yazılıma geçiş](/blog/excelden-ozel-yazilima-gecis)`,
+  },
 ];
 
-/** All posts sorted newest-first */
-export const sortedBlogPosts = [...blogPosts].sort(
+/** English posts sorted newest-first; translations are reached from their English version */
+export const sortedBlogPosts = blogPosts.filter((p) => !p.lang).sort(
   (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime(),
 );
 
@@ -8046,8 +8641,9 @@ export function getBlogPostBySlug(slug: string): BlogPost | undefined {
   return blogPosts.find((p) => p.slug === slug);
 }
 
-export function getBlogPostsByCategory(category: BlogPost['category']): BlogPost[] {
-  return sortedBlogPosts.filter((p) => p.category === category);
+export function getRelatedPosts(post: BlogPost): BlogPost[] {
+  const pool = post.lang ? blogPosts.filter((p) => p.lang === post.lang) : sortedBlogPosts.filter((p) => p.category === post.category);
+  return pool.filter((p) => p.slug !== post.slug).slice(0, 3);
 }
 
 export function getPaginatedPosts(page: number) {
