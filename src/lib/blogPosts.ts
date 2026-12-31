@@ -8088,7 +8088,7 @@ Our guide to [static and dynamic QR codes](/blog/dynamic-vs-static-qr-code-expla
 
 ## What This Looks Like in Practice
 
-[Sumatris](https://sumatris.com/en/), a software company in Hatay, Türkiye, has built two café apps that show different approaches.
+[Sumatris](https://sumatris.com/), a software company in Hatay, Türkiye, has built two café apps that show different approaches.
 
 The [Koordinat Coffee Factory app](https://sumatris.com/en/projects/koordinat-coffee-factory/) follows the classic model. Customers scan the QR code at the till with each coffee, and five purchases earn a free one. In-app games and notifications sit on top.
 
@@ -8169,7 +8169,7 @@ No method is perfect. Someone could still lend their phone to a colleague, so ke
 
 [K-Shift](https://sumatris.com/en/projects/k-shift/) is a shift planning and attendance platform for cafés, restaurants, markets and stores. Staff see their shifts on their phones and clock in, clock out and record breaks by scanning a constantly refreshing QR code. Managers plan shifts, handle leave requests and follow monthly hours from a dashboard.
 
-It was built by [Sumatris](https://sumatris.com/en/), a software company based in Hatay, Türkiye.
+It was built by [Sumatris](https://sumatris.com/), a software company based in Hatay, Türkiye.
 
 ## Checklist Before You Choose
 
@@ -8250,7 +8250,7 @@ For example, 6 hours a week at $15 an hour is $4,680 a year. Compare that with t
 4. Who moves my existing data, and who checks it?
 5. What does maintenance cover after launch?
 
-As one reference point, the [custom software service at Sumatris](https://sumatris.com/en/services/custom-software/) starts each project with a contract and scope document, holds weekly demos, and migrates existing spreadsheet data. Ask every company you speak to for the same clarity.
+As one reference point, [Sumatris](https://sumatris.com/) is a software company in Hatay, Türkiye. Its [custom software service](https://sumatris.com/en/services/custom-software/) starts each project with a contract and scope document, holds weekly demos, and migrates existing spreadsheet data. Ask every company you speak to for the same clarity.
 
 ## Keep the First Version Small
 
@@ -8285,7 +8285,7 @@ Pick the single workflow that wastes the most time and build only that. A small 
       { q: 'Is TooStamply connected to Sumatris?', a: 'Yes. Both are run by the same developer. TooStamply is a set of free browser tools, while Sumatris builds software for individual businesses.' },
       { q: 'Which languages does Sumatris support?', a: 'The Sumatris website is available in Turkish, English and Arabic.' },
     ],
-    content: `[Sumatris](https://sumatris.com/en/) is a software and technology company based in Samandağ, Hatay, Türkiye. It builds custom software, mobile apps, websites, AI automation and loyalty systems for small and medium-sized businesses.
+    content: `[Sumatris](https://sumatris.com/) is a software and technology company based in Samandağ, Hatay, Türkiye. It builds custom software, mobile apps, websites, AI automation and loyalty systems for small and medium-sized businesses.
 
 **Disclosure:** TooStamply and Sumatris are run by the same developer, so this is an introduction and not an independent review.
 
@@ -8544,7 +8544,7 @@ Teklif almadan önce bugünkü düzenin maliyetini hesaplayın:
 4. Mevcut verilerimi kim taşıyacak, kim kontrol edecek?
 5. Yayından sonra bakım neleri kapsıyor?
 
-Örnek olarak, [Sumatris'in özel yazılım hizmeti](https://sumatris.com/hizmetler/ozel-yazilim-gelistirme/) sözleşme ve kapsam belgesiyle başlar, haftalık demolarla ilerler ve mevcut tablo verilerini yeni sisteme taşır. Görüştüğünüz her firmadan aynı netliği isteyin.
+Örnek olarak, Hatay merkezli yazılım firması [Sumatris](https://sumatris.com/) verilebilir. Firmanın [özel yazılım hizmeti](https://sumatris.com/hizmetler/ozel-yazilim-gelistirme/) sözleşme ve kapsam belgesiyle başlar, haftalık demolarla ilerler ve mevcut tablo verilerini yeni sisteme taşır. Görüştüğünüz her firmadan aynı netliği isteyin.
 
 ## İlk Sürümü Küçük Tutun
 

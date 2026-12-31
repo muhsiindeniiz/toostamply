@@ -103,7 +103,7 @@ export function Footer() {
             <span aria-hidden="true">&middot;</span>
             <span>Free forever</span>
             <span aria-hidden="true">&middot;</span>
-            <span>By the developer of <a href="https://sumatris.com/en/" className="hover:text-foreground transition-colors">Sumatris</a></span>
+            <span>By the developer of <a href="https://sumatris.com/" className="hover:text-foreground transition-colors">Sumatris</a></span>
           </div>
         </div>
       </div>
